@@ -73,6 +73,13 @@ const flakes = Array.from({ length: 28 }, (_, i) => ({
       One local engineer in Harold Hill — call or WhatsApp and you get me.
     </p>
 
+    <div class="xmas-hours" role="note" aria-label="Christmas opening hours">
+      <span class="tech-font xmas-hours-label">🎅 CHRISTMAS HOURS</span>
+      <span class="alien-font xmas-hours-text">
+        <strong>Closed 24–28 December.</strong> Back from 29 December, 9AM–9PM — open New Year’s Eve and New Year’s Day too.
+      </span>
+    </div>
+
     <div class="xmas-grid">
       {gifts.map((g, i) => (
         <a href={g.href} class={`xmas-card xmas-card-${i % 2 ? 'green' : 'red'}`}>
@@ -139,6 +146,15 @@ const flakes = Array.from({ length: 28 }, (_, i) => ({
     text-shadow: 0 0 18px rgba(239, 68, 68, 0.55), 0 0 36px rgba(34, 197, 94, 0.25);
   }
   .xmas-lede { color: var(--comet-silver); font-size: 16px; line-height: 1.6; max-width: 640px; margin: 0 auto 40px; }
+
+  .xmas-hours {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 16px;
+    max-width: 760px; margin: -12px auto 36px; padding: 14px 20px; border-radius: 12px;
+    background: rgba(251, 191, 36, 0.08); border: 1px dashed rgba(251, 191, 36, 0.55);
+  }
+  .xmas-hours-label { color: #fbbf24; font-size: 13px; letter-spacing: 0.15em; white-space: nowrap; }
+  .xmas-hours-text { color: var(--starlight-white); font-size: 14px; line-height: 1.55; }
+  .xmas-hours-text strong { color: #fca5a5; }
 
   .xmas-grid {
     display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));

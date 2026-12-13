@@ -89,17 +89,21 @@ const currentPath = Astro.url.pathname;
     function updateAllBusinessStatus() {
       // Opening hours are UK time, whatever the visitor's (or crawler's) clock says.
       const hour = Number(new Intl.DateTimeFormat('en-GB', { hour: 'numeric', hourCycle: 'h23', timeZone: 'Europe/London' }).format(new Date()));
-      const isOpen = hour >= 9 && hour < 21;
+      // Holiday closures (UK dates, inclusive). Keep in step with the Google listing's special hours.
+      const CLOSED_DAYS = ['2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27', '2026-12-28'];
+      const ukDate = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date());
+      const isHoliday = CLOSED_DAYS.includes(ukDate);
+      const isOpen = hour >= 9 && hour < 21 && !isHoliday;
       document.querySelectorAll('[data-business-status]').forEach(function(el) {
         const iconEl = el.querySelector('[data-business-status-icon]');
         const textEl = el.querySelector('[data-business-status-text]');
-        if (textEl) textEl.textContent = isOpen ? 'OPEN NOW' : '9AM - 9PM';
+        if (textEl) textEl.textContent = isOpen ? 'OPEN NOW' : (isHoliday ? 'BACK 29 DEC' : '9AM - 9PM');
         if (iconEl) iconEl.textContent = isOpen ? '✅' : '🌙';
         el.style.color = isOpen ? 'var(--aurora-green)' : 'var(--solar-orange)';
       });
       const emergencyBar = document.getElementById('emergency-bar');
       const emergencyLabel = document.getElementById('emergency-bar-label');
-      if (emergencyLabel) emergencyLabel.textContent = isOpen ? '' : 'CLOSED — EMERGENCY REPAIRS?';
+      if (emergencyLabel) emergencyLabel.textContent = isOpen ? '' : (isHoliday ? 'CLOSED FOR CHRISTMAS — BACK 29 DECEMBER.' : 'CLOSED — EMERGENCY REPAIRS?');
       if (emergencyBar) emergencyBar.style.display = isOpen ? 'none' : 'block';
     }
     updateAllBusinessStatus();
