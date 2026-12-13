@@ -67,7 +67,7 @@ export const servicePages: Record<string, ServicePageData> = {
       ],
     },
     heroTitle: 'PC REPAIR ROMFORD',
-    heroDescription: 'Professional desktop PC repair services in Romford. I fix blue screens, startup failures, hardware faults, overheating, and more. Over 20 years of experience with all PC brands and custom-built systems.',
+    heroDescription: 'Professional desktop PC repair services in Romford. I fix blue screens, startup failures, hardware faults, overheating, and more. Fixing all PC brands and custom-built systems since 2007.',
     heroBadgeIcon: 'desktop',
     heroBadgeText: 'SAME DAY PC REPAIRS',
     servicesTitle: 'COMMON PC ISSUES I FIX',
