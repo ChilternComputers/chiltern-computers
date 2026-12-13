@@ -19,7 +19,7 @@ phone (landline): +44 1708 347341
 email: david@chilterncomputers.net
 hours: Monday-Sunday 9AM-9PM (open 7 days a week)
 established: 2007
-pricing: £20 diagnostic (waived if repair goes ahead), software repairs from £30, Windows installation from £50, no fix no fee policy, parts covered by the manufacturer's warranty
+pricing: £20 diagnostic (waived if repair goes ahead), software repairs from £30, Windows installation from £40, no fix no fee policy, parts covered by the manufacturer's warranty
 extras: Customers drop off at the Harold Hill workshop (38 Hilldene Avenue, RM3 8YP), 7 days a week 9AM-9PM; call or WhatsApp 07971 331814, or email, first
 
 ## Services Offered
