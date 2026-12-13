@@ -5,6 +5,7 @@ import { siteConfig } from '../config';
 import StarRating from '../components/StarRating.astro';
 import Icon from '../components/Icon.astro';
 import GoogleReviews from '../components/GoogleReviews.astro';
+import ChristmasHighlights from '../components/ChristmasHighlights.astro';
 import { homepageGuides } from '../data/serviceGuides';
 
 const guideColors = ['var(--solar-orange)', 'var(--plasma-cyan)', 'var(--aurora-green)'];
@@ -20,6 +21,9 @@ const guideBgs = ['rgba(249, 115, 22, 0.2)', 'rgba(6, 182, 212, 0.2)', 'rgba(16,
 >
   <!-- Use the imported Hero component only -->
   <Hero />
+
+  <!-- Seasonal: hides itself from 6 Jan 2027 (see component) -->
+  <ChristmasHighlights />
 
   <!-- Trust Badges Strip -->
   <section

@@ -1,0 +1,202 @@
+---
+// ChristmasHighlights.astro — seasonal homepage section + gentle snowfall.
+// Everything in here quotes offers/prices that already exist elsewhere on the
+// site (custom PCs, new & refurbished, Bronze package, £20 diagnostic).
+// It hides itself after SEASON_END, so it never lingers into January if nobody
+// remembers to take it down. Remove the <ChristmasHighlights /> line in
+// index.astro (or bump SEASON_END) for next year.
+import Icon from './Icon.astro';
+import { siteConfig } from '../config';
+
+const SEASON_END = '2027-01-06'; // first day it should NOT show (UK time)
+
+const gifts = [
+  {
+    icon: 'gaming',
+    title: 'A GAMING PC UNDER THE TREE',
+    text: 'Custom-built gaming PCs, specced to their games and your budget — built, tested and ready to switch on Christmas morning.',
+    href: '/services/custom-pcs/',
+    cta: 'Custom builds',
+  },
+  {
+    icon: 'laptop',
+    title: 'NEW & REFURBISHED LAPTOPS',
+    text: 'Quality new and refurbished laptops and desktops — a proper present without the brand-new price tag.',
+    href: '/services/new-used/',
+    cta: 'See what’s in',
+  },
+  {
+    icon: 'bolt',
+    title: 'NEW PC? SET UP FOR YOU',
+    text: 'Got a new computer for Christmas? I’ll set it up, move everything across from the old one and get the printer and WiFi working.',
+    href: '/contact/',
+    cta: 'Book a setup',
+  },
+  {
+    icon: 'repair',
+    title: 'READY FOR THE HOLIDAYS',
+    text: 'Old PC crawling? The Bronze clean-up — £50 — gets it fast again with your files and programs left exactly where they are.',
+    href: '/pricing/',
+    cta: 'See packages',
+  },
+];
+
+// 28 flakes with fixed pseudo-random positions so builds are stable.
+const flakes = Array.from({ length: 28 }, (_, i) => ({
+  left: (i * 37) % 100,
+  delay: ((i * 7) % 12) * 0.9,
+  duration: 9 + ((i * 5) % 9),
+  size: 4 + ((i * 3) % 6),
+  drift: ((i % 5) - 2) * 18,
+}));
+---
+
+<div class="xmas-snow" aria-hidden="true" data-xmas data-season-end={SEASON_END}>
+  {flakes.map((f) => (
+    <span
+      class="xmas-flake"
+      style={`left:${f.left}%;width:${f.size}px;height:${f.size}px;animation-delay:-${f.delay}s;animation-duration:${f.duration}s;--drift:${f.drift}px;`}
+    ></span>
+  ))}
+</div>
+
+<section class="xmas" aria-labelledby="xmas-heading" data-xmas data-season-end={SEASON_END}>
+  <div class="xmas-garland" aria-hidden="true">
+    {Array.from({ length: 24 }, (_, i) => <span class={`xmas-bulb xmas-bulb-${i % 4}`} style={`animation-delay:${(i % 4) * 0.4}s`}></span>)}
+  </div>
+
+  <div class="container xmas-inner">
+    <p class="xmas-kicker tech-font">🎄 CHRISTMAS AT CHILTERN COMPUTERS 🎄</p>
+    <h2 id="xmas-heading" class="space-font xmas-title">Tech sorted for Christmas</h2>
+    <p class="alien-font xmas-lede">
+      Presents to buy, new kit to set up, and the family PC to get working before everyone comes home.
+      One local engineer in Harold Hill — call or WhatsApp and you get me.
+    </p>
+
+    <div class="xmas-grid">
+      {gifts.map((g, i) => (
+        <a href={g.href} class={`xmas-card xmas-card-${i % 2 ? 'green' : 'red'}`}>
+          <span class="xmas-ribbon" aria-hidden="true"></span>
+          <span class="xmas-icon" aria-hidden="true"><Icon name={g.icon} size={24} /></span>
+          <h3 class="space-font xmas-card-title">{g.title}</h3>
+          <p class="alien-font xmas-card-text">{g.text}</p>
+          <span class="tech-font xmas-card-cta">{g.cta} →</span>
+        </a>
+      ))}
+    </div>
+
+    <div class="xmas-call">
+      <a href={`tel:${siteConfig.phone.mobile}`} class="space-button space-font xmas-btn">Call {siteConfig.phone.mobileDisplay}</a>
+      <a href={siteConfig.whatsapp} class="space-font xmas-btn-ghost" rel="noopener">WhatsApp me</a>
+    </div>
+    <p class="alien-font xmas-small">£20 diagnostic — waived if you go ahead with the repair. No fix, no fee.</p>
+  </div>
+</section>
+
+<script>
+  // Hide the seasonal bits once the season is over (UK date).
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date());
+  document.querySelectorAll<HTMLElement>('[data-xmas]').forEach((el) => {
+    const end = el.dataset.seasonEnd;
+    if (end && today >= end) el.remove();
+  });
+</script>
+
+<style>
+  .xmas {
+    position: relative;
+    overflow: hidden;
+    padding: 72px 0 64px;
+    background:
+      radial-gradient(ellipse at 15% 0%, rgba(220, 38, 38, 0.28), transparent 55%),
+      radial-gradient(ellipse at 85% 100%, rgba(16, 185, 129, 0.22), transparent 55%),
+      linear-gradient(180deg, #0b1220 0%, #12091a 100%);
+    border-top: 3px solid #b91c1c;
+    border-bottom: 3px solid #15803d;
+  }
+  .xmas-inner { position: relative; z-index: 1; text-align: center; }
+
+  /* Fairy-light garland along the top edge */
+  .xmas-garland {
+    position: absolute; top: 0; left: 0; right: 0; height: 28px;
+    display: flex; justify-content: space-around; align-items: flex-start;
+    background: radial-gradient(120% 60px at 50% -30px, transparent 60%, rgba(21, 128, 61, 0.9) 61%, rgba(21, 128, 61, 0.9) 64%, transparent 65%) repeat-x;
+    background-size: 8.33% 40px;
+  }
+  .xmas-bulb {
+    width: 10px; height: 14px; margin-top: 10px; border-radius: 50% 50% 45% 45%;
+    animation: xmas-twinkle 1.6s ease-in-out infinite alternate;
+  }
+  .xmas-bulb-0 { background: #ef4444; box-shadow: 0 0 10px #ef4444; }
+  .xmas-bulb-1 { background: #fbbf24; box-shadow: 0 0 10px #fbbf24; }
+  .xmas-bulb-2 { background: #22c55e; box-shadow: 0 0 10px #22c55e; }
+  .xmas-bulb-3 { background: #60a5fa; box-shadow: 0 0 10px #60a5fa; }
+  @keyframes xmas-twinkle { from { opacity: 0.35; } to { opacity: 1; } }
+
+  .xmas-kicker { color: #fbbf24; font-size: 13px; letter-spacing: 0.2em; margin: 12px 0 10px; }
+  .xmas-title {
+    font-size: clamp(30px, 5.5vw, 48px); margin: 0 0 16px; color: #fff;
+    text-shadow: 0 0 18px rgba(239, 68, 68, 0.55), 0 0 36px rgba(34, 197, 94, 0.25);
+  }
+  .xmas-lede { color: var(--comet-silver); font-size: 16px; line-height: 1.6; max-width: 640px; margin: 0 auto 40px; }
+
+  .xmas-grid {
+    display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    text-align: left; margin-bottom: 36px;
+  }
+  .xmas-card {
+    position: relative; display: block; padding: 28px 22px 22px; border-radius: 14px;
+    text-decoration: none; background: rgba(15, 23, 42, 0.85);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  .xmas-card:hover, .xmas-card:focus-visible { transform: translateY(-4px); }
+  .xmas-card-red { border: 2px solid rgba(239, 68, 68, 0.6); box-shadow: 0 6px 24px rgba(239, 68, 68, 0.15); }
+  .xmas-card-green { border: 2px solid rgba(34, 197, 94, 0.6); box-shadow: 0 6px 24px rgba(34, 197, 94, 0.15); }
+  .xmas-card-red:hover { box-shadow: 0 10px 32px rgba(239, 68, 68, 0.35); }
+  .xmas-card-green:hover { box-shadow: 0 10px 32px rgba(34, 197, 94, 0.35); }
+
+  /* Gift ribbon across the top-right corner */
+  .xmas-ribbon {
+    position: absolute; top: 0; right: 22px; width: 14px; height: 100%;
+    background: linear-gradient(180deg, rgba(251, 191, 36, 0.55), rgba(251, 191, 36, 0.05) 40%, transparent 60%);
+    border-radius: 0 0 4px 4px; pointer-events: none;
+  }
+  .xmas-icon {
+    display: inline-flex; align-items: center; justify-content: center; width: 46px; height: 46px;
+    border-radius: 50%; margin-bottom: 14px; color: #fbbf24; background: rgba(251, 191, 36, 0.12);
+    border: 1px solid rgba(251, 191, 36, 0.4);
+  }
+  .xmas-card-title { color: #fff; font-size: 15px; margin: 0 0 10px; }
+  .xmas-card-text { color: var(--comet-silver); font-size: 14px; line-height: 1.55; margin: 0 0 14px; }
+  .xmas-card-cta { font-size: 13px; color: #fbbf24; font-weight: 600; }
+  .xmas-card-green .xmas-card-cta { color: #4ade80; }
+  .xmas-card-red .xmas-card-cta { color: #f87171; }
+
+  .xmas-call { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-bottom: 14px; }
+  .xmas-btn { background: linear-gradient(135deg, #dc2626, #b91c1c) !important; border-color: #fca5a5 !important; }
+  .xmas-btn-ghost {
+    display: inline-flex; align-items: center; padding: 12px 22px; border-radius: 10px;
+    border: 2px solid #22c55e; color: #4ade80; text-decoration: none; font-size: 14px;
+  }
+  .xmas-btn-ghost:hover { background: rgba(34, 197, 94, 0.12); }
+  .xmas-small { color: var(--comet-silver); font-size: 13px; opacity: 0.85; margin: 0; }
+
+  /* Gentle page-wide snowfall (homepage only, never blocks clicks) */
+  .xmas-snow { position: fixed; inset: 0; pointer-events: none; z-index: 40; overflow: hidden; }
+  .xmas-flake {
+    position: absolute; top: -12px; border-radius: 50%; background: rgba(255, 255, 255, 0.85);
+    box-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+    animation-name: xmas-fall; animation-timing-function: linear; animation-iteration-count: infinite;
+  }
+  @keyframes xmas-fall {
+    0% { transform: translate3d(0, -10vh, 0); opacity: 0; }
+    10% { opacity: 0.9; }
+    100% { transform: translate3d(var(--drift), 110vh, 0); opacity: 0.2; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .xmas-snow { display: none; }
+    .xmas-bulb { animation: none; opacity: 1; }
+    .xmas-card { transition: none; }
+  }
+</style>
