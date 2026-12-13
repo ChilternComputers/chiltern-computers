@@ -1,0 +1,46 @@
+---
+// ChristmasLights.astro — a strip of twinkling fairy lights across the top
+// of the homepage, matching the garland on ChristmasHighlights. Hides itself
+// from SEASON_END (UK date); keep the two dates in step.
+const SEASON_END = '2027-01-06'; // first day it should NOT show (UK time)
+---
+
+<div class="xmas-lights" aria-hidden="true" data-xmas-lights data-season-end={SEASON_END}>
+  {Array.from({ length: 24 }, (_, i) => (
+    <span class={`xmas-lights-bulb xmas-lights-bulb-${i % 4}`} style={`animation-delay:${(i % 4) * 0.4}s`}></span>
+  ))}
+</div>
+
+<script is:inline>
+  (function () {
+    var today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date());
+    document.querySelectorAll('[data-xmas-lights]').forEach(function (el) {
+      if (el.dataset.seasonEnd && today >= el.dataset.seasonEnd) el.remove();
+    });
+  })();
+</script>
+
+<style>
+  .xmas-lights {
+    position: relative; height: 30px; overflow: hidden;
+    display: flex; justify-content: space-around; align-items: flex-start;
+    border-top: 3px solid #b91c1c;
+    background: radial-gradient(120% 60px at 50% -30px, transparent 60%, rgba(21, 128, 61, 0.9) 61%, rgba(21, 128, 61, 0.9) 64%, transparent 65%) repeat-x;
+    background-size: 8.33% 40px;
+  }
+  .xmas-lights-bulb {
+    width: 10px; height: 14px; margin-top: 10px; border-radius: 50% 50% 45% 45%;
+    animation: xmas-lights-twinkle 1.6s ease-in-out infinite alternate;
+  }
+  .xmas-lights-bulb-0 { background: #ef4444; box-shadow: 0 0 10px #ef4444; }
+  .xmas-lights-bulb-1 { background: #fbbf24; box-shadow: 0 0 10px #fbbf24; }
+  .xmas-lights-bulb-2 { background: #22c55e; box-shadow: 0 0 10px #22c55e; }
+  .xmas-lights-bulb-3 { background: #60a5fa; box-shadow: 0 0 10px #60a5fa; }
+  @keyframes xmas-lights-twinkle { from { opacity: 0.35; } to { opacity: 1; } }
+  @media (max-width: 640px) {
+    .xmas-lights-bulb:nth-child(2n) { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .xmas-lights-bulb { animation: none; opacity: 1; }
+  }
+</style>
