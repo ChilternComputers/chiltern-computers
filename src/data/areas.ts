@@ -64,12 +64,12 @@ export const areas: AreaData[] = [
       {
         question: 'Where is your nearest computer repair shop to Romford town centre?',
         answer:
-          "I'm based just 2 miles from Romford town centre in Harold Hill. Whether you're near The Liberty, Romford Market, or Romford Station, I offer quick collection or you can drop off at my workshop on Hilldene Avenue.",
+          "I'm based just 2 miles from Romford town centre in Harold Hill. Whether you're near The Liberty, Romford Market, or Romford Station, you can drop off at my workshop on Hilldene Avenue, 7 days a week, 9AM to 9PM. Call first.",
       },
       {
         question: 'How much does computer repair cost in Romford?',
         answer:
-          'My repairs start from just £30 for software fixes, with hardware repairs typically £50-£80. I charge just £20 for a full diagnostic, usually completed within an hour. If you go ahead with the repair, the £20 is waived. If it turns out to be unfixable — liquid damage, unavailable parts — no fix, no fee applies.',
+          'My repairs start from just £30 for software fixes, with hardware repairs typically £50-£80. I charge just £20 for a full diagnostic, usually completed within an hour. If you go ahead with the repair, the £20 is waived. If I can\'t fix it, you don\'t pay for the repair — only the £20 diagnostic. If it\'s obviously beyond repair when you bring it in, there\'s no charge at all.',
       },
       {
         question: 'Do you offer same day computer repairs in Romford?',
@@ -82,7 +82,7 @@ export const areas: AreaData[] = [
           "I repair all computer brands including MacBooks, iMacs, Dell, HP, Lenovo, Asus, and custom-built PCs. Whether it's a Windows PC or Apple Mac, I can diagnose and fix the issue.",
       },
     ],
-    localContent: "Romford town centre is just 2 miles from my Harold Hill workshop — a quick drive down the A12 or a short bus ride on the 174. Many Romford customers drop off on the way to the station or during a shopping trip to The Liberty. I regularly service businesses along South Street and the High Street. If you're near Romford station, Queen's Hospital, or Raphael Park, I offer collection and delivery too.",
+    localContent: "Romford town centre is just 2 miles from my Harold Hill workshop — a quick drive down the A12 or a short bus ride on the 174. Many Romford customers drop off on the way to the station or during a shopping trip to The Liberty. I regularly service businesses along South Street and the High Street. Whether you're near Romford station, Queen's Hospital, or Raphael Park, you can drop off 7 days a week, 9AM to 9PM — just call first.",
   },
   {
     slug: 'harold-wood',
@@ -96,7 +96,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Harold Wood?',
         answer:
-          "Yes! I'm just 1.5 miles from Harold Wood, making me one of the closest computer repair shops. Drop off near Harold Wood Station or I can collect from your home.",
+          "Yes! I'm just 1.5 miles from Harold Wood, making me one of the closest computer repair shops. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM — just call first.",
       },
       {
         question: 'How much does laptop repair cost in Harold Wood?',
@@ -114,7 +114,7 @@ export const areas: AreaData[] = [
           'Yes, I sell both new and refurbished PCs and laptops. I can deliver to Harold Wood or you can collect from my Harold Hill workshop.',
       },
     ],
-    localContent: "Harold Wood is practically next door — less than a mile from my workshop. If you're near Harold Wood station, the Harwood Hall estate, or Gubbins Lane, I can collect your device in minutes. Many Harold Wood customers walk round to drop off and pick up the same day. The 294 bus runs right past my door from Harold Wood Broadway.",
+    localContent: "Harold Wood is practically next door — less than a mile from my workshop. If you're near Harold Wood station, the Harwood Hall estate, or Gubbins Lane, you can drop off 7 days a week, 9AM to 9PM — just call first. Many Harold Wood customers walk round to drop off and pick up the same day. The 294 bus runs right past my door from Harold Wood Broadway.",
   },
   {
     slug: 'hornchurch',
@@ -128,12 +128,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Hornchurch for computer repairs?',
         answer:
-          'Yes! I provide full computer repair services to Hornchurch and all RM11/RM12 postcodes. I offer a collection and drop-off service throughout Hornchurch.',
+          'Yes! I provide full computer repair services to Hornchurch and all RM11/RM12 postcodes. Drop off at my Harold Hill workshop, 3 miles away, 7 days a week, 9AM to 9PM — call 07971 331814 first.',
       },
       {
         question: 'How quickly can you repair my computer in Hornchurch?',
         answer:
-          'Most repairs are completed within 24-48 hours. I offer same-day service for urgent repairs. Collection from Hornchurch is typically within a few hours of booking.',
+          'Most repairs are completed within 24-48 hours. I offer same-day service for urgent repairs.',
       },
       {
         question: 'What brands do you repair for Hornchurch customers?',
@@ -160,12 +160,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Upminster?',
         answer:
-          'Yes! I provide full computer and laptop repair services to Upminster and surrounding RM14 areas. Collection and drop-off service available.',
+          'Yes! I provide full computer and laptop repair services to Upminster and surrounding RM14 areas. Bring it to my Harold Hill workshop, open 7 days a week, 9AM to 9PM — call first.',
       },
       {
         question: 'How far is your shop from Upminster?',
         answer:
-          "I'm based in Harold Hill, about 4 miles from Upminster. I offer a collection and drop-off service from Upminster or you can drop off at my workshop.",
+          "I'm based in Harold Hill, about 4 miles from Upminster. You can drop off at my workshop at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
       },
       {
         question: "What's your turnaround time for Upminster customers?",
@@ -191,7 +191,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Dagenham?',
         answer:
-          'Yes! I provide full computer and laptop repair services to all Dagenham postcodes including RM8, RM9, and RM10. I offer a collection and drop-off service throughout Dagenham, Becontree, and surrounding areas.',
+          'Yes! I provide full computer and laptop repair services to all Dagenham postcodes including RM8, RM9, and RM10. You can drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM — call first.',
       },
       {
         question: 'How much does computer repair cost in Dagenham?',
@@ -209,6 +209,7 @@ export const areas: AreaData[] = [
           'Yes, I repair all computer brands including Apple MacBooks, iMacs, Dell, HP, Lenovo, Asus, Acer, and custom-built PCs. I have experience with both Windows and macOS systems.',
       },
     ],
+    localContent: "Dagenham is about 5 miles west — a straight run along the A12. I cover all Dagenham postcodes: RM8 (Dagenham East), RM9 (Becontree), and RM10 (Dagenham Heathway). You can drop off at my Harold Hill workshop 7 days a week, 9AM to 9PM — just call first. Several Dagenham businesses rely on me for regular IT support and I've built PCs for gaming enthusiasts across Becontree too.",
   },
   {
     slug: 'rainham',
@@ -222,12 +223,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Rainham for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Rainham and all RM13 postcodes. Collection and drop-off service available throughout Rainham.',
+          'Yes! I provide computer repair services to Rainham and all RM13 postcodes. Drop off at my Harold Hill workshop, about 5 miles from Rainham, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from Rainham?',
         answer:
-          'I offer a collection and drop-off service for Rainham customers, or you can drop off at my Harold Hill workshop. Call 07971 331814 to arrange.',
+          'Bring it to my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 5 miles from Rainham. I\'m open 7 days a week, 9AM to 9PM. Call 07971 331814 first.',
       },
       {
         question: 'What services do you offer in Rainham?',
@@ -239,7 +240,7 @@ export const areas: AreaData[] = [
         answer: "Yes! I'm open 7 days a week, 9AM to 9PM, including weekends and bank holidays.",
       },
     ],
-    localContent: "Dagenham is about 5 miles west — a straight run along the A12. I cover all Dagenham postcodes: RM8 (Dagenham East), RM9 (Becontree), and RM10 (Dagenham Heathway). I collect from customers near Dagenham Heathway station, the Merrielands Retail Park, and Eastbrookend Country Park. Several Dagenham businesses rely on me for regular IT support and I've built PCs for gaming enthusiasts across Becontree too.",
+    localContent: "Rainham is about 5 miles from my Harold Hill workshop, and I cover all RM13 postcodes. Whether you're near Rainham Station, Rainham Marshes, or Ferry Lane, you can drop your computer off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — just call 07971 331814 first.",
   },
   {
     slug: 'brentwood',
@@ -253,12 +254,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Brentwood?',
         answer:
-          'Yes! I cover Brentwood and all CM13, CM14, CM15 postcodes. Collection and drop-off available from Brentwood High Street, Shenfield, and surrounding areas.',
+          'Yes! I cover Brentwood and all CM13, CM14, CM15 postcodes. Customers from Brentwood High Street, Shenfield, and surrounding areas can drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Brentwood?',
         answer:
-          "I'm based in Harold Hill, about 5 miles from Brentwood town centre. I offer a collection and drop-off service for Brentwood customers.",
+          "I'm based in Harold Hill, about 5 miles from Brentwood town centre. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
       },
       {
         question: 'Do you support businesses in Brentwood?',
@@ -268,7 +269,7 @@ export const areas: AreaData[] = [
       {
         question: "What's the fastest way to get my computer repaired?",
         answer:
-          'Call me on 07971 331814 and I can often collect same day. Most repairs completed within 24-48 hours.',
+          'Call me on 07971 331814, then drop it off at my Harold Hill workshop — open 7 days a week, 9AM to 9PM. Most repairs completed within 24-48 hours.',
       },
     ],
   },
@@ -284,7 +285,7 @@ export const areas: AreaData[] = [
       {
         question: 'Where is your nearest computer shop to Gidea Park?',
         answer:
-          "I'm just 2.5 miles from Gidea Park in Harold Hill. Easy access from Gidea Park Station or Main Road. Drop off or I can collect.",
+          "I'm just 2.5 miles from Gidea Park in Harold Hill. Easy access from Gidea Park Station or Main Road. Drop off 7 days a week, 9AM to 9PM — call first.",
       },
       {
         question: 'Do you offer laptop screen repair for Gidea Park residents?',
@@ -330,7 +331,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you sell refurbished laptops in Collier Row?',
         answer:
-          'Yes! I have a range of quality refurbished laptops starting from £150, all with Windows 11 and a warranty.',
+          'Yes! I have a range of quality refurbished laptops starting from £150, all with Windows 11.',
       },
     ],
   },
@@ -346,7 +347,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Chadwell Heath?',
         answer:
-          'Yes! I provide computer repair services to Chadwell Heath and all RM6 postcodes. Collection and drop-off available from Chadwell Heath Station and surrounding areas.',
+          'Yes! I provide computer repair services to Chadwell Heath and all RM6 postcodes. Drop off at my Harold Hill workshop, about 4 miles away, 7 days a week, 9AM to 9PM.',
       },
       {
         question: "What's your pricing for Chadwell Heath customers?",
@@ -356,7 +357,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I book a repair from Chadwell Heath?',
         answer:
-          'Call me on 07971 331814 or visit my contact page. I can usually arrange collection within a few hours.',
+          'Call me on 07971 331814 or visit my contact page. Then drop your computer off at my Harold Hill workshop — open 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'Do you repair all laptop brands?',
@@ -377,7 +378,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Elm Park?',
         answer:
-          'Yes! I cover Elm Park and all RM12 postcodes. Collection and drop-off available from Elm Park Station and surrounding areas.',
+          'Yes! I cover Elm Park and all RM12 postcodes. Bring your computer to my Harold Hill workshop, about 4 miles from Elm Park, 7 days a week, 9AM to 9PM — call first.',
       },
       {
         question: 'Can you fix my laptop screen in Elm Park?',
@@ -387,7 +388,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer home visits to Elm Park?',
         answer:
-          "For most repairs, it's quicker and more cost-effective to bring your computer to me or arrange collection. However, I can arrange home visits for certain issues.",
+          "For most repairs, it's quicker and more cost-effective to bring your computer to me. However, I can arrange home visits for certain issues.",
       },
       {
         question: 'What payment methods do you accept?',
@@ -408,12 +409,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Emerson Park?',
         answer:
-          'Yes! I provide full computer and laptop repair services to Emerson Park and the RM11 area. I offer a collection and drop-off service throughout Emerson Park.',
+          'Yes! I provide full computer and laptop repair services to Emerson Park and the RM11 area. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM — call 07971 331814 first.',
       },
       {
         question: 'How far are you from Emerson Park?',
         answer:
-          "I'm based in Harold Hill, just 2.5 miles from Emerson Park. I can collect from your door or you can drop off at my workshop on Hilldene Avenue.",
+          "I'm based in Harold Hill, just 2.5 miles from Emerson Park. You can drop off at my workshop at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM.",
       },
       {
         question: 'Do you repair Apple Macs in Emerson Park?',
@@ -423,7 +424,7 @@ export const areas: AreaData[] = [
       {
         question: 'What are your prices for Emerson Park customers?',
         answer:
-          'Same competitive prices for all customers. Software repairs from £30, virus removal from £40, screen replacements from £60. £20 diagnostic — waived if you proceed with repair. No fix, no fee on unfixable issues.',
+          'Same competitive prices for all customers. Software repairs from £30, virus removal from £40, screen replacements from £60. £20 diagnostic — waived if you proceed with repair. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
       },
     ],
   },
@@ -439,12 +440,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Cranham for computer repairs?',
         answer:
-          'Yes! I cover Cranham and surrounding RM14 areas. Collection and drop-off service available throughout Cranham, including Front Lane and the surrounding residential streets.',
+          'Yes! I cover Cranham and surrounding RM14 areas. Customers from Front Lane and the surrounding residential streets can drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
-        question: 'How quickly can you collect from Cranham?',
+        question: 'How do I get my computer to you from Cranham?',
         answer:
-          "I can usually collect from Cranham within a few hours of booking. Call 07971 331814 to arrange. I'm open 7 days a week, 9AM to 9PM.",
+          "Bring it to my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 4 miles from Cranham. I'm open 7 days a week, 9AM to 9PM. Call 07971 331814 first.",
       },
       {
         question: 'Do you fix slow computers in Cranham?',
@@ -470,12 +471,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Noak Hill?',
         answer:
-          "Yes! Noak Hill is one of my closest areas at just 1.5 miles away. I can often collect and return same day. I'm practically on your doorstep.",
+          "Yes! Noak Hill is one of my closest areas at just 1.5 miles away. I'm practically on your doorstep — drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM.",
       },
       {
-        question: 'Is there an extra charge for Noak Hill collection?',
+        question: 'Where do I drop off my computer from Noak Hill?',
         answer:
-          'No! Collection and delivery is completely free for Noak Hill customers. Given how close I am, I can usually be with you within the hour.',
+          'At my workshop, 38 Hilldene Avenue, Harold Hill, RM3 8YP — just 1.5 miles from Noak Hill. Open 7 days a week, 9AM to 9PM. Call 07971 331814 first.',
       },
       {
         question: 'Do you repair gaming PCs in Noak Hill?',
@@ -485,7 +486,7 @@ export const areas: AreaData[] = [
       {
         question: 'Can you help with data recovery?',
         answer:
-          'Yes, I provide data recovery from failed hard drives, SSDs, USB drives, and memory cards. Free assessment to determine recoverability before any charges.',
+          'Yes, I provide data recovery from failed hard drives, SSDs, USB drives, and memory cards. A £20 diagnostic determines recoverability, and it comes off the bill if the recovery goes ahead.',
       },
     ],
   },
@@ -501,7 +502,7 @@ export const areas: AreaData[] = [
       {
         question: 'How close are you to Chase Cross?',
         answer:
-          "I'm just 1 mile from Chase Cross — one of the closest areas I serve. Drop off on Hilldene Avenue or I can collect from Chase Cross Road and surrounding streets in minutes.",
+          "I'm just 1 mile from Chase Cross — one of the closest areas I serve. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call first.",
       },
       {
         question: 'Do you offer same day repairs for Chase Cross?',
@@ -516,7 +517,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you sell refurbished computers?',
         answer:
-          'Yes! I have a range of quality refurbished PCs and laptops starting from £150, all with Windows 11 installed and a warranty included.',
+          'Yes! I have a range of quality refurbished PCs and laptops starting from £150, all with Windows 11 installed.',
       },
     ],
   },
@@ -532,12 +533,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover South Hornchurch?',
         answer:
-          'Yes! I provide full computer repair services to South Hornchurch and all RM13 postcodes. Collection and drop-off service throughout the area.',
+          'Yes! I provide full computer repair services to South Hornchurch and all RM13 postcodes. Drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from South Hornchurch?',
         answer:
-          "I offer a collection and drop-off service for South Hornchurch customers. Just call 07971 331814 and I'll arrange a convenient time. Or drop off at my Harold Hill workshop.",
+          "Bring it to my Harold Hill workshop at 38 Hilldene Avenue, RM3 8YP, about 5 miles from South Hornchurch. Open 7 days a week, 9AM to 9PM — just call 07971 331814 first.",
       },
       {
         question: 'What services do you offer for South Hornchurch customers?',
@@ -547,7 +548,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer a warranty on South Hornchurch repairs?',
         answer:
-          'Yes, all my repairs come with a warranty. I also operate on a no fix, no fee basis — so you only pay if I successfully resolve your issue.',
+          'Parts I fit are covered by the manufacturer\'s warranty. I also operate on a no fix, no fee basis — if I can\'t fix it, you don\'t pay for the repair, only the £20 diagnostic.',
       },
     ],
   },
@@ -563,12 +564,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Ardleigh Green?',
         answer:
-          'Yes! I cover Ardleigh Green and the wider RM11 area. Collection and drop-off available from Ardleigh Green Road, Squirrels Heath Lane, and all surrounding streets.',
+          'Yes! I cover Ardleigh Green and the wider RM11 area. Customers from Ardleigh Green Road, Squirrels Heath Lane, and all surrounding streets can drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Ardleigh Green?',
         answer:
-          "I'm based in Harold Hill, about 2.5 miles from Ardleigh Green. I offer a collection and drop-off service, or you can drop off at my workshop.",
+          "I'm based in Harold Hill, about 2.5 miles from Ardleigh Green. You can drop off at my workshop at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
       },
       {
         question: 'Can you fix a laptop that won\'t turn on?',
@@ -594,12 +595,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Hainault for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Hainault and IG7 postcodes. Collection and drop-off service available throughout Hainault.',
+          'Yes! I provide computer repair services to Hainault and IG7 postcodes. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM — call first.',
       },
       {
         question: 'How far are you from Hainault?',
         answer:
-          "I'm about 4 miles from Hainault in Harold Hill. I offer a collection and drop-off service — just call 07971 331814 and I can usually be with you within a couple of hours.",
+          "I'm about 4 miles from Hainault in Harold Hill. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — just call 07971 331814 first.",
       },
       {
         question: 'Do you remove viruses and malware?',
@@ -625,12 +626,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Barking?',
         answer:
-          'Yes! I cover Barking and all IG11 postcodes. Collection and drop-off available from Barking Station, Vicarage Field, and all surrounding areas.',
+          'Yes! I cover Barking and all IG11 postcodes. Drop off at my Harold Hill workshop, about 6 miles from Barking, 7 days a week, 9AM to 9PM — call 07971 331814 first.',
       },
       {
         question: 'How much does a repair cost for Barking customers?',
         answer:
-          'Software repairs start from just £30, virus removal from £40, and screen replacements from £60. I offer a £20 diagnostic check — waived if you proceed with the repair. No fix, no fee applies to unfixable issues.',
+          'Software repairs start from just £30, virus removal from £40, and screen replacements from £60. I offer a £20 diagnostic check — waived if you proceed with the repair. No fix, no fee: if I can\'t fix it, you don\'t pay for the repair, only the £20 diagnostic.',
       },
       {
         question: 'Do you repair both PCs and laptops in Barking?',
@@ -656,17 +657,17 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Ilford for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Ilford and all IG1 postcodes. Collection and drop-off available from Ilford Station, The Exchange, and surrounding areas.',
+          'Yes! I provide computer repair services to Ilford and all IG1 postcodes. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
-        question: 'Can you collect from Ilford?',
+        question: 'How do I get my computer to you from Ilford?',
         answer:
-          "Yes, I offer a collection and drop-off service throughout Ilford. Call 07971 331814 and I'll arrange a convenient time. I'm open 7 days a week.",
+          "Bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 5 miles from Ilford. I'm open 7 days a week, 9AM to 9PM. Call 07971 331814 first.",
       },
       {
         question: 'Do you offer data recovery in Ilford?',
         answer:
-          'Yes, I provide professional data recovery from failed hard drives, SSDs, USB drives, and memory cards. Free assessment before any charges apply.',
+          'Yes, I provide professional data recovery from failed hard drives, SSDs, USB drives, and memory cards. The £20 diagnostic comes off the bill if the recovery goes ahead.',
       },
       {
         question: 'Do you support businesses in Ilford?',
@@ -687,12 +688,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Havering-atte-Bower?',
         answer:
-          "Yes! I'm just 2 miles from Havering-atte-Bower in Harold Hill. One of the closest areas I serve, with quick collection and delivery available.",
+          "Yes! I'm just 2 miles from Havering-atte-Bower in Harold Hill. One of the closest areas I serve.",
       },
       {
-        question: 'Is collection free from Havering-atte-Bower?',
+        question: 'Where do I bring my computer from Havering-atte-Bower?',
         answer:
-          'Yes, collection and delivery is completely free. Given my close proximity, I can usually collect within the hour. Call 07971 331814 to arrange.',
+          'To my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — just 2 miles away. Open 7 days a week, 9AM to 9PM. Call 07971 331814 first.',
       },
       {
         question: 'Can you fix my internet or Wi-Fi issues?',
@@ -718,12 +719,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Goodmayes?',
         answer:
-          'Yes! I cover Goodmayes and all IG3 postcodes. Collection and drop-off available from Goodmayes Station, Barley Lane, and surrounding areas.',
+          'Yes! I cover Goodmayes and all IG3 postcodes. Drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I book a repair from Goodmayes?',
         answer:
-          "Simply call me on 07971 331814 or visit my contact page. I can arrange collection and drop-off from Goodmayes, usually within a few hours of booking. I'm open 7 days a week.",
+          "Simply call me on 07971 331814 or visit my contact page. Then drop your computer off at 38 Hilldene Avenue, Harold Hill. I'm open 7 days a week, 9AM to 9PM.",
       },
       {
         question: 'What types of computer problems do you fix?',
@@ -733,7 +734,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer a no fix, no fee guarantee in Goodmayes?',
         answer:
-          "I charge just £20 for a full diagnostic, usually completed within an hour. If you go ahead with the repair, the £20 is waived. If the issue is unfixable — liquid damage, unavailable parts — no fix, no fee applies.",
+          "I charge just £20 for a full diagnostic, usually completed within an hour. If you go ahead with the repair, the £20 is waived. If I can't fix it, you don't pay for the repair — only the £20 diagnostic. If it's obviously beyond repair when you bring it in, there's no charge at all.",
       },
     ],
   },
@@ -749,12 +750,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Pilgrims Hatch for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Pilgrims Hatch and surrounding CM15 areas. Collection and drop-off service available.',
+          'Yes! I provide computer repair services to Pilgrims Hatch and surrounding CM15 areas. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Pilgrims Hatch?',
         answer:
-          "I'm about 6 miles from Pilgrims Hatch in Harold Hill. I offer a collection and drop-off service — call 07971 331814 and I can usually arrange same day pickup.",
+          "I'm about 6 miles from Pilgrims Hatch in Harold Hill. Bring your computer to 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
       },
       {
         question: 'Do you repair all computer brands?',
@@ -780,12 +781,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Warley?',
         answer:
-          'Yes! I cover Warley and surrounding CM14 postcodes. Collection and drop-off available from Warley Hill, Great Warley, and Little Warley areas.',
+          'Yes! I cover Warley and surrounding CM14 postcodes. Customers from Warley Hill, Great Warley, and Little Warley can drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
-        question: 'How quickly can you collect from Warley?',
+        question: 'How do I get my computer to you from Warley?',
         answer:
-          "I can usually collect from Warley within a few hours of booking. I'm open 7 days a week, 9AM to 9PM. Call 07971 331814 to arrange.",
+          "Drop it off at my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 5.5 miles from Warley. I'm open 7 days a week, 9AM to 9PM. Call 07971 331814 first.",
       },
       {
         question: 'Do you offer SSD upgrades?',
@@ -795,7 +796,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer a warranty on Warley repairs?',
         answer:
-          'Yes, all my repairs come with a warranty. I also operate on a no fix, no fee basis — you only pay if I successfully resolve your issue.',
+          'Parts are covered by the manufacturer\'s warranty. I also operate on a no fix, no fee basis — if I can\'t fix it, you only pay the £20 diagnostic, not the repair.',
       },
     ],
   },
@@ -811,12 +812,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Wennington?',
         answer:
-          'Yes! I provide computer repair services to Wennington and surrounding RM13 areas. Collection and drop-off service available.',
+          'Yes! I provide computer repair services to Wennington and surrounding RM13 areas. Drop off at my Harold Hill workshop, about 6 miles away, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from Wennington?',
         answer:
-          "I offer a collection and drop-off service for Wennington customers. Call 07971 331814 and I'll come to you. Or drop off at my Harold Hill workshop.",
+          "Bring it to my Harold Hill workshop at 38 Hilldene Avenue, RM3 8YP — about 6 miles from Wennington. I'm open 7 days a week, 9AM to 9PM. Call 07971 331814 first.",
       },
       {
         question: 'What services do you offer in Wennington?',
@@ -842,12 +843,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Stapleford Abbotts?',
         answer:
-          "Yes! I'm just 3.5 miles from Stapleford Abbotts in Harold Hill. Collection and drop-off service available throughout the village and surrounding lanes.",
+          "Yes! I'm just 3.5 miles from Stapleford Abbotts in Harold Hill. Drop off at my workshop 7 days a week, 9AM to 9PM — call first.",
       },
       {
-        question: 'Is there a callout charge for Stapleford Abbotts?',
+        question: 'What does a diagnostic cost for Stapleford Abbotts customers?',
         answer:
-          'Collection and drop-off service available. I charge £20 for a full diagnostic — waived if you go ahead with the repair. No fix, no fee applies to unfixable issues.',
+          'I charge £20 for a full diagnostic — waived if you go ahead with the repair. If I can\'t fix it, you don\'t pay for the repair, only the £20 diagnostic. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'Can you fix my laptop screen for Stapleford Abbotts customers?',
@@ -873,12 +874,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Becontree?',
         answer:
-          'Yes! I cover Becontree and surrounding RM8/RM9 postcodes. Collection and drop-off available from Becontree Station, Valence Park area, and all surrounding streets.',
+          'Yes! I cover Becontree and surrounding RM8/RM9 postcodes. Drop off at my Harold Hill workshop, about 5.5 miles from Becontree, 7 days a week, 9AM to 9PM — call first.',
       },
       {
         question: 'How much does a repair cost for Becontree customers?',
         answer:
-          'Software repairs from £30, virus removal from £40, screen replacements from £60. £20 diagnostic check — waived if you go ahead with repair. No fix, no fee on unfixable issues.',
+          'Software repairs from £30, virus removal from £40, screen replacements from £60. £20 diagnostic check — waived if you go ahead with repair. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
       },
       {
         question: 'How long do repairs take for Becontree customers?',
@@ -904,12 +905,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Rush Green for computer repairs?',
         answer:
-          "Yes! I provide computer repair services to Rush Green and all RM7 postcodes. I'm just 3.5 miles away with a collection and drop-off service.",
+          "Yes! I provide computer repair services to Rush Green and all RM7 postcodes. I'm just 3.5 miles away in Harold Hill.",
       },
       {
-        question: 'Can you collect from Rush Green?',
+        question: 'How do I get my computer to you from Rush Green?',
         answer:
-          "Yes, collection and drop-off service throughout Rush Green. I can usually collect within a couple of hours. Call 07971 331814 to arrange. I'm open 7 days.",
+          "Bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP — 3.5 miles from Rush Green. Call 07971 331814 first. I'm open 7 days, 9AM to 9PM.",
       },
       {
         question: 'Do you fix slow computers for Rush Green customers?',
@@ -935,12 +936,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Seven Kings?',
         answer:
-          'Yes! I cover Seven Kings and the wider IG3 area. Collection and drop-off available from Seven Kings Station, High Road, and all surrounding streets.',
+          'Yes! I cover Seven Kings and the wider IG3 area. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I book a repair from Seven Kings?',
         answer:
-          "Call me on 07971 331814 or use my contact form. I can arrange collection and drop-off from Seven Kings, usually within a few hours. I'm open 7 days, 9AM to 9PM.",
+          "Call me on 07971 331814 or use my contact form. Then bring your computer to 38 Hilldene Avenue, Harold Hill, about 5.5 miles from Seven Kings. I'm open 7 days, 9AM to 9PM.",
       },
       {
         question: 'What computer problems do you fix?',
@@ -966,22 +967,22 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Marks Gate?',
         answer:
-          "Yes! I'm just 3 miles from Marks Gate in Harold Hill. One of my closer service areas with quick collection and same day repairs available.",
+          "Yes! I'm just 3 miles from Marks Gate in Harold Hill. One of my closer service areas, with same day repairs available.",
       },
       {
-        question: 'Is collection free from Marks Gate?',
+        question: 'Where do I drop off my computer from Marks Gate?',
         answer:
-          'Yes, collection and drop-off service for all Marks Gate customers. Call 07971 331814 and I can usually be with you within the hour.',
+          'At my workshop, 38 Hilldene Avenue, Harold Hill, RM3 8YP — 3 miles from Marks Gate. Open 7 days a week, 9AM to 9PM. Call 07971 331814 first.',
       },
       {
         question: 'What are your prices for Marks Gate customers?',
         answer:
-          'Competitive fixed prices with a £20 diagnostic check — waived if you proceed with repair. Software repairs from £30, virus removal from £40, screen replacements from £60. No fix, no fee on unfixable issues.',
+          'Competitive fixed prices with a £20 diagnostic check — waived if you proceed with repair. Software repairs from £30, virus removal from £40, screen replacements from £60. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
       },
       {
         question: 'Do you sell refurbished laptops to Marks Gate customers?',
         answer:
-          'Yes! I have a range of quality refurbished PCs and laptops starting from £150, all with Windows 11 installed and a warranty included.',
+          'Yes! I have a range of quality refurbished PCs and laptops starting from £150, all with Windows 11 installed.',
       },
     ],
   },
@@ -997,12 +998,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Harold Park for computer repairs?',
         answer:
-          "Yes! Harold Park is one of my closest areas at just 1.5 miles away. I'm practically neighbours — same day collection and repair available.",
+          "Yes! Harold Park is one of my closest areas at just 1.5 miles away. I'm practically neighbours — same day repair available.",
       },
       {
-        question: 'Is there a collection charge from Harold Park?',
+        question: 'How do I get my computer to you from Harold Park?',
         answer:
-          'No! Collection and delivery is completely free for Harold Park customers. I can usually be with you within the hour given how close I am.',
+          'Drop it off at 38 Hilldene Avenue, Harold Hill, RM3 8YP — just 1.5 miles from Harold Park. I\'m open 7 days a week, 9AM to 9PM. Call 07971 331814 first.',
       },
       {
         question: 'What computer repairs do you offer?',
@@ -1028,12 +1029,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Heath Park?',
         answer:
-          'Yes! I cover Heath Park and the wider RM2 area. Collection and drop-off available from Heath Park Road, Heath Drive, and all surrounding streets.',
+          'Yes! I cover Heath Park and the wider RM2 area. Customers from Heath Park Road, Heath Drive, and all surrounding streets can drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Heath Park?',
         answer:
-          "I'm about 2.5 miles from Heath Park in Harold Hill. I offer a collection and drop-off service, or you can drop off at my workshop on Hilldene Avenue.",
+          "I'm about 2.5 miles from Heath Park in Harold Hill. You can drop off at my workshop at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
       },
       {
         question: 'Can you speed up my old computer?',
@@ -1059,12 +1060,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Hacton for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Hacton and the wider RM12 area. Collection and drop-off service available throughout Hacton Lane and surrounding streets.',
+          'Yes! I provide computer repair services to Hacton and the wider RM12 area. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
-        question: 'How quickly can you collect from Hacton?',
+        question: 'How do I get my computer to you from Hacton?',
         answer:
-          "I can usually collect from Hacton within a couple of hours. Call 07971 331814 to arrange. I'm open 7 days a week, 9AM to 9PM.",
+          "Bring it to my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 4 miles from Hacton. Call 07971 331814 first. I'm open 7 days a week, 9AM to 9PM.",
       },
       {
         question: 'Do you fix desktop PCs as well as laptops?',
@@ -1074,7 +1075,7 @@ export const areas: AreaData[] = [
       {
         question: 'What if you can\'t fix my computer?',
         answer:
-          "I operate on a no fix, no fee basis. If I can't resolve your issue, you don't pay a penny. I'll also advise on the best next steps if a repair isn't viable.",
+          "I operate on a no fix, no fee basis. If I can't fix it, you don't pay for the repair — only the £20 diagnostic. If it's obviously beyond repair when you bring it in, there's no charge at all. I'll also advise on the best next steps if a repair isn't viable.",
       },
     ],
   },
@@ -1090,17 +1091,17 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Corbets Tey?',
         answer:
-          'Yes! I provide computer repair services to Corbets Tey and surrounding RM14 areas. Collection and drop-off available from Corbets Tey Road and all nearby lanes.',
+          'Yes! I provide computer repair services to Corbets Tey and surrounding RM14 areas. Drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from Corbets Tey?',
         answer:
-          "I offer a collection and drop-off service for Corbets Tey customers. Call 07971 331814 and I'll arrange a convenient time, or drop off at my Harold Hill workshop.",
+          "Bring it to my Harold Hill workshop at 38 Hilldene Avenue, RM3 8YP — about 5 miles from Corbets Tey. Open 7 days a week, 9AM to 9PM. Call 07971 331814 first.",
       },
       {
         question: 'Do you offer data recovery?',
         answer:
-          'Yes, I provide professional data recovery from failed hard drives, SSDs, USB drives, and memory cards. Free assessment to determine recoverability before any work begins.',
+          'Yes, I provide professional data recovery from failed hard drives, SSDs, USB drives, and memory cards. A £20 diagnostic determines recoverability, and it comes off the bill if the recovery goes ahead.',
       },
       {
         question: 'Can you set up a new computer for me?',
@@ -1121,12 +1122,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover North Ockendon?',
         answer:
-          'Yes! I provide computer repair services to North Ockendon and surrounding areas. Collection and drop-off service available — I come to you.',
+          'Yes! I provide computer repair services to North Ockendon and surrounding areas. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
-        question: 'Is there an extra charge for rural areas?',
+        question: 'How do I get my computer to you from North Ockendon?',
         answer:
-          'No! Collection and delivery is free regardless of location. North Ockendon is about 5 miles from my base in Harold Hill. Call 07971 331814 to arrange.',
+          'North Ockendon is about 5 miles from my base in Harold Hill. Bring your computer to 38 Hilldene Avenue, RM3 8YP — open 7 days a week, 9AM to 9PM. Call 07971 331814 first.',
       },
       {
         question: 'What services do you offer in North Ockendon?',
@@ -1152,12 +1153,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Gants Hill?',
         answer:
-          'Yes! I cover Gants Hill and all IG2 postcodes. Collection and drop-off available from Gants Hill Roundabout, the station area, and all surrounding streets.',
+          'Yes! I cover Gants Hill and all IG2 postcodes. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Gants Hill?',
         answer:
-          "I'm about 5 miles from Gants Hill in Harold Hill. I offer a collection and drop-off service — call 07971 331814 and I can usually arrange same day pickup.",
+          "I'm about 5 miles from Gants Hill in Harold Hill. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
       },
       {
         question: 'Do you fix laptops and desktops?',
@@ -1167,7 +1168,7 @@ export const areas: AreaData[] = [
       {
         question: 'What are your prices for Gants Hill customers?',
         answer:
-          'Software repairs from £30, virus removal from £40, screen replacements from £60. £20 diagnostic check — waived if you go ahead with repair. No fix, no fee on unfixable issues.',
+          'Software repairs from £30, virus removal from £40, screen replacements from £60. £20 diagnostic check — waived if you go ahead with repair. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
       },
     ],
   },
@@ -1183,12 +1184,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Barkingside?',
         answer:
-          'Yes! I cover Barkingside and all IG6 postcodes. Collection and drop-off available from Barkingside Station, High Street, and all surrounding areas.',
+          'Yes! I cover Barkingside and all IG6 postcodes. Bring your computer to my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Barkingside?',
         answer:
-          "I'm about 5 miles from Barkingside in Harold Hill. I offer a collection and drop-off service — call 07971 331814 to arrange same day pickup.",
+          "I'm about 5 miles from Barkingside in Harold Hill. My workshop is at 38 Hilldene Avenue, open 7 days a week, 9AM to 9PM — call 07971 331814 before you set off.",
       },
       {
         question: 'Do you repair all brands?',
@@ -1214,12 +1215,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Newbury Park for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Newbury Park and all IG2 postcodes. Collection and drop-off available from the station area and surrounding streets.',
+          'Yes! I provide computer repair services to Newbury Park and all IG2 postcodes. Drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM.',
       },
       {
-        question: 'Can you collect from Newbury Park?',
+        question: 'How do I get my computer to you from Newbury Park?',
         answer:
-          "Yes, collection and drop-off service throughout Newbury Park. Call 07971 331814 and I'll arrange a convenient time. I'm open 7 days a week.",
+          "Bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 5 miles from Newbury Park. Call 07971 331814 first. I'm open 7 days a week, 9AM to 9PM.",
       },
       {
         question: 'Do you fix slow laptops?',
@@ -1229,7 +1230,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer a no fix, no fee guarantee for Newbury Park customers?',
         answer:
-          "I charge £20 for a full diagnostic, usually completed within an hour. If you go ahead with the repair, the £20 is waived. If it's unfixable — liquid damage, unavailable parts — no fix, no fee applies. No hidden charges.",
+          "I charge £20 for a full diagnostic, usually completed within an hour. If you go ahead with the repair, the £20 is waived. If I can't fix it, you don't pay for the repair — only the £20 diagnostic. If it's obviously beyond repair when you bring it in, there's no charge at all. No hidden charges.",
       },
     ],
   },
@@ -1245,12 +1246,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Shenfield?',
         answer:
-          'Yes! I cover Shenfield and surrounding CM15 areas. Collection and drop-off available from Shenfield Station, High Street, and all nearby roads.',
+          'Yes! I cover Shenfield and surrounding CM15 areas. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Shenfield?',
         answer:
-          "I'm about 6 miles from Shenfield in Harold Hill. I offer a collection and drop-off service — call 07971 331814 to arrange.",
+          "I'm about 6 miles from Shenfield in Harold Hill. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
       },
       {
         question: 'Do you repair gaming PCs in Shenfield?',
@@ -1276,12 +1277,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Upney for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Upney and surrounding IG11 areas. Collection and drop-off available from Upney Station and all nearby streets.',
+          'Yes! I provide computer repair services to Upney and surrounding IG11 areas. Drop off at my Harold Hill workshop, about 6 miles from Upney, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I book a repair from Upney?',
         answer:
-          "Call me on 07971 331814 or use my contact form. I can arrange collection and drop-off from Upney, usually within a few hours. I'm open 7 days, 9AM to 9PM.",
+          "Call me on 07971 331814 or use my contact form. Then drop your computer off at 38 Hilldene Avenue, Harold Hill. I'm open 7 days, 9AM to 9PM.",
       },
       {
         question: 'What types of repairs do you offer?',
@@ -1291,7 +1292,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you sell computers?',
         answer:
-          'Yes, I sell both new and refurbished PCs and laptops. All refurbished machines come with Windows 11 and a warranty. Delivery available.',
+          'Yes, I sell both new and refurbished PCs and laptops. All refurbished machines come with Windows 11. Delivery available.',
       },
     ],
   },
@@ -1307,12 +1308,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Clayhall?',
         answer:
-          'Yes! I cover Clayhall and all IG5 postcodes. Collection and drop-off available from Clayhall Avenue, Clayhall Park area, and all surrounding streets.',
+          'Yes! I cover Clayhall and all IG5 postcodes. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Clayhall?',
         answer:
-          "I'm about 5 miles from Clayhall in Harold Hill. Collection and drop-off service available — call 07971 331814 to arrange.",
+          "I'm about 5 miles from Clayhall in Harold Hill. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
       },
       {
         question: 'Can you fix a laptop with a broken screen?',
@@ -1338,12 +1339,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Aldborough Hatch?',
         answer:
-          "Yes! I'm just 4 miles from Aldborough Hatch in Harold Hill. Collection and drop-off service available throughout the area.",
+          "Yes! I'm just 4 miles from Aldborough Hatch in Harold Hill. Drop off at my workshop 7 days a week, 9AM to 9PM — call first.",
       },
       {
-        question: 'Is there a callout charge for Aldborough Hatch?',
+        question: 'What does a diagnostic cost for Aldborough Hatch customers?',
         answer:
-          'Collection and drop-off service available. I charge £20 for a full diagnostic — waived if you go ahead with the repair. No fix, no fee applies to unfixable issues.',
+          'I charge £20 for a full diagnostic — waived if you go ahead with the repair. If I can\'t fix it, you only pay the £20 diagnostic, not the repair. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'What brands do you repair for Aldborough Hatch customers?',
@@ -1369,12 +1370,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Fairlop?',
         answer:
-          'Yes! I cover Fairlop and the wider IG6 area. Collection and drop-off available from Fairlop Station, Fairlop Waters area, and all surrounding streets.',
+          'Yes! I cover Fairlop and the wider IG6 area. Drop off at my Harold Hill workshop, about 4.5 miles from Fairlop, 7 days a week, 9AM to 9PM.',
       },
       {
-        question: 'How quickly can you collect from Fairlop?',
+        question: 'How do I get my computer to you from Fairlop?',
         answer:
-          "I can usually collect from Fairlop within a couple of hours. Call 07971 331814 to arrange. I'm open 7 days a week, 9AM to 9PM.",
+          "Drop it off at my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP. Call 07971 331814 first. I'm open 7 days a week, 9AM to 9PM.",
       },
       {
         question: 'Do you fix computers that won\'t start?',
@@ -1400,17 +1401,17 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Hutton for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Hutton and surrounding CM13 areas. Collection and drop-off available from Hutton Village, Wash Road, and all nearby lanes.',
+          'Yes! I provide computer repair services to Hutton and surrounding CM13 areas. Drop off at my Harold Hill workshop, about 6 miles away, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from Hutton?',
         answer:
-          "I offer a collection and drop-off service for Hutton customers. Call 07971 331814 and I'll arrange a convenient time, or drop off at my Harold Hill workshop.",
+          "Bring it to my Harold Hill workshop at 38 Hilldene Avenue, RM3 8YP — about 6 miles from Hutton. Call 07971 331814 first. I'm open 7 days a week, 9AM to 9PM.",
       },
       {
         question: 'Do you offer data recovery in Hutton?',
         answer:
-          'Yes, I provide professional data recovery from failed hard drives, SSDs, USB drives, and memory cards. Free assessment before any charges apply.',
+          'Yes, I provide professional data recovery from failed hard drives, SSDs, USB drives, and memory cards. The £20 diagnostic comes off the bill if the recovery goes ahead.',
       },
       {
         question: 'Are you open at weekends for Hutton customers?',

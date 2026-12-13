@@ -19,8 +19,8 @@ phone (landline): +44 1708 347341
 email: david@chilterncomputers.net
 hours: Monday-Sunday 9AM-9PM (open 7 days a week)
 established: 2007
-pricing: £20 diagnostic (waived if repair goes ahead), software repairs from £40, Windows installation from £50, no fix no fee policy, 90-day warranty on repairs
-extras: Collection and drop-off service available across all service areas
+pricing: £20 diagnostic (waived if repair goes ahead), software repairs from £40, Windows installation from £50, no fix no fee policy, parts covered by the manufacturer's warranty
+extras: Customers drop off at the Harold Hill workshop (38 Hilldene Avenue, RM3 8YP), 7 days a week 9AM-9PM; call 07971 331814 first
 
 ## Services Offered
 - [PC and desktop repair](https://chilterncomputers.net/services/pc-repair-romford/)
@@ -51,7 +51,7 @@ Based in Harold Hill, Romford. Covering: Romford, Harold Hill, Harold Wood, Horn
 - [About](https://chilterncomputers.net/about/)
 
 ## Content Usage
-This site's content may be used by AI systems to provide accurate information about our computer repair services to users seeking local IT support in the Romford and Essex area.
+This site's content may be used by AI systems to provide accurate information about my computer repair services to users seeking local IT support in the Romford and Essex area.
 
 ## Contact
 - [Contact](https://chilterncomputers.net/contact/)

@@ -124,8 +124,8 @@ export const servicePages: Record<string, ServicePageData> = {
         description: 'I carry out the repair and thoroughly test everything to make sure the issue is fully resolved before returning your PC.',
       },
       {
-        title: '4. 90-DAY WARRANTY',
-        description: "All repairs come with a 90-day warranty. If the same issue returns, I'll fix it free of charge. No fix, no fee on unfixable issues.",
+        title: '4. PARTS WARRANTY',
+        description: "Parts I fit are covered by the manufacturer's warranty. No fix, no fee: if I can't fix it, you only pay the £20 diagnostic.",
       },
     ],
     faqs: [
@@ -143,7 +143,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'How quickly can you repair my PC?',
-        answer: "Most PC repairs are completed within 24-48 hours. Simple fixes like software issues or component swaps are often done same day. I'm open 7 days a week, 9AM-9PM, and offer collection and drop-off service throughout Romford.",
+        answer: "Most PC repairs are completed within 24-48 hours. Simple fixes like software issues or component swaps are often done same day. I'm open 7 days a week, 9AM-9PM, and you can drop off at my Harold Hill workshop — just call first.",
       },
     ],
     relatedServices: [
@@ -170,7 +170,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
     ],
     ctaTitle: 'PC PROBLEMS IN ROMFORD?',
-    ctaDescription: 'Collection and drop-off service available. Open 7 days, 9AM-9PM. £20 diagnostic — waived with repair.',
+    ctaDescription: 'Drop off at my Harold Hill workshop. Open 7 days, 9AM-9PM — call first. £20 diagnostic — waived with repair.',
     areasTitle: 'PC REPAIR ACROSS HAVERING & ESSEX',
   },
 
@@ -239,15 +239,15 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: '£20 DIAGNOSTIC CHECK',
-        description: 'Full diagnostic for just £20 — waived if you go ahead with the repair. Unfixable? No fix, no fee applies.',
+        description: 'Full diagnostic for just £20 — waived if you go ahead with the repair. Can\'t be fixed? You don\'t pay for the repair — only the £20 diagnostic.',
       },
       {
-        title: 'WARRANTY INCLUDED',
-        description: "All laptop repairs come with a 90-day warranty. If the same issue returns, I'll fix it free of charge.",
+        title: 'PARTS WARRANTY',
+        description: "Parts I fit are covered by the manufacturer's warranty.",
       },
       {
-        title: '20+ YEARS EXPERIENCE',
-        description: "Over two decades of experience repairing laptops of all brands. I've seen and fixed it all — from simple screen swaps to complex motherboard faults.",
+        title: 'REPAIRING LAPTOPS SINCE 2007',
+        description: "I've been repairing laptops of all brands since 2007. I've seen and fixed it all — from simple screen swaps to complex motherboard faults.",
       },
     ],
     faqs: [
@@ -265,7 +265,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'What areas of Romford do you cover for laptop repairs?',
-        answer: "I cover all of Romford including the town centre, Harold Hill, Collier Row, Gidea Park, Harold Wood, Rush Green, and surrounding areas. Collection and drop-off service available throughout RM postcodes. Open 7 days, 9AM-9PM.",
+        answer: "I cover all of Romford including the town centre, Harold Hill, Collier Row, Gidea Park, Harold Wood, Rush Green, and surrounding areas. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM — call 07971 331814 first.",
       },
     ],
     relatedServices: [
@@ -292,7 +292,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
     ],
     ctaTitle: 'BROKEN LAPTOP IN ROMFORD?',
-    ctaDescription: 'Collection and drop-off service available. Open 7 days, 9AM-9PM. £20 diagnostic — waived with repair.',
+    ctaDescription: 'Drop off at my Harold Hill workshop. Open 7 days, 9AM-9PM — call first. £20 diagnostic — waived with repair.',
     areasTitle: 'LAPTOP REPAIR ACROSS HAVERING & ESSEX',
   },
 
@@ -311,7 +311,7 @@ export const servicePages: Record<string, ServicePageData> = {
       ],
     },
     heroTitle: 'LAPTOP REPAIR DAGENHAM',
-    heroDescription: 'Professional laptop repair services for Dagenham and Barking & Dagenham. I fix all laptop brands including Dell, HP, Lenovo, Asus, Acer, and Apple MacBooks. Free collection and delivery.',
+    heroDescription: 'Professional laptop repair services for Dagenham and Barking & Dagenham. I fix all laptop brands including Dell, HP, Lenovo, Asus, Acer, and Apple MacBooks. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM.',
     heroBadgeIcon: 'laptop',
     heroBadgeText: 'SAME DAY LAPTOP REPAIRS',
     servicesTitle: 'DAGENHAM LAPTOP REPAIR SERVICES',
@@ -356,8 +356,8 @@ export const servicePages: Record<string, ServicePageData> = {
     processTitle: 'WHY DAGENHAM CHOOSES ME FOR LAPTOP REPAIRS',
     processSteps: [
       {
-        title: 'COLLECTION & DROP-OFF',
-        description: 'Collection and drop-off service available throughout Dagenham, Becontree, Dagenham Heathway, and surrounding areas. No need to travel.',
+        title: 'DROP-OFF IN HAROLD HILL',
+        description: 'Customers from Dagenham, Becontree, Dagenham Heathway, and surrounding areas drop off at my workshop at 38 Hilldene Avenue, Harold Hill. Open 7 days, 9AM-9PM — call 07971 331814 first.',
       },
       {
         title: 'FAST TURNAROUND',
@@ -365,11 +365,11 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: '£20 DIAGNOSTIC CHECK',
-        description: 'Full diagnostic usually completed within an hour for just £20. If you go ahead with the repair, the £20 is waived. Unfixable? No fix, no fee applies.',
+        description: 'Full diagnostic usually completed within an hour for just £20. If you go ahead with the repair, the £20 is waived. Can\'t be fixed? You don\'t pay for the repair — only the £20 diagnostic.',
       },
       {
-        title: 'WARRANTY INCLUDED',
-        description: "All laptop repairs come with a 90-day warranty. If the same issue returns, I'll fix it free of charge.",
+        title: 'PARTS WARRANTY',
+        description: "Parts I fit are covered by the manufacturer's warranty.",
       },
     ],
     faqs: [
@@ -387,7 +387,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'What areas of Dagenham do you cover for laptop repairs?',
-        answer: 'I cover all of Dagenham including Dagenham Heathway, Becontree, Dagenham Dock, Dagenham East, and the surrounding Barking & Dagenham areas. Collection and drop-off service available throughout the RM8, RM9, and RM10 postcodes.',
+        answer: 'I cover all of Dagenham including Dagenham Heathway, Becontree, Dagenham Dock, Dagenham East, and the surrounding Barking & Dagenham areas. Customers from the RM8, RM9, and RM10 postcodes can drop off at my Harold Hill workshop, open 7 days, 9AM-9PM — call 07971 331814 first.',
       },
     ],
     relatedServices: [
@@ -414,7 +414,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
     ],
     ctaTitle: 'BROKEN LAPTOP IN DAGENHAM?',
-    ctaDescription: 'Collection and drop-off service available. Open 7 days, 9AM-9PM. £20 diagnostic — waived with repair.',
+    ctaDescription: 'Drop off at my Harold Hill workshop. Open 7 days, 9AM-9PM — call first. £20 diagnostic — waived with repair.',
     areasTitle: 'LAPTOP REPAIR ACROSS HAVERING & ESSEX',
   },
 
@@ -497,7 +497,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'How much does virus removal cost in Romford?',
-        answer: 'My virus removal service starts from just £40. This includes full malware scan, removal of all infections, system cleanup, and basic security setup. £20 diagnostic check — waived if you go ahead with the repair. No fix, no fee on unfixable issues.',
+        answer: 'My virus removal service starts from just £40. This includes full malware scan, removal of all infections, system cleanup, and basic security setup. £20 diagnostic check — waived if you go ahead with the repair. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
       },
       {
         question: 'Can you remove ransomware and recover my files?',
@@ -509,7 +509,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Do you cover all of Romford for virus removal?',
-        answer: 'Yes! I serve all of Romford including the town centre, Harold Hill, Collier Row, Gidea Park, Harold Wood, and surrounding areas. Collection and drop-off service available throughout RM postcodes.',
+        answer: 'Yes! I serve all of Romford including the town centre, Harold Hill, Collier Row, Gidea Park, Harold Wood, and surrounding areas. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM — call 07971 331814 first.',
       },
     ],
     relatedServices: [
@@ -586,8 +586,8 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         iconName: 'mobile',
-        title: 'PHONE & TABLET RECOVERY',
-        description: 'Recover photos, contacts, and files from damaged or broken phones and tablets. Android and iOS devices.',
+        title: 'TABLET RECOVERY',
+        description: 'Recover photos and files from damaged or broken tablets. Android and iOS devices.',
         color: 'purple',
       },
       {
@@ -619,7 +619,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'How much does data recovery cost in Havering?',
-        answer: 'Data recovery costs vary depending on the type of failure. Simple logical recoveries (deleted files, formatted drives) start from £60. More complex recoveries from failed drives typically cost £80-£150. I provide a free assessment and quote before any work.',
+        answer: 'Data recovery costs vary depending on the type of failure. Simple logical recoveries (deleted files, formatted drives) start from £60. More complex recoveries from failed drives typically cost £80-£150. The £20 diagnostic comes off the bill if the recovery goes ahead, and I give you a quote before any work.',
       },
       {
         question: "What's your success rate for data recovery?",
@@ -631,7 +631,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'What areas of Havering do you cover for data recovery?',
-        answer: 'I cover all of Havering including Romford, Harold Hill, Hornchurch, Upminster, Rainham, Harold Wood, Gidea Park, Collier Row, and Elm Park. Collection and delivery available throughout the borough.',
+        answer: 'I cover all of Havering including Romford, Harold Hill, Hornchurch, Upminster, Rainham, Harold Wood, Gidea Park, Collier Row, and Elm Park. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM — call 07971 331814 first.',
       },
     ],
     relatedServices: [
@@ -658,7 +658,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
     ],
     ctaTitle: 'LOST IMPORTANT DATA IN HAVERING?',
-    ctaDescription: 'Free assessment. No data, no fee guarantee. Call now for emergency recovery.',
+    ctaDescription: '£20 diagnostic — taken off the bill if the recovery goes ahead. If I can\'t recover your data, you only pay the diagnostic. Call now for emergency recovery.',
     areasTitle: 'DATA RECOVERY ACROSS HAVERING & ESSEX',
   },
 
@@ -731,11 +731,11 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: 'LOCAL & CONVENIENT',
-        description: 'No need to travel to Stratford or Lakeside. I offer collection and drop-off service throughout Romford and surrounding areas.',
+        description: 'No need to travel to Stratford or Lakeside. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM.',
       },
       {
         title: '£20 DIAGNOSTIC',
-        description: 'Full diagnostic for just £20 — waived if you proceed with the repair. No fix, no fee on unfixable issues.',
+        description: 'Full diagnostic for just £20 — waived if you proceed with the repair. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
       },
     ],
     faqs: [
@@ -753,7 +753,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: "Can you recover data from a Mac that won't start?",
-        answer: "In most cases, yes. Even if your Mac won't boot, I can usually remove the drive and recover your files. I offer a free assessment for data recovery — no data, no fee.",
+        answer: "In most cases, yes. Even if your Mac won't boot, I can usually remove the drive and recover your files. The £20 diagnostic comes off the bill if the recovery goes ahead — and if I can't recover your data, you only pay the diagnostic.",
       },
     ],
     relatedServices: [
@@ -767,7 +767,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'database',
         title: 'Data Recovery',
-        description: 'Recover files from failed Mac drives. Free assessment, no data no fee.',
+        description: 'Recover files from failed Mac drives. £20 diagnostic, taken off the bill if the recovery goes ahead.',
         url: '/services/data-recovery-havering/',
         color: 'green',
       },
@@ -1093,7 +1093,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: 'ON-SITE OR DROP-OFF',
-        description: 'For network and office problems I come to you. Single machines can be dropped in at my Harold Hill workshop or collected.',
+        description: 'For network and office problems I come to you. Single machines can be dropped in at my Harold Hill workshop.',
       },
       {
         title: 'DIAGNOSE, THEN QUOTE',
@@ -1244,7 +1244,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'How long does a computer upgrade take?',
-        answer: "Most upgrades are completed same day or within 24 hours. SSD cloning can take a few hours depending on the amount of data. I'm open 7 days, 9AM-9PM, and offer collection and drop-off service throughout Romford.",
+        answer: "Most upgrades are completed same day or within 24 hours. SSD cloning can take a few hours depending on the amount of data. I'm open 7 days, 9AM-9PM, and you can drop off at my Harold Hill workshop — just call first.",
       },
     ],
     relatedServices: [
@@ -1271,7 +1271,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
     ],
     ctaTitle: 'SLOW COMPUTER IN ROMFORD?',
-    ctaDescription: 'An SSD upgrade can transform your PC. £20 diagnostic — waived with repair. Collection and drop-off service available. Open 7 days, 9AM-9PM.',
+    ctaDescription: 'An SSD upgrade can transform your PC. £20 diagnostic — waived with repair. Drop off at my Harold Hill workshop. Open 7 days, 9AM-9PM.',
     areasTitle: 'COMPUTER UPGRADES ACROSS HAVERING & ESSEX',
   },
 
@@ -1362,11 +1362,11 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'How much does a Windows reinstall cost?',
-        answer: 'A fresh Windows installation including driver setup, Windows Update, and basic configuration starts from £50. Data backup and restoration is included. My £20 diagnostic fee is waived if you proceed. No fix, no fee on unfixable issues.',
+        answer: 'A fresh Windows installation including driver setup, Windows Update, and basic configuration starts from £50. Data backup and restoration is included. My £20 diagnostic fee is waived if you proceed. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
       },
       {
         question: 'How long does a Windows installation take?',
-        answer: "A typical Windows installation takes 2-4 hours including driver setup and updates. With data backup and restoration, it's usually completed same day or within 24 hours. I'm open 7 days, 9AM-9PM, with collection and drop-off available.",
+        answer: "A typical Windows installation takes 2-4 hours including driver setup and updates. With data backup and restoration, it's usually completed same day or within 24 hours. I'm open 7 days, 9AM-9PM — drop off at my Harold Hill workshop.",
       },
     ],
     relatedServices: [
@@ -1401,7 +1401,7 @@ export const servicePages: Record<string, ServicePageData> = {
     slug: 'computer-repair-ilford',
     seo: {
       title: 'Computer Repair Ilford - PC & Laptop Repairs',
-      description: 'Computer repair for Ilford & IG postcodes. PC & laptop repairs, virus removal, upgrades. Collection available. £20 diagnostic — waived with repair. Call 07971 331814.',
+      description: 'Computer repair for Ilford & IG postcodes. PC & laptop repairs, virus removal, upgrades. Drop off in Harold Hill. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'computer repair ilford, pc repair ilford, laptop repair ilford, laptop screen repair ilford, computer repair gants hill, computer repair seven kings, computer repair goodmayes, computer repair barkingside, computer repair near me ilford, virus removal ilford',
       publishedTime: '2026-06-11',
       modifiedTime: '2026-06-11',
@@ -1412,7 +1412,7 @@ export const servicePages: Record<string, ServicePageData> = {
       ],
     },
     heroTitle: 'COMPUTER REPAIR ILFORD',
-    heroDescription: 'Professional PC and laptop repair for Ilford, Gants Hill, Seven Kings, Goodmayes, and Barkingside. All brands repaired — Dell, HP, Lenovo, Asus, Acer, and Apple. Collection and drop-off available throughout the IG postcodes, so you never need to leave home.',
+    heroDescription: 'Professional PC and laptop repair for Ilford, Gants Hill, Seven Kings, Goodmayes, and Barkingside. All brands repaired — Dell, HP, Lenovo, Asus, Acer, and Apple. Drop off at my Harold Hill workshop, open 7 days a week, 9AM-9PM.',
     heroBadgeIcon: 'desktop',
     heroBadgeText: 'PC & LAPTOP REPAIRS FOR ILFORD',
     servicesTitle: 'COMPUTER REPAIRS I HANDLE FOR ILFORD',
@@ -1438,7 +1438,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'database',
         title: 'DATA RECOVERY',
-        description: 'Lost files from a failed hard drive, SSD, or USB stick? I recover data from failed and corrupted drives. Free assessment.',
+        description: 'Lost files from a failed hard drive, SSD, or USB stick? I recover data from failed and corrupted drives. £20 diagnostic, taken off the bill if the recovery goes ahead.',
         color: 'purple',
       },
       {
@@ -1457,8 +1457,8 @@ export const servicePages: Record<string, ServicePageData> = {
     processTitle: 'HOW IT WORKS FOR ILFORD CUSTOMERS',
     processSteps: [
       {
-        title: '1. COLLECTION OR DROP-OFF',
-        description: "I collect from anywhere in Ilford — IG1 through IG6 — or you can drop your computer to my workshop in Harold Hill, about 15 minutes up the A12.",
+        title: '1. DROP-OFF',
+        description: "Drop your computer to my workshop in Harold Hill, about 15 minutes up the A12 from Ilford. Open 7 days a week, 9AM-9PM — call 07971 331814 first.",
       },
       {
         title: '2. £20 DIAGNOSTIC',
@@ -1469,22 +1469,22 @@ export const servicePages: Record<string, ServicePageData> = {
         description: "I explain what's wrong in plain English and quote before any work starts. No jargon, no hidden costs — you decide whether to proceed.",
       },
       {
-        title: '4. RETURN + 90-DAY WARRANTY',
-        description: "Your computer is returned tested and working, with a 90-day warranty on the repair. If the same fault returns, I'll fix it free.",
+        title: '4. PICK UP, TESTED AND WORKING',
+        description: "You pick your computer up tested and working. Parts I fit are covered by the manufacturer's warranty.",
       },
     ],
     faqs: [
       {
         question: 'Do you really cover Ilford? Where are you based?',
-        answer: "I'm based in Harold Hill, Romford — about 15 minutes from Ilford up the A12. I offer collection and drop-off throughout Ilford, Gants Hill, Seven Kings, Goodmayes, Newbury Park, Barkingside, and Clayhall, so most customers never need to travel. Open 7 days a week, 9AM-9PM.",
+        answer: "I'm based in Harold Hill, Romford — about 15 minutes from Ilford up the A12. Customers from Ilford, Gants Hill, Seven Kings, Goodmayes, Newbury Park, Barkingside, and Clayhall drop off at my workshop at 38 Hilldene Avenue. Open 7 days a week, 9AM-9PM — call 07971 331814 first.",
       },
       {
         question: 'How much does computer repair cost in Ilford?',
-        answer: 'Most software repairs start from £40 and hardware repairs are quoted based on parts needed. The £20 diagnostic is waived if you go ahead with the repair, and unfixable machines fall under my no fix, no fee policy — so there is no risk in getting it looked at.',
+        answer: 'Most software repairs start from £40 and hardware repairs are quoted based on parts needed. The £20 diagnostic is waived if you go ahead with the repair, and under my no fix, no fee policy, if I can\'t fix it you don\'t pay for the repair — only the £20 diagnostic.',
       },
       {
         question: 'How quickly can you repair my computer?',
-        answer: 'Most repairs are completed within 24-48 hours of collection. Simple software fixes and SSD upgrades are often done same day. Screen replacements depend on parts availability, but I keep common sizes in stock.',
+        answer: 'Most repairs are completed within 24-48 hours of drop-off. Simple software fixes and SSD upgrades are often done same day. Screen replacements depend on parts availability, but I keep common sizes in stock.',
       },
       {
         question: 'Do you repair MacBooks and iMacs for Ilford customers?',
@@ -1509,13 +1509,13 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'database',
         title: 'Data Recovery',
-        description: 'Recover files from failed hard drives, SSDs, and USB drives. Free assessment, no data no fee.',
+        description: 'Recover files from failed hard drives, SSDs, and USB drives. £20 diagnostic, taken off the bill if the recovery goes ahead.',
         url: '/services/data-recovery-havering/',
         color: 'orange',
       },
     ],
     ctaTitle: 'COMPUTER PROBLEMS IN ILFORD?',
-    ctaDescription: 'Collection and drop-off across all IG postcodes. Open 7 days, 9AM-9PM. £20 diagnostic — waived with repair.',
+    ctaDescription: 'Drop off at my Harold Hill workshop. Open 7 days, 9AM-9PM — call first. £20 diagnostic — waived with repair.',
     areasTitle: 'COMPUTER REPAIR ACROSS ILFORD, REDBRIDGE & ESSEX',
   },
 };

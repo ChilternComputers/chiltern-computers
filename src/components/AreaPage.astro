@@ -35,7 +35,7 @@ const areaServiceSchema = {
   '@type': 'Service',
   serviceType: 'Computer Repair',
   name: `Computer Repair ${area.name}`,
-  description: `PC and laptop repair, virus removal, data recovery, and upgrades for ${area.name} (${area.postcode}) residents and businesses. Collection and drop-off available.`,
+  description: `PC and laptop repair, virus removal, data recovery, and upgrades for ${area.name} (${area.postcode}) residents and businesses. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM.`,
   url: `${siteConfig.baseUrl}/areas/${area.slug}/`,
   provider: {
     '@type': 'LocalBusiness',
@@ -265,7 +265,7 @@ const areaServiceSchema = {
             <p
               class="alien-font area-why-text"
             >
-              Full diagnostic usually completed within an hour for just £20. If you go ahead with the repair, the diagnostic fee is waived. If it's unfixable — liquid damage, unavailable parts — no fix, no fee applies.
+              Full diagnostic usually completed within an hour for just £20. If you go ahead with the repair, the diagnostic fee is waived. If I can't fix it, you don't pay for the repair — only the £20 diagnostic. If it's obviously beyond repair when you bring it in, there's no charge at all.
             </p>
           </div>
           <div>
@@ -279,8 +279,8 @@ const areaServiceSchema = {
             >
               {
                 area.distance === '0 miles'
-                  ? 'Local to Harold Hill? Pop in anytime, no appointment needed. Collection and drop-off service available.'
-                  : `Drop your computer off at my Harold Hill workshop — just ${area.distance} from ${area.name}. Collection and drop-off service available.`
+                  ? 'Local to Harold Hill? Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — just call first.'
+                  : `Drop your computer off at my Harold Hill workshop — just ${area.distance} from ${area.name}. Open 7 days a week, 9AM to 9PM — call first.`
               }
             </p>
           </div>
@@ -404,7 +404,7 @@ const areaServiceSchema = {
             <Icon name="database" size={16} class="icon-inline" /> Data Recovery
           </h3>
           <p class="alien-font card-desc">
-            Recover files from failed hard drives, SSDs, and USB drives. No data, no fee.
+            Recover files from failed hard drives, SSDs, and USB drives. £20 diagnostic, taken off the bill if the recovery goes ahead.
           </p>
         </a>
         <a
