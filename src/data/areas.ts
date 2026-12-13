@@ -143,7 +143,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer business IT support in Hornchurch?',
         answer:
-          'Yes, I provide IT support for Hornchurch businesses including ongoing maintenance contracts, emergency repairs, and network support.',
+          'Yes, I provide IT support for Hornchurch businesses including repairs, emergency repairs, and network support. No contracts: you pay for the work you need.',
       },
     ],
     localContent: "Hornchurch is about 3 miles south of my workshop — a quick drive down Straight Road or the A124. I cover the areas around Hornchurch station, St Andrew's Church, Harrow Lodge Park, and the Queens Theatre. The 252 bus from Hornchurch stops near Harold Hill. I offer IT support for Hornchurch businesses, and I build gaming PCs too.",
@@ -264,7 +264,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you support businesses in Brentwood?',
         answer:
-          'Yes, I provide IT support for Brentwood businesses including repairs, maintenance, and ongoing support contracts.',
+          'Yes, I provide IT support for Brentwood businesses including repairs and maintenance. No contracts: you pay for the work you need.',
       },
       {
         question: "What's the fastest way to get my computer repaired?",
@@ -579,7 +579,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you provide IT support for small businesses?',
         answer:
-          'Yes, I offer IT support for Ardleigh Green businesses including PC repairs, network setup, ongoing maintenance, and emergency callout services.',
+          'Yes, I offer IT support for Ardleigh Green businesses including PC repairs, network setup, maintenance, and emergency repairs at my workshop.',
       },
     ],
   },
@@ -672,7 +672,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you support businesses in Ilford?',
         answer:
-          'Yes, I provide IT support for Ilford businesses including emergency repairs, ongoing maintenance contracts, network setup, and hardware procurement.',
+          'Yes, I provide IT support for Ilford businesses including emergency repairs, maintenance, network setup, and hardware procurement. No contracts.',
       },
     ],
   },
@@ -951,7 +951,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer business IT support in Seven Kings?',
         answer:
-          'Yes, I provide IT support for Seven Kings businesses including emergency repairs, maintenance contracts, network setup, and hardware procurement.',
+          'Yes, I provide IT support for Seven Kings businesses including emergency repairs, maintenance, network setup, and hardware procurement. No contracts.',
       },
     ],
   },
