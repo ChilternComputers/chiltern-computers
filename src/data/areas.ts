@@ -290,7 +290,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer laptop screen repair for Gidea Park residents?',
         answer:
-          'Yes! Laptop screen replacements from £90. I order the right screen in for your model, and most are fitted the next working day or within 2-3 days.',
+          'Yes! Laptop screen replacements from £90, including the screen and fitting. I order the right screen in for your model, and most are fitted the next working day or within 2-3 days.',
       },
       {
         question: 'Can you upgrade my computer?',

@@ -253,7 +253,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'How much does laptop screen replacement cost in Romford?',
-        answer: 'Laptop screen replacement starts from £90, depending on the screen size and type (standard LCD vs touchscreen). After the £20 diagnostic I phone you with a quote, and nothing is repaired until you agree.',
+        answer: 'Laptop screen replacement starts from £90 including the screen and fitting, depending on the screen size and type (standard LCD vs touchscreen). After the £20 diagnostic I phone you with a quote, and nothing is repaired until you agree.',
       },
       {
         question: 'Can you fix a laptop that keeps overheating?',
@@ -375,7 +375,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'How much does laptop screen replacement cost in Dagenham?',
-        answer: 'Laptop screen replacement starts from £90, depending on the screen size and type (standard LCD vs touchscreen). After the £20 diagnostic I phone you with a quote, and nothing is repaired until you agree.',
+        answer: 'Laptop screen replacement starts from £90 including the screen and fitting, depending on the screen size and type (standard LCD vs touchscreen). After the £20 diagnostic I phone you with a quote, and nothing is repaired until you agree.',
       },
       {
         question: 'Do you repair MacBooks in Dagenham?',
