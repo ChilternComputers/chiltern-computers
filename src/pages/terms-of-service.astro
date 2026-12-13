@@ -1,11 +1,19 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Icon from '../components/Icon.astro';
+import { siteConfig } from '../config';
+
+const h2Style = 'color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;';
+const pStyle = 'color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;';
+const pLeadStyle = 'color: var(--starlight-white); line-height: 1.6; margin-bottom: 12px;';
+const ulStyle =
+  'color: var(--starlight-white); line-height: 1.8; margin-bottom: 20px; padding-left: 24px;';
+const linkStyle = 'color: var(--plasma-cyan);';
 ---
 
 <Layout
   title="Terms of Service - PC Repair Harold Hill"
-  description="Terms of Service for Chiltern Computers - Service agreements, warranties, payment terms, and liability information."
+  description="Terms of Service for Chiltern Computers - How I work, the diagnostic fee, quotes, warranty, payment and your rights."
   noindex={true}
   breadcrumbs={[
     { name: 'Home', url: '/' },
@@ -30,143 +38,172 @@ import Icon from '../components/Icon.astro';
           class="alien-font"
           style="color: var(--comet-silver); font-size: 16px; max-width: 600px; margin: 0 auto;"
         >
-          Last updated: March 2026
+          Last updated: 13 December 2026
         </p>
       </div>
 
       <!-- Terms Content -->
       <div class="cosmic-card" style="padding: 40px; max-width: 800px; margin: 0 auto;">
         <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            1. Services
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            Chiltern Computers provides computer repair, IT support, custom PC builds, and related
-            technology services. All services are subject to availability and my technical
-            capabilities.
+          <h2 class="space-font" style={h2Style}>1. Who I Am</h2>
+          <p class="alien-font" style={pStyle}>
+            I'm David Hagon, a sole trader trading as Chiltern Computers, at 38 Hilldene Avenue,
+            Harold Hill, Romford RM3 8YP. I've been trading since 2007. I'm not a limited company
+            and I'm not VAT registered. These terms apply to the work I do for you.
           </p>
         </div>
 
         <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            2. Estimates and Pricing
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            All estimates are provided in good faith based on initial diagnosis. Final costs may
-            vary if additional issues are discovered during repair. I will contact you before
-            proceeding with any work that exceeds the original estimate.
+          <h2 class="space-font" style={h2Style}>2. Getting in Touch, Drop-Off and Collection</h2>
+          <p class="alien-font" style={pStyle}>
+            I'm open 7 days a week, 9am to 9pm, including bank holidays. I'm closed from 24 to 28
+            December. Please call, email or WhatsApp me before you come, as I don't take walk-ins.
+            Emergency repairs outside these hours are by arrangement.
+          </p>
+          <p class="alien-font" style={pStyle}>
+            I don't collect or deliver. You drop your computer off at my workshop and collect it
+            from there when it's ready.
           </p>
         </div>
 
         <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            3. Warranty
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            Parts fitted during a repair are covered by the manufacturer's warranty.
-            Custom builds include manufacturer warranties on individual components.
-            This does not affect your statutory rights.
+          <h2 class="space-font" style={h2Style}>3. Diagnostic and Quotes</h2>
+          <p class="alien-font" style={pStyle}>
+            Every PC and laptop job starts with a £20 diagnostic, usually done within an hour.
+            I then phone you with what I've found and a quote. Nothing is repaired until you agree.
+            If you go ahead, the £20 comes off the bill.
+          </p>
+          <p class="alien-font" style={pStyle}>
+            Quotes are given in good faith based on the diagnostic. If I find something else once
+            the work is under way, I'll contact you before doing anything that would cost more than
+            the quote.
           </p>
         </div>
 
         <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            4. Data and Privacy
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            While I take reasonable precautions to protect your data, I recommend backing up
-            important files before any repair work. Chiltern Computers is not responsible for data
-            loss during repairs. I do not access, copy, or retain personal data unless required for
-            diagnostic purposes.
+          <h2 class="space-font" style={h2Style}>4. No Fix, No Fee</h2>
+          <p class="alien-font" style={pStyle}>
+            If I can't fix it, you only pay the £20 diagnostic. If I can see straight away that it's
+            beyond repair, there is no charge at all.
           </p>
         </div>
 
         <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            5. Liability
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            My liability is limited to the cost of the repair or service provided. I am not
-            liable for consequential damages, lost profits, or data loss beyond the direct cost of
-            my services.
+          <h2 class="space-font" style={h2Style}>5. Turnaround</h2>
+          <p class="alien-font" style={pStyle}>
+            Most repairs are ready the next working day or within 2 to 3 days. I don't hold stock,
+            so parts are ordered in, and parts that come from abroad can take a few weeks. Custom
+            builds usually take 2 to 5 days. These times are estimates, not guarantees.
           </p>
         </div>
 
         <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            6. Payment Terms
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            Payment is due upon completion of services unless other arrangements have been made. I
-            accept cash, bank transfer, and major credit/debit cards. For custom builds, a deposit
-            may be required before ordering components.
+          <h2 class="space-font" style={h2Style}>6. Parts and Warranty</h2>
+          <p class="alien-font" style={pStyle}>
+            Parts I fit or supply carry the manufacturer's warranty. I carry out all work with
+            reasonable care and skill. Nothing in these terms affects your legal rights under the
+            Consumer Rights Act 2015.
           </p>
         </div>
 
         <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            7. Uncollected Equipment
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            Equipment not collected within 30 days of completion notification may be subject to
-            storage charges. After 90 days, uncollected items may be disposed of at my discretion.
+          <h2 class="space-font" style={h2Style}>7. Your Data</h2>
+          <p class="alien-font" style={pStyle}>
+            Please back up your files before you drop your device off. If you can't, I can back it
+            up for you as a paid service. I take reasonable care of your data and only access what
+            I need to for the repair, but I can't guarantee against data loss on a device that is
+            already failing. This doesn't limit my responsibility if data is lost because I failed
+            to take reasonable care. My <a href="/privacy-policy/" style={linkStyle}>privacy policy</a>
+            explains how I handle your personal details.
           </p>
         </div>
 
         <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            8. Contact Information
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            For questions about these terms, please contact me at:
+          <h2 class="space-font" style={h2Style}>8. Data Recovery</h2>
+          <p class="alien-font" style={pStyle}>
+            Data recovery usually takes 2 to 5 days. It is not guaranteed. The chances are roughly 50-50.
+          </p>
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>9. Computers and Parts I Supply</h2>
+          <p class="alien-font" style={pStyle}>
+            I don't hold stock. Computers and parts are ordered in for you. Your statutory rights
+            apply to anything I supply. Microsoft Office is not included with PCs, but I can supply
+            it at extra cost.
+          </p>
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>10. Custom Builds and Web Design</h2>
+          <p class="alien-font" style={pStyle}>
+            Custom builds are agreed with you job by job, including the parts and the price. I may
+            ask for a deposit for parts ordered specially. Web design work, and the optional care
+            plan, is agreed in writing for each project.
+          </p>
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>11. Payment</h2>
+          <p class="alien-font" style={pStyle}>
+            Payment is due when you collect. I take cash, bank transfer or PayPal. I don't take
+            card payments. I'm not VAT registered, so my prices are not subject to VAT.
+          </p>
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>12. On-Site Visits</h2>
+          <p class="alien-font" style={pStyle}>
+            I only visit for site surveys and for WiFi or network problems. Everything else is done
+            at my workshop. I don't offer call-outs or support contracts.
+          </p>
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>13. Uncollected Equipment</h2>
+          <p class="alien-font" style={pStyle}>
+            If equipment isn't collected within 30 days of me telling you it's ready, storage
+            charges may apply. After 90 days, uncollected equipment may be disposed of. I'll try to
+            contact you first, using the details you gave me.
+          </p>
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>14. Liability</h2>
+          <p class="alien-font" style={pLeadStyle}>
+            I don't limit my liability for death or personal injury caused by my negligence, for
+            fraud, or for anything else that can't be limited by law. Apart from that:
+          </p>
+          <ul class="alien-font" style={ulStyle}>
+            <li>
+              I'm not liable for losses that neither of us could reasonably have foreseen when we
+              agreed the job.
+            </li>
+            <li>
+              If you're a consumer, I'm not liable for business losses, such as lost profit or lost
+              work.
+            </li>
+          </ul>
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>15. Complaints</h2>
+          <p class="alien-font" style={pStyle}>
+            If something isn't right, please contact me first. I'll try to put it right.
+          </p>
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>16. Governing Law</h2>
+          <p class="alien-font" style={pStyle}>
+            These terms are governed by the law of England and Wales.
+          </p>
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>17. Contact Information</h2>
+          <p class="alien-font" style={pStyle}>
+            If you have a question about these terms, contact me at:
           </p>
           <div
             style="background: rgba(6, 182, 212, 0.1); border: 1px solid var(--plasma-cyan); border-radius: 8px; padding: 16px; margin-top: 12px;"
@@ -175,9 +212,11 @@ import Icon from '../components/Icon.astro';
               class="alien-font"
               style="color: var(--starlight-white); font-size: 14px; margin: 0;"
             >
-              <Icon name="email" size={14} class="icon-inline" /> david@chilterncomputers.net<br />
-              <Icon name="mobile" size={14} class="icon-inline" /> 07971 331814<br />
-              <Icon name="map-pin" size={14} class="icon-inline" /> 38 Hilldene Avenue, Harold Hill, Romford, Essex, RM3 8YP
+              <Icon name="email" size={14} class="icon-inline" /> {siteConfig.email}<br />
+              <Icon name="mobile" size={14} class="icon-inline" /> {siteConfig.phone.mobileDisplay} (phone or WhatsApp)<br />
+              <Icon name="phone" size={14} class="icon-inline" /> {siteConfig.phone.landlineDisplay} (landline)<br />
+              <Icon name="map-pin" size={14} class="icon-inline" /> David Hagon trading as Chiltern Computers,
+              38 Hilldene Avenue, Harold Hill, Romford RM3 8YP
             </p>
           </div>
         </div>

@@ -198,7 +198,7 @@ const areaServiceSchema = {
           {
             area.distance === '0 miles'
               ? `As your local computer repair shop right here in ${area.name}, I'm perfectly placed to help with all your PC and laptop problems. Whether you're near ${area.landmarks[0]}, ${area.landmarks[1]}, or ${area.landmarks[2]}, I'm just minutes away.`
-              : `Whether you're near ${area.landmarks[0]}, visiting ${area.landmarks[1]}, or around ${area.landmarks[2]}, I'm conveniently located just ${area.distance} away in Harold Hill. Drop off your computer on your way to work and pick it up on your way home.`
+              : `Whether you're near ${area.landmarks[0]}, visiting ${area.landmarks[1]}, or around ${area.landmarks[2]}, I'm conveniently located just ${area.distance} away in Harold Hill. Drop it off at the workshop; most repairs are ready the next working day or within 2-3 days.`
           }
         </p>
         <p
@@ -207,7 +207,7 @@ const areaServiceSchema = {
         >
           I serve all areas of {area.name} including {area.nearby.join(', ')} and surrounding {
             area.region
-          } areas. With nearly two decades of experience, I'm the trusted choice for {area.name} computer repairs.
+          } areas. With nearly two decades of experience, I repair computers for customers from {area.name}.
         </p>
         {area.localContent && (
         <p
@@ -293,8 +293,7 @@ const areaServiceSchema = {
             <p
               class="alien-font area-why-text"
             >
-              Trusted by hundreds of customers across {area.region}. Check my 5-star Google reviews
-              from satisfied customers.
+              Trading since 2007. Rated 5.0 on Google from 47 reviews.
             </p>
           </div>
         </div>

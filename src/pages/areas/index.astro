@@ -1,8 +1,9 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import Icon from '../../components/Icon.astro';
+import { areaPageSlugs, otherPlacesCovered } from '../../data/areas';
 
-const areas = [
+const allListed = [
   {
     name: 'Harold Hill',
     slug: 'harold-hill',
@@ -270,11 +271,12 @@ const areas = [
     description: 'Village near Brentwood and Shenfield',
   },
 ];
+const areas = allListed.filter((a) => areaPageSlugs.includes(a.slug));
 ---
 
 <Layout
   title="Areas I Serve - PC Repair Havering & Essex"
-  description="Computer repair across 45 areas: Harold Hill, Romford, Hornchurch, Barking, Ilford & more. Fast turnaround. Call 07971 331814."
+  description="Computer repair for Harold Hill, Romford, Hornchurch, Dagenham, Brentwood & nearby. Fast turnaround. Call 07971 331814."
   keywords="computer repair havering, computer repair essex, pc repair romford, laptop repair hornchurch, computer repair upminster, IT support dagenham, computer repair barking, pc repair ilford, computer repair near me"
   modifiedTime="2026-03-07"
   breadcrumbs={[
@@ -523,6 +525,12 @@ const areas = [
               </a>
             ))
           }
+        </div>
+        <div style="max-width: 900px; margin: 40px auto 0; text-align: center;">
+          <h2 class="space-font" style="color: var(--plasma-cyan); font-size: 20px; margin-bottom: 12px;">ALSO COVERED</h2>
+          <p class="alien-font" style="color: var(--comet-silver); line-height: 1.8;">
+            I also repair computers for customers from {otherPlacesCovered.join(', ')}. Wherever you are coming from, call, email or WhatsApp me first, then drop off at my Harold Hill workshop.
+          </p>
         </div>
       </div>
     </section>

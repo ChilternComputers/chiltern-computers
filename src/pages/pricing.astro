@@ -21,7 +21,7 @@ const pricingSchema = {
     itemListElement: [
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Computer Diagnostic' }, price: '20', priceCurrency: 'GBP' },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Virus & Malware Removal' }, price: '40', priceCurrency: 'GBP', description: 'From £40' },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Windows Reinstall' }, price: '50', priceCurrency: 'GBP' },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Windows Reinstall' }, price: '40', priceCurrency: 'GBP', description: 'From £40' },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Laptop Screen Replacement' }, price: '90', priceCurrency: 'GBP', description: 'From £90 including the screen and fitting' },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'SSD Upgrade' }, price: '75', priceCurrency: 'GBP', description: '£75 plus the cost of the SSD' },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Data Recovery' }, price: '30', priceCurrency: 'GBP', description: 'From £30' },
@@ -64,7 +64,7 @@ const pricingSchema = {
       <div class="cosmic-card" style="padding: 20px 24px; margin-bottom: 40px; border-color: var(--aurora-green); text-align: center;">
         <p class="alien-font" style="color: var(--aurora-green); font-size: 16px; font-weight: 600; margin: 0;">
           <Icon name="shield" size={16} style="display:inline-block; vertical-align:-3px;" />
-          No Fix, No Fee — If I can't fix it, you don't pay for the repair.
+          No Fix, No Fee — If I can't fix it, you only pay the £20 diagnostic.
         </p>
       </div>
 
@@ -87,7 +87,6 @@ const pricingSchema = {
             <ul class="alien-font" style="list-style: none; padding: 0; margin: 0; color: var(--comet-silver); font-size: 14px;">
               <li style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px;"><Icon name="check-circle" size={14} style="color: var(--aurora-green); flex-shrink:0; margin-top:3px;" /> Full system clean-up</li>
               <li style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px;"><Icon name="check-circle" size={14} style="color: var(--aurora-green); flex-shrink:0; margin-top:3px;" /> Fix system corruption</li>
-              <li style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px;"><Icon name="check-circle" size={14} style="color: var(--aurora-green); flex-shrink:0; margin-top:3px;" /> Registry repair</li>
               <li style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 8px;"><Icon name="check-circle" size={14} style="color: var(--aurora-green); flex-shrink:0; margin-top:3px;" /> Settings, files &amp; programs kept intact</li>
               <li style="display: flex; align-items: flex-start; gap: 8px;"><Icon name="check-circle" size={14} style="color: var(--aurora-green); flex-shrink:0; margin-top:3px;" /> Chiltern Cleaner installed free</li>
             </ul>
@@ -164,7 +163,7 @@ const pricingSchema = {
           </div>
           <ul class="alien-font" style="list-style: none; padding: 0; margin: 0; color: var(--comet-silver); font-size: 14px;">
             <li style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05);">
-              <span>Virus & malware removal</span><span style="color: var(--aurora-green); font-weight: 600;">£40</span>
+              <span>Virus & malware removal</span><span style="color: var(--aurora-green); font-weight: 600;">From £40</span>
             </li>
             <li style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05);">
               <span>Windows reinstall (clean)</span><span style="color: var(--aurora-green); font-weight: 600;">From £40</span>
@@ -203,7 +202,7 @@ const pricingSchema = {
               <span>RAM upgrade</span><span style="color: var(--solar-orange); font-weight: 600;">From £40</span>
             </li>
             <li style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05);">
-              <span>Power supply replacement</span><span style="color: var(--solar-orange); font-weight: 600;">From £50</span>
+              <span>Power supply replacement</span><span style="color: var(--solar-orange); font-weight: 600;">From £75</span>
             </li>
             <li style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05);">
               <span>Keyboard replacement</span><span style="color: var(--solar-orange); font-weight: 600;">From £50</span>
@@ -212,7 +211,7 @@ const pricingSchema = {
               <span>Data recovery</span><span style="color: var(--solar-orange); font-weight: 600;">From £30</span>
             </li>
           </ul>
-          <p class="alien-font" style="color: var(--text-muted); font-size: 13px; margin-top: 12px;">Parts covered by the manufacturer's warranty. Parts priced at cost.</p>
+          <p class="alien-font" style="color: var(--text-muted); font-size: 13px; margin-top: 12px;">Parts covered by the manufacturer's warranty.</p>
         </div>
 
         <!-- Networking -->
@@ -222,15 +221,9 @@ const pricingSchema = {
             <h2 class="space-font" style="color: var(--nebula-purple); font-size: 20px; margin: 0;">Network & WiFi</h2>
           </div>
           <div style="margin-bottom: 16px;">
-            <span class="space-font" style="color: var(--starlight-white); font-size: 36px;">From £40</span>
+            <span class="space-font" style="color: var(--starlight-white); font-size: 36px;">From £60</span>
           </div>
           <ul class="alien-font" style="list-style: none; padding: 0; margin: 0; color: var(--comet-silver); font-size: 14px;">
-            <li style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05);">
-              <span>WiFi troubleshooting</span><span style="color: var(--nebula-purple); font-weight: 600;">£40</span>
-            </li>
-            <li style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05);">
-              <span>Router setup & config</span><span style="color: var(--nebula-purple); font-weight: 600;">£40</span>
-            </li>
             <li style="display: flex; justify-content: space-between; padding: 10px 0;">
               <span>Home network setup</span><span style="color: var(--nebula-purple); font-weight: 600;">From £60</span>
             </li>
@@ -273,7 +266,7 @@ const pricingSchema = {
       <div class="cosmic-card" style="padding: 40px; text-align: center; border-color: var(--aurora-green); margin-bottom: 40px;">
         <h2 class="space-font" style="color: var(--aurora-green); font-size: 24px; margin-bottom: 12px;">Not sure what you need?</h2>
         <p class="alien-font" style="color: var(--comet-silver); font-size: 16px; margin-bottom: 24px;">
-          Call or message me to describe the issue — I'll give you a free estimate before you commit.
+          Call or message me to describe the issue — I'll give you an estimate before you commit.
         </p>
         <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
           <a href={`tel:${siteConfig.phone.mobile}`} class="space-button space-font" style="font-size: 14px;">
@@ -288,7 +281,7 @@ const pricingSchema = {
       <!-- Small print -->
       <div style="text-align: center;">
         <p class="alien-font" style="color: var(--text-muted); font-size: 13px; line-height: 1.6; max-width: 600px; margin: 0 auto;">
-          All prices are guide prices and may vary depending on the specific issue. A full quote is always provided after the diagnostic. Prices include labour unless stated. Parts charged at cost.
+          All prices are guide prices and may vary depending on the specific issue. A full quote is always provided after the diagnostic. Prices include labour unless stated. I'm not VAT registered, so there is no VAT to add.
         </p>
       </div>
     </div>

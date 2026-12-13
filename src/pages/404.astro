@@ -632,13 +632,5 @@ const description =
         }
       });
     }
-
-    // Analytics tracking for 404 errors
-    if (typeof gtag !== 'undefined') {
-      gtag('event', '404_error', {
-        page_location: window.location.href,
-        page_referrer: document.referrer,
-      });
-    }
   </script>
 </Layout>

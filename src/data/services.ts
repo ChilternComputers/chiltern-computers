@@ -247,7 +247,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: 'REPAIRING LAPTOPS SINCE 2007',
-        description: "I've been repairing laptops of all brands since 2007. I've seen and fixed it all — from simple screen swaps to complex motherboard faults.",
+        description: "I've been repairing laptops of all brands since 2007, from simple screen swaps to complex motherboard faults.",
       },
     ],
     faqs: [
@@ -279,7 +279,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'shield',
         title: 'Virus Removal',
-        description: 'Virus and malware removal. I clean your laptop and protect against future threats.',
+        description: 'Virus and malware removal. I clean your laptop and install protection to help guard against future infections.',
         url: '/services/virus-removal-romford/',
         color: 'green',
       },
@@ -379,7 +379,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Do you repair MacBooks in Dagenham?',
-        answer: 'Yes! I repair all Apple MacBooks including MacBook Air and MacBook Pro models. Common repairs include screen replacement, keyboard repair, battery replacement, and SSD upgrades.',
+        answer: 'Yes! I repair all Apple MacBooks including MacBook Air and MacBook Pro models. Common repairs include keyboard repair, battery replacement, and SSD upgrades.',
       },
       {
         question: "Can you fix a laptop that won't turn on?",
@@ -408,7 +408,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'shield',
         title: 'Virus Removal',
-        description: 'Virus and malware removal. I clean your laptop and protect against future threats.',
+        description: 'Virus and malware removal. I clean your laptop and install protection to help guard against future infections.',
         url: '/services/virus-removal-romford/',
         color: 'orange',
       },
@@ -433,7 +433,7 @@ export const servicePages: Record<string, ServicePageData> = {
       ],
     },
     heroTitle: 'VIRUS REMOVAL ROMFORD',
-    heroDescription: 'Professional virus and malware removal for Romford residents and businesses. I eliminate all types of malware including viruses, spyware, ransomware, and adware. Most jobs are ready the next working day or within 2-3 days.',
+    heroDescription: 'Professional virus and malware removal for Romford residents and businesses. I remove malware including viruses, spyware, ransomware, and adware. Most jobs are ready the next working day or within 2-3 days.',
     heroBadgeIcon: 'virus',
     heroBadgeText: 'FAST VIRUS REMOVAL',
     servicesTitle: 'SIGNS YOUR ROMFORD COMPUTER HAS A VIRUS',
@@ -483,7 +483,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: '2. COMPLETE REMOVAL',
-        description: 'I remove all malware including rootkits, trojans, worms, spyware, and adware using professional tools.',
+        description: 'I remove malware including rootkits, trojans, worms, spyware, and adware using professional tools.',
       },
       {
         title: '3. SYSTEM CLEANUP',
@@ -491,7 +491,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: '4. PROTECTION SETUP',
-        description: 'I install and configure security software to protect against future infections and advise on safe computing practices.',
+        description: 'I install and configure security software to help guard against future infections and advise on safe computing practices.',
       },
     ],
     faqs: [
@@ -530,7 +530,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'repair',
         title: 'Windows Installation',
-        description: 'Fresh Windows installs and reinstalls. Get a clean, virus-free system with all your data intact.',
+        description: 'Fresh Windows installs and reinstalls. Get a clean, virus-free system.',
         url: '/services/windows-installation-romford/',
         color: 'orange',
       },
@@ -605,7 +605,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: 'DRIVE FAILURE',
-        description: 'Hard drive clicking, not spinning, or not detected? I specialise in recovering data from mechanically failed drives.',
+        description: 'Hard drive clicking, not spinning, or not detected? I attempt recovery from mechanically failed drives.',
       },
       {
         title: 'WATER DAMAGE',
@@ -677,7 +677,7 @@ export const servicePages: Record<string, ServicePageData> = {
       ],
     },
     heroTitle: 'MAC REPAIR ROMFORD',
-    heroDescription: 'Professional Apple Mac repair services in Romford. I fix MacBooks, iMacs, and Mac Minis — software issues, SSD upgrades, battery swaps, and more. A faster, more affordable alternative to the Apple Store.',
+    heroDescription: 'Professional Apple Mac repair services in Romford. I fix MacBooks, iMacs, and Mac Minis — software issues, SSD upgrades, battery swaps, and more. A local alternative to the Apple Store.',
     heroBadgeIcon: 'apple',
     heroBadgeText: 'APPLE MAC REPAIRS',
     servicesTitle: 'MAC REPAIR SERVICES',
@@ -691,7 +691,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'database',
         title: 'SSD UPGRADE',
-        description: 'Replace your Mac\'s old hard drive or small SSD with a larger, faster drive. Data cloned so nothing is lost.',
+        description: 'Replace your Mac\'s old hard drive or small SSD with a larger, faster drive. I clone your data across to the new drive.',
         color: 'cyan',
       },
       {
@@ -713,15 +713,15 @@ export const servicePages: Record<string, ServicePageData> = {
         color: 'green',
       },
     ],
-    processTitle: 'WHY CHOOSE ME OVER THE APPLE STORE?',
+    processTitle: 'A LOCAL ALTERNATIVE TO THE APPLE STORE',
     processSteps: [
       {
-        title: 'LOWER PRICES',
-        description: 'I charge significantly less than Apple for the same repairs. No Genius Bar queue: just call, email or WhatsApp first.',
+        title: 'CLEAR PRICES',
+        description: 'A £20 diagnostic, then a quote by phone before any work starts. No Genius Bar queue: just call, email or WhatsApp first.',
       },
       {
-        title: 'FASTER TURNAROUND',
-        description: 'Most Mac repairs are ready the next working day or within 2-3 days. No need to book a Genius Bar appointment or wait days for a diagnosis.',
+        title: 'QUICK TURNAROUND',
+        description: 'Most Mac repairs are ready the next working day or within 2-3 days. The £20 diagnostic is usually done within an hour.',
       },
       {
         title: 'LOCAL & CONVENIENT',
@@ -747,7 +747,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: "Can you recover data from a Mac that won't start?",
-        answer: "In most cases, yes. Even if your Mac won't boot, I can usually remove the drive and recover your files. The £20 diagnostic comes off the bill if the recovery goes ahead — and if I can't recover your data, you only pay the diagnostic.",
+        answer: "Recovery is not guaranteed. Roughly half of the drives I see can be recovered, and it depends on the type of failure. I assess it in the £20 diagnostic, which comes off the bill if the recovery goes ahead. If I can't recover your data, you only pay the diagnostic.",
       },
     ],
     relatedServices: [
@@ -774,7 +774,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
     ],
     ctaTitle: 'MAC PROBLEMS IN ROMFORD?',
-    ctaDescription: 'Faster and cheaper than the Apple Store. Open 7 days, 9AM-9PM. £20 diagnostic — waived with repair.',
+    ctaDescription: 'A local alternative to the Apple Store. Open 7 days, 9AM-9PM. £20 diagnostic — waived with repair.',
     areasTitle: 'MAC REPAIR ACROSS HAVERING & ESSEX',
   },
 
@@ -795,7 +795,7 @@ export const servicePages: Record<string, ServicePageData> = {
     heroTitle: 'GAMING PC REPAIR ROMFORD',
     heroDescription: "Expert gaming PC repair in Romford. I fix GPU failures, overheating issues, random crashes, power supply problems, and more. Whether it's a custom build or pre-built gaming rig, I'll get you back in the game.",
     heroBadgeIcon: 'gaming',
-    heroBadgeText: 'GAMING PC SPECIALISTS',
+    heroBadgeText: 'GAMING PC REPAIRS',
     servicesTitle: 'COMMON GAMING PC ISSUES',
     services: [
       {
@@ -991,7 +991,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'How much does WiFi troubleshooting cost?',
-        answer: "My WiFi and network troubleshooting starts with a £20 diagnostic — waived if you proceed with the fix. Most network issues are resolved for £40-£80 depending on complexity. I'm open 7 days, 9AM-9PM, and serve all of Romford.",
+        answer: "My WiFi and network troubleshooting starts with a £20 diagnostic — waived if you proceed with the fix. After the diagnostic I phone you with a quote. I'm open 7 days, 9AM-9PM, and serve all of Romford.",
       },
     ],
     relatedServices: [
@@ -1230,7 +1230,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Will I lose my files during an SSD upgrade?',
-        answer: 'No. I clone your entire hard drive to the new SSD — Windows, programs, files, everything. When you get your computer back, it will look exactly the same, just much faster. I always back up your data as a precaution.',
+        answer: 'I take care to keep your files. I clone your entire hard drive to the new SSD, including Windows, programs and files, so your computer should look the same when you get it back, just much faster. Always back up first; I can back your files up for you (data backup £40).',
       },
       {
         question: 'Can you upgrade laptops as well as desktops?',
@@ -1348,11 +1348,11 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'Will I lose my files if you reinstall Windows?',
-        answer: 'No. I always back up your important files — documents, photos, music, and desktop items — before doing a fresh install. After Windows is set up, I restore everything back to where it was. Your data is safe with me.',
+        answer: 'I take care to keep your files, but always back up first; I can back them up for you (data backup £40). After Windows is set up, I restore your documents, photos, music and desktop items.',
       },
       {
         question: 'Can my PC run Windows 11?',
-        answer: "Windows 11 requires specific hardware (TPM 2.0, Secure Boot, compatible CPU). I check your system's compatibility before recommending an upgrade. If your PC doesn't meet the requirements, Windows 10 is still fully supported and a great option.",
+        answer: "Windows 11 requires specific hardware (TPM 2.0, Secure Boot, compatible CPU). I check your system's compatibility before recommending an upgrade. If your PC can't run Windows 11 officially, I'll talk you through the options.",
       },
       {
         question: 'How much does a Windows reinstall cost?',
@@ -1426,7 +1426,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'shield',
         title: 'VIRUS & MALWARE REMOVAL',
-        description: 'Pop-ups, browser hijackers, ransomware, and slow infected systems. Complete cleanup plus protection against future threats.',
+        description: 'Pop-ups, browser hijackers, ransomware, and slow infected systems. Complete cleanup plus protection to help guard against future infections.',
         color: 'orange',
       },
       {
@@ -1482,7 +1482,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Do you repair MacBooks and iMacs for Ilford customers?',
-        answer: 'Yes — MacBook Air, MacBook Pro, iMac, and Mac Mini. Common jobs include SSD upgrades, battery replacement, screen replacement, and macOS fixes. Usually faster and significantly cheaper than the Apple Store at Stratford.',
+        answer: 'Yes — MacBook Air, MacBook Pro, iMac, and Mac Mini. Common jobs include SSD upgrades, battery replacement, and macOS fixes. No Genius Bar queue: just call, email or WhatsApp first.',
       },
     ],
     relatedServices: [
@@ -1496,7 +1496,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'shield',
         title: 'Virus Removal',
-        description: 'Virus and malware removal. I clean your computer and protect against future threats.',
+        description: 'Virus and malware removal. I clean your computer and install protection to help guard against future infections.',
         url: '/services/virus-removal-romford/',
         color: 'green',
       },

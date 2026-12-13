@@ -65,7 +65,7 @@ const localBusinessSchema = {
   ],
   openingHours: ['Mo-Su 09:00-21:00'],
   priceRange: '££',
-  paymentAccepted: ['Cash', 'Credit Card', 'Debit Card', 'Bank Transfer'],
+  paymentAccepted: ['Cash', 'Bank Transfer', 'PayPal'],
   currenciesAccepted: 'GBP',
   hasMap: 'https://www.google.com/maps?q=38+Hilldene+Avenue,+Harold+Hill,+Romford,+Essex+RM3+8YP',
   areaServed: [
@@ -271,7 +271,7 @@ const faqSchema = {
       name: 'How much does computer repair cost?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Computer repair costs vary depending on the issue. I charge £20 for a full diagnostic, usually completed within an hour. If you go ahead with the repair, the diagnostic fee is waived. Typical repairs range from £30 for software fixes to £80+ for hardware replacements. If I can\'t fix it, you don\'t pay for the repair — only the £20 diagnostic. If it\'s obviously beyond repair when you bring it in, there\'s no charge at all.',
+        text: 'Computer repair costs vary depending on the issue. I charge £20 for a full diagnostic, usually completed within an hour. If you go ahead with the repair, the diagnostic fee is waived. Software repairs start from £30, and hardware repairs are from £50 plus parts. If I can\'t fix it, you don\'t pay for the repair — only the £20 diagnostic. If it\'s obviously beyond repair when you bring it in, there\'s no charge at all.',
       },
     },
     {
@@ -344,7 +344,7 @@ const serviceSchemas = [
     serviceType: 'Virus Removal',
     name: 'Virus & Malware Removal in Romford',
     description:
-      "Complete virus and malware removal services. I eliminate ransomware, spyware, adware, and all types of malicious software to restore your computer's security and performance.",
+      "Complete virus and malware removal services. I remove malware including ransomware, spyware and adware to restore your computer's security and performance.",
     provider: {
       '@type': 'LocalBusiness',
       name: 'Chiltern Computers',

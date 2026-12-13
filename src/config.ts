@@ -116,7 +116,7 @@ export const siteConfig = {
 
   // Business Details
   priceRange: '££',
-  paymentMethods: ['Cash', 'Credit Card', 'Debit Card', 'Bank Transfer'],
+  paymentMethods: ['Cash', 'Bank Transfer', 'PayPal'],
   currency: 'GBP',
 
   // SEO Defaults

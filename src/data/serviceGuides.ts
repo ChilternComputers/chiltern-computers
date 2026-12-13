@@ -101,9 +101,9 @@ const POSTS = {
     url: '/blog/upgrade-old-pc-windows-11-unsupported/',
   },
   win10Ending: {
-    title: 'Windows 10: The Final Safety Net Ends This October',
+    title: 'Windows 10 Extended Updates Ended in October 2026: What to Do Now',
     description:
-      'Extended security updates stop for good on 13 October 2026. Your options: upgrade, refurbish or replace.',
+      'Extended security updates stopped for good on 13 October 2026. Your options: upgrade, refurbish or replace.',
     url: '/blog/windows-10-extended-security-updates-ending-2026/',
   },
 } satisfies Record<string, GuideLink>;

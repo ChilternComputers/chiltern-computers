@@ -1,5 +1,13 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { siteConfig } from '../config';
+
+const h2Style = 'color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;';
+const pStyle = 'color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;';
+const pLeadStyle = 'color: var(--starlight-white); line-height: 1.6; margin-bottom: 12px;';
+const ulStyle =
+  'color: var(--starlight-white); line-height: 1.8; margin-bottom: 20px; padding-left: 24px;';
+const linkStyle = 'color: var(--plasma-cyan);';
 ---
 
 <Layout
@@ -29,214 +37,206 @@ import Layout from '../layouts/Layout.astro';
           class="alien-font"
           style="color: var(--comet-silver); font-size: 16px; max-width: 600px; margin: 0 auto;"
         >
-          Last updated: March 2026
+          Last updated: 13 December 2026
         </p>
       </div>
 
       <!-- Privacy Content -->
       <div class="cosmic-card" style="padding: 40px; max-width: 800px; margin: 0 auto;">
         <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            1. Introduction
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            Chiltern Computers ("I", "me", or "my") is committed to protecting your privacy. This
-            Privacy Policy explains how I collect, use, and safeguard your personal information
-            when you use my services or visit my website.
+          <h2 class="space-font" style={h2Style}>1. Who I Am</h2>
+          <p class="alien-font" style={pStyle}>
+            I'm David Hagon, a sole trader trading as Chiltern Computers. I decide how your
+            personal details are used, which makes me the "data controller" under UK data
+            protection law. This page explains what I collect, why, and what your rights are.
+          </p>
+          <p class="alien-font" style={pStyle}>
+            David Hagon trading as Chiltern Computers<br />
+            38 Hilldene Avenue, Harold Hill, Romford RM3 8YP<br />
+            Email: <a href={`mailto:${siteConfig.email}`} style={linkStyle}>{siteConfig.email}</a><br />
+            Phone or WhatsApp: <a href={`tel:${siteConfig.phone.mobile}`} style={linkStyle}
+              >{siteConfig.phone.mobileDisplay}</a
+            >
           </p>
         </div>
 
         <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            2. Information I Collect
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 12px;"
-          >
-            I may collect the following types of information:
+          <h2 class="space-font" style={h2Style}>2. What I Collect</h2>
+          <p class="alien-font" style={pLeadStyle}>I only collect what you give me:</p>
+          <ul class="alien-font" style={ulStyle}>
+            <li>
+              <strong>Contact form:</strong> your name, email address, phone number (optional), your
+              area (optional) and your message.
+            </li>
+            <li>
+              <strong>Repair booking form:</strong> the type of device, the problem, your description
+              of it, your name, phone number, email address and your area. You only need to fill in what
+              is relevant, plus a phone number or email so I can reply.
+            </li>
+            <li>
+              <strong>Phone, email and WhatsApp:</strong> your name, number or email address, and whatever
+              you tell me in the call or message.
+            </li>
+            <li>
+              <strong>Repair records:</strong> your name and contact details, details of the device and
+              the work done, and the invoice.
+            </li>
+          </ul>
+          <p class="alien-font" style={pStyle}>
+            Both forms also have a tick box to confirm you are a person and a hidden field that
+            catches spam. Neither holds anything personal.
           </p>
-          <ul
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.8; margin-bottom: 20px; padding-left: 24px;"
-          >
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>3. Why I Use It</h2>
+          <p class="alien-font" style={pLeadStyle}>
+            The law says I need a valid reason to use your details. Mine are:
+          </p>
+          <ul class="alien-font" style={ulStyle}>
             <li>
-              <strong>Contact Information:</strong> Name, email address, phone number, and postal address
-              when you contact me or request a service.
+              <strong>Enquiries about a job, quotes and repairs:</strong> to take steps towards a contract
+              with you and then carry it out. That means replying to you, diagnosing the fault, phoning
+              you with a quote, doing the work and invoicing you.
             </li>
             <li>
-              <strong>Device Information:</strong> Details about the computer or device you bring in for
-              repair, including make, model, and serial number.
+              <strong>Invoices and accounting records:</strong> because I have a legal obligation to keep
+              tax records.
             </li>
             <li>
-              <strong>Service Records:</strong> Information about repairs performed, parts used, and service
-              history.
+              <strong>General questions:</strong> my legitimate interest in answering people who get in
+              touch.
+            </li>
+          </ul>
+          <p class="alien-font" style={pStyle}>
+            I don't send marketing emails or texts unless you ask me to. I don't sell your details
+            or pass them to anyone for advertising.
+          </p>
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>4. Who Else Handles It</h2>
+          <p class="alien-font" style={pLeadStyle}>
+            I'm a one-man business, so I'm the only person who deals with your details. I do rely
+            on a few companies to run things, and they handle your details on the way through:
+          </p>
+          <ul class="alien-font" style={ulStyle}>
+            <li>
+              <strong>Formspree</strong> (a US company): receives what you type into the website forms
+              and emails it to me.
             </li>
             <li>
-              <strong>Communication Records:</strong> Records of correspondence between you and Chiltern
-              Computers.
+              <strong>Cloudflare:</strong> hosts this website. It processes each request to the site, including
+              your IP address, and keeps standard server logs.
+            </li>
+            <li><strong>IONOS:</strong> my email provider.</li>
+            <li><strong>WhatsApp</strong> (run by Meta): only if you message me there.</li>
+            <li><strong>PayPal:</strong> only if you choose to pay that way.</li>
+          </ul>
+          <p class="alien-font" style={pStyle}>
+            Some of these companies are based outside the UK, so your details may be handled abroad.
+            They rely on their own safeguards for that, which are set out in their own privacy
+            policies. I may also have to share information if the law requires it.
+          </p>
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>5. Data on Your Devices</h2>
+          <p class="alien-font" style={pStyle}>
+            A computer brought in for repair usually has personal files on it. I only open what I
+            need to in order to diagnose and fix the fault. I don't copy or keep your files unless
+            the job needs it, for example a backup or data recovery that you have asked for.
+            Please back up anything important before you drop your device off.
+          </p>
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>6. How Long I Keep It</h2>
+          <ul class="alien-font" style={ulStyle}>
+            <li>
+              <strong>Enquiries that don't turn into a job:</strong> only as long as needed to deal with
+              your enquiry.
+            </li>
+            <li>
+              <strong>Job and invoice records:</strong> 6 years, because I have to keep tax records for
+              that long.
             </li>
           </ul>
         </div>
 
         <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            3. How I Use Your Information
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 12px;"
-          >
-            I use your personal information to:
-          </p>
-          <ul
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.8; margin-bottom: 20px; padding-left: 24px;"
-          >
-            <li>Provide computer repair and IT support services</li>
-            <li>Communicate with you about your service requests</li>
-            <li>Send invoices and process payments</li>
-            <li>Maintain records for warranty purposes</li>
-            <li>Improve my services based on feedback</li>
+          <h2 class="space-font" style={h2Style}>7. Your Rights</h2>
+          <p class="alien-font" style={pLeadStyle}>Under UK data protection law you can ask me to:</p>
+          <ul class="alien-font" style={ulStyle}>
+            <li>Give you a copy of the details I hold about you (access)</li>
+            <li>Correct anything that is wrong (correction)</li>
+            <li>Delete your details (erasure)</li>
+            <li>Limit how I use your details (restriction)</li>
+            <li>Stop using your details (objection)</li>
+            <li>Give you your details in a form you can take elsewhere (portability)</li>
           </ul>
-        </div>
-
-        <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            4. Data on Your Devices
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            When you bring a device in for repair, I may need to access files and data for
-            diagnostic purposes. I do not copy, retain, or share any personal data from your
-            devices unless specifically required for the repair and agreed with you in advance. I
-            strongly recommend backing up your data before any repair work.
+          <p class="alien-font" style={pStyle}>
+            To use any of these, email me at
+            <a href={`mailto:${siteConfig.email}`} style={linkStyle}>{siteConfig.email}</a>. Some
+            rights only apply in certain situations, and I can't delete records I'm legally required
+            to keep, such as invoices.
+          </p>
+          <p class="alien-font" style={pStyle}>
+            If you're unhappy with how I've handled your details, please tell me first so I can try
+            to put it right. You also have the right to complain to the Information Commissioner's
+            Office at
+            <a href="https://ico.org.uk" target="_blank" rel="noopener noreferrer" style={linkStyle}
+              >ico.org.uk</a
+            > or on 0303 123 1113.
           </p>
         </div>
 
         <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            5. Data Security
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            I take reasonable measures to protect your personal information from unauthorized
-            access, alteration, or destruction. Customer records are kept securely and are only
-            accessible to me.
+          <h2 class="space-font" style={h2Style}>8. Cookies and Browser Storage</h2>
+          <p class="alien-font" style={pStyle}>
+            This website does not set any cookies. It has no advertising and no tracking, and it
+            doesn't load any analytics scripts.
           </p>
-        </div>
-
-        <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            6. Data Retention
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            I retain customer records for as long as necessary to provide my services and fulfill
-            legal obligations. Service records are typically kept for 6 years for warranty and
-            accounting purposes. You may request deletion of your personal data at any time, subject
-            to legal requirements.
-          </p>
-        </div>
-
-        <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            7. Third-Party Sharing
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            I do not sell or share your personal information with third parties for marketing
-            purposes. I may share information with service providers who assist in my operations
-            (such as payment processors) or when required by law.
-          </p>
-        </div>
-
-        <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            8. Your Rights
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 12px;"
-          >
-            Under UK data protection law (UK GDPR), you have the right to:
-          </p>
-          <ul
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.8; margin-bottom: 20px; padding-left: 24px;"
-          >
-            <li>Access the personal data I hold about you</li>
-            <li>Request correction of inaccurate data</li>
-            <li>Request deletion of your data (where applicable)</li>
-            <li>Object to processing of your data</li>
-            <li>Request data portability</li>
+          <p class="alien-font" style={pLeadStyle}>It does keep two things in your own browser:</p>
+          <ul class="alien-font" style={ulStyle}>
+            <li>
+              <strong>An offline copy of the site.</strong> Your browser saves copies of pages you visit
+              and files like images and fonts, so the site loads faster and still opens if your connection
+              drops. This holds nothing about you.
+            </li>
+            <li>
+              <strong>A leftover setting from an old banner.</strong> The site used to show a cookie banner
+              that saved your choice in your browser's local storage under the name "cookie-consent". The
+              banner has been removed and the site no longer reads or writes that setting, but it may still
+              be there if you visited before.
+            </li>
           </ul>
-        </div>
-
-        <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            9. Cookies and Website Analytics
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            My website may use essential cookies to ensure proper functionality. I do not use
-            tracking cookies or third-party analytics that collect personal data without consent.
+          <p class="alien-font" style={pStyle}>
+            Both stay on your device and are not sent to me. You can remove them at any time by
+            clearing this site's data in your browser settings.
           </p>
         </div>
 
         <div class="terms-section">
-          <h2
-            class="space-font"
-            style="color: var(--aurora-green); font-size: 24px; margin-bottom: 16px;"
-          >
-            10. Contact Me
-          </h2>
-          <p
-            class="alien-font"
-            style="color: var(--starlight-white); line-height: 1.6; margin-bottom: 20px;"
-          >
-            If you have questions about this Privacy Policy or wish to exercise your data protection
-            rights, please contact me:
+          <h2 class="space-font" style={h2Style}>9. Children</h2>
+          <p class="alien-font" style={pStyle}>
+            This website and my services are aimed at adults. If you think a child has sent me their
+            details, let me know and I'll delete them.
+          </p>
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>10. Changes to This Policy</h2>
+          <p class="alien-font" style={pStyle}>
+            If I change how I handle your details I'll update this page and the date at the top.
+          </p>
+        </div>
+
+        <div class="terms-section">
+          <h2 class="space-font" style={h2Style}>11. Contact Me</h2>
+          <p class="alien-font" style={pStyle}>
+            If you have a question about this policy or want to use any of your rights, get in
+            touch:
           </p>
           <div
             style="background: rgba(6, 182, 212, 0.1); border: 1px solid var(--plasma-cyan); border-radius: 8px; padding: 16px; margin-top: 12px;"
@@ -245,10 +245,11 @@ import Layout from '../layouts/Layout.astro';
               class="alien-font"
               style="color: var(--starlight-white); font-size: 14px; margin: 0;"
             >
-              Chiltern Computers<br />
-              38 Hilldene Avenue, Harold Hill, Romford, Essex, RM3 8YP<br />
-              Email: david@chilterncomputers.net<br />
-              Phone: 07971 331814
+              David Hagon trading as Chiltern Computers<br />
+              38 Hilldene Avenue, Harold Hill, Romford RM3 8YP<br />
+              Email: {siteConfig.email}<br />
+              Phone or WhatsApp: {siteConfig.phone.mobileDisplay}<br />
+              Landline: {siteConfig.phone.landlineDisplay}
             </p>
           </div>
         </div>

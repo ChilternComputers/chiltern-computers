@@ -19,7 +19,7 @@ export interface AreaData {
   localContent?: string;
 }
 
-export const areas: AreaData[] = [
+const allAreas: AreaData[] = [
   {
     slug: 'harold-hill',
     name: 'Harold Hill',
@@ -50,7 +50,7 @@ export const areas: AreaData[] = [
           "I'm open 7 days a week, 9AM to 9PM. You can drop off your computer or call me on 07971 331814 to arrange a convenient time.",
       },
     ],
-    localContent: "As my home base, Harold Hill is where it all started. I'm at 38 Hilldene Avenue — just a short walk from Hilldene Shopping Centre and Harold Hill Library. I'm open 7 days a week, 9AM to 9PM, so you can drop off or collect in the evening after work. If you're on the Dagnam Park estate or near Gallows Corner, I'm under 5 minutes away by car. Free street parking outside my workshop. I know Harold Hill inside out — I've been repairing computers for residents and businesses here since 2007.",
+    localContent: "As my home base, Harold Hill is where it all started. I'm at 38 Hilldene Avenue — just a short walk from Hilldene Shopping Centre and Harold Hill Library. I'm open 7 days a week, 9AM to 9PM, so you can drop off or collect in the evening after work. If you're on the Dagnam Park estate or near Gallows Corner, I'm under 5 minutes away by car. I know Harold Hill inside out — I've been repairing computers for residents and businesses here since 2007.",
   },
   {
     slug: 'romford',
@@ -69,7 +69,7 @@ export const areas: AreaData[] = [
       {
         question: 'How much does computer repair cost in Romford?',
         answer:
-          'My repairs start from just £30 for software fixes, with hardware repairs typically £50-£80. I charge just £20 for a full diagnostic, usually completed within an hour. If you go ahead with the repair, the £20 is waived. If I can\'t fix it, you don\'t pay for the repair — only the £20 diagnostic. If it\'s obviously beyond repair when you bring it in, there\'s no charge at all.',
+          'My repairs start from just £30 for software fixes, with hardware repairs from £50 plus parts. I charge just £20 for a full diagnostic, usually completed within an hour. If you go ahead with the repair, the £20 is waived. If I can\'t fix it, you don\'t pay for the repair — only the £20 diagnostic. If it\'s obviously beyond repair when you bring it in, there\'s no charge at all.',
       },
       {
         question: 'How long do computer repairs take for Romford customers?',
@@ -114,7 +114,7 @@ export const areas: AreaData[] = [
           'Yes, I sell both new and refurbished PCs and laptops. You collect from my Harold Hill workshop.',
       },
     ],
-    localContent: "Harold Wood is practically next door — less than a mile from my workshop. If you're near Harold Wood station, the Harwood Hall estate, or Gubbins Lane, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first. It's close enough to walk round to drop off and collect. The 294 bus runs right past my door from Harold Wood Broadway.",
+    localContent: "Harold Wood is close by, about 1.5 miles from my workshop. If you're near Harold Wood station or Gubbins Lane, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first.",
   },
   {
     slug: 'hornchurch',
@@ -146,7 +146,7 @@ export const areas: AreaData[] = [
           'Yes, I provide IT support for Hornchurch businesses including repairs, emergency repairs, and network support. No contracts: you pay for the work you need.',
       },
     ],
-    localContent: "Hornchurch is about 3 miles south of my workshop — a quick drive down Straight Road or the A124. I cover the areas around Hornchurch station, St Andrew's Church, Harrow Lodge Park, and the Queens Theatre. The 252 bus from Hornchurch stops near Harold Hill. I offer IT support for Hornchurch businesses, and I build gaming PCs too.",
+    localContent: "Hornchurch is about 3 miles south of my workshop — a quick drive down Straight Road or the A124. I cover the areas around Hornchurch station, St Andrew's Church, Harrow Lodge Park, and the Queens Theatre. I offer IT support for Hornchurch businesses, and I build gaming PCs too.",
   },
   {
     slug: 'upminster',
@@ -196,7 +196,7 @@ export const areas: AreaData[] = [
       {
         question: 'How much does computer repair cost in Dagenham?',
         answer:
-          'Competitive fixed prices with a £20 diagnostic check — waived if you go ahead with repair. Virus removal from £40, screen replacements from £90, software repairs from £30. After the diagnostic I phone you with a quote.',
+          'Clear prices, quoted before any work starts, with a £20 diagnostic check — waived if you go ahead with repair. Virus removal from £40, screen replacements from £90, software repairs from £30. After the diagnostic I phone you with a quote.',
       },
       {
         question: 'How quickly can you repair my computer?',
@@ -209,7 +209,7 @@ export const areas: AreaData[] = [
           'Yes, I repair all computer brands including Apple MacBooks, iMacs, Dell, HP, Lenovo, Asus, Acer, and custom-built PCs. I have experience with both Windows and macOS systems.',
       },
     ],
-    localContent: "Dagenham is about 5 miles west — a straight run along the A12. I cover all Dagenham postcodes: RM8 (Dagenham East), RM9 (Becontree), and RM10 (Dagenham Heathway). You can drop off at my Harold Hill workshop 7 days a week, 9AM to 9PM — just call, email or WhatsApp first. I offer IT support for Dagenham businesses, and I build gaming PCs too.",
+    localContent: "Dagenham is about 5 miles west — a straight run along the A12. I cover all Dagenham postcodes: RM8, RM9 and RM10. You can drop off at my Harold Hill workshop 7 days a week, 9AM to 9PM — just call, email or WhatsApp first. I offer IT support for Dagenham businesses, and I build gaming PCs too.",
   },
   {
     slug: 'rainham',
@@ -300,7 +300,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer data recovery in Gidea Park?',
         answer:
-          "Yes, I provide data recovery services for failed hard drives, SSDs, and USB drives. I've helped many Gidea Park residents recover precious photos and documents.",
+          "Yes, I provide data recovery services for failed hard drives, SSDs, and USB drives. Recovery is not guaranteed and depends on the type of failure; I assess it in the £20 diagnostic.",
       },
     ],
   },
@@ -321,7 +321,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you fix virus-infected computers?',
         answer:
-          "Yes! Virus and malware removal is one of my specialties. I'll clean your computer and install protection to prevent future infections.",
+          "Yes! Virus and malware removal is one of my specialties. I'll clean your computer and install protection to help guard against future infections.",
       },
       {
         question: 'Can I drop off my computer out of hours?',
@@ -331,7 +331,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you sell refurbished laptops in Collier Row?',
         answer:
-          'Yes! I have a range of quality refurbished laptops starting from £250, all with Windows 11.',
+          'Yes! I supply refurbished laptops from £250, ordered in to suit you and supplied with Windows 11 where the hardware supports it.',
       },
     ],
   },
@@ -393,7 +393,7 @@ export const areas: AreaData[] = [
       {
         question: 'What payment methods do you accept?',
         answer:
-          "I accept cash, card, and bank transfer. Payment is only due once your repair is complete and you're satisfied.",
+          "I accept cash, bank transfer and PayPal.",
       },
     ],
   },
@@ -450,7 +450,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you fix slow computers in Cranham?',
         answer:
-          "Yes! Slow PC diagnosis is one of my most popular services. I'll identify the cause — whether it's malware, a failing hard drive, or simply needing an SSD upgrade — and get it running fast again.",
+          "Yes! I'll identify the cause — whether it's malware, a failing hard drive, or simply needing an SSD upgrade — and get it running fast again.",
       },
       {
         question: 'Can you set up a new computer for me in Cranham?',
@@ -517,7 +517,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you sell refurbished computers?',
         answer:
-          'Yes! I have a range of quality refurbished PCs and laptops starting from £250, all with Windows 11 installed.',
+          'Yes! I supply refurbished PCs and laptops from £250, ordered in to suit you and supplied with Windows 11 where the hardware supports it.',
       },
     ],
   },
@@ -605,7 +605,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you remove viruses and malware?',
         answer:
-          "Yes! Virus and malware removal is one of my core services. I'll thoroughly clean your system and install protection to prevent future infections.",
+          "Yes! Virus and malware removal is one of my core services. I'll thoroughly clean your system and install protection to help guard against future infections.",
       },
       {
         question: 'Can you upgrade my old computer?',
@@ -977,12 +977,12 @@ export const areas: AreaData[] = [
       {
         question: 'What are your prices for Marks Gate customers?',
         answer:
-          'Competitive fixed prices with a £20 diagnostic check — waived if you proceed with repair. Software repairs from £30, virus removal from £40, screen replacements from £90. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
+          'Clear prices, quoted before any work starts, with a £20 diagnostic check — waived if you proceed with repair. Software repairs from £30, virus removal from £40, screen replacements from £90. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
       },
       {
         question: 'Do you sell refurbished laptops to Marks Gate customers?',
         answer:
-          'Yes! I have a range of quality refurbished PCs and laptops starting from £250, all with Windows 11 installed.',
+          'Yes! I supply refurbished PCs and laptops from £250, ordered in to suit you and supplied with Windows 11 where the hardware supports it.',
       },
     ],
   },
@@ -1292,7 +1292,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you sell computers?',
         answer:
-          'Yes, I sell both new and refurbished PCs and laptops. All refurbished machines come with Windows 11.',
+          'Yes, I sell both new and refurbished PCs and laptops. Refurbished machines are supplied with Windows 11 where the hardware supports it.',
       },
     ],
   },
@@ -1323,7 +1323,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer virus removal?',
         answer:
-          "Yes! Virus and malware removal is one of my core services. I'll clean your system thoroughly and install protection to prevent future infections.",
+          "Yes! Virus and malware removal is one of my core services. I'll clean your system thoroughly and install protection to help guard against future infections.",
       },
     ],
   },
@@ -1421,6 +1421,11 @@ export const areas: AreaData[] = [
     ],
   },
 ];
+
+// Places with their own page. Everywhere else I cover is listed on /areas/ without a page of its own.
+export const areaPageSlugs = ["harold-hill","romford","harold-wood","hornchurch","dagenham","brentwood","upminster","gidea-park","collier-row","chadwell-heath","elm-park","rainham","hainault","havering-atte-bower"];
+export const areas: AreaData[] = allAreas.filter((a) => areaPageSlugs.includes(a.slug));
+export const otherPlacesCovered: string[] = allAreas.filter((a) => !areaPageSlugs.includes(a.slug)).map((a) => a.name);
 
 // Helper function to get area by slug
 export function getAreaBySlug(slug: string): AreaData | undefined {
