@@ -173,7 +173,7 @@ const currentPath = Astro.url.pathname;
     /* Logo */
     .hdr-logo-link { text-decoration: none; }
     .hdr-logo-card { padding: 12px 16px; background: linear-gradient(145deg, rgba(248,250,252,0.95), rgba(226,232,240,0.9)); border-radius: 12px; display: flex; align-items: center; justify-content: center; min-width: 58px; position: relative; overflow: hidden; border: 2px solid rgba(6,182,212,0.4); box-shadow: 0 4px 20px rgba(6,182,212,0.3); }
-    .hdr-logo-img { height: 75px; width: auto; display: block; position: relative; z-index: 2; }
+    .hdr-logo-img { height: 75px; width: auto; aspect-ratio: 220 / 125; object-fit: contain; display: block; position: relative; z-index: 2; }
 
     /* Mobile menu toggle */
     .mobile-menu-toggle { display: none; position: relative; }
@@ -211,6 +211,7 @@ const currentPath = Astro.url.pathname;
       .header-toolbar { flex-direction: column; align-items: center; gap: 14px; }
       .header-nav { width: 100%; margin-top: 12px; display: none; }
       .hdr-logo-card { margin: 0 auto 8px; max-width: 215px; width: 100%; justify-content: center; }
+      .hdr-logo-img { height: auto; width: 100%; max-width: 132px; }
       .mobile-menu-toggle { display: block; z-index: 10; align-self: center; margin: 8px auto 4px; text-align: center; }
       .nav-list { flex-direction: column; align-items: stretch; gap: 6px; }
       .nav-list li, .nav-list li a { width: 100%; justify-content: center; padding: 12px; }

@@ -1182,3 +1182,49 @@ textarea:user-invalid ~ .field-error {
     gap: 10px;
   }
 }
+
+/* ========================================
+   PHONE PERFORMANCE
+   Blur filters and paint-heavy looping animations cost slow phones most
+   of their main-thread time. Desktop keeps the full effect.
+   ======================================== */
+@media (max-width: 768px) {
+  .card,
+  .cosmic-card,
+  .badge,
+  .hdr,
+  .cc-banner,
+  .cc-backdrop {
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+  .cc-backdrop { background: rgba(2, 6, 23, 0.72) !important; }
+
+  .cosmic-glow,
+  .galaxy-text,
+  .badge__indicator,
+  .service-area-primary,
+  .section-bg,
+  .section-bg-1,
+  .section-bg-2,
+  .section-bg-3,
+  .section-bg-4,
+  .section-bg-5,
+  [style*='cosmic-pulse'],
+  #cookie-accept,
+  .hdr-bg-orb,
+  .hero-bg-image,
+  .floating-particles,
+  .divider-glow {
+    animation: none !important;
+  }
+  .floating-orb { display: none !important; }
+  .xmas-flake:nth-child(2n) { display: none; }
+
+  /* Skip layout and paint for sections that are off screen */
+  main > section ~ section,
+  footer {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 900px;
+  }
+}

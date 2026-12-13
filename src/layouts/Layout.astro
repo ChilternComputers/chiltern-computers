@@ -184,9 +184,12 @@ const {
 
         // When the active SW changes, reload once so the visitor's tab
         // starts using the new code.
+        // A first-time visitor has no controller yet: the SW claiming the
+        // page is not an update, so do not reload (it doubled the first load).
+        const hadController = !!navigator.serviceWorker.controller;
         let refreshing = false;
         navigator.serviceWorker.addEventListener('controllerchange', () => {
-          if (refreshing) return;
+          if (refreshing || !hadController) return;
           refreshing = true;
           window.location.reload();
         });
