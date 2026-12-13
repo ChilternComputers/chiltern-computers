@@ -143,7 +143,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'How quickly can you repair my PC?',
-        answer: "Most PC repairs are completed within 24-48 hours. Simple fixes like software issues or component swaps are often done same day. I'm open 7 days a week, 9AM-9PM, and you can drop off at my Harold Hill workshop — just call first.",
+        answer: "Most PC repairs are completed within 24-48 hours. Simple fixes like software issues or component swaps are often done same day. I'm open 7 days a week, 9AM-9PM, and you can drop off at my Harold Hill workshop — just call, email or WhatsApp first.",
       },
     ],
     relatedServices: [
@@ -170,7 +170,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
     ],
     ctaTitle: 'PC PROBLEMS IN ROMFORD?',
-    ctaDescription: 'Drop off at my Harold Hill workshop. Open 7 days, 9AM-9PM — call first. £20 diagnostic — waived with repair.',
+    ctaDescription: 'Drop off at my Harold Hill workshop. Open 7 days, 9AM-9PM — call, email or WhatsApp first. £20 diagnostic — waived with repair.',
     areasTitle: 'PC REPAIR ACROSS HAVERING & ESSEX',
   },
 
@@ -265,7 +265,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'What areas of Romford do you cover for laptop repairs?',
-        answer: "I cover all of Romford including the town centre, Harold Hill, Collier Row, Gidea Park, Harold Wood, Rush Green, and surrounding areas. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM — call 07971 331814 first.",
+        answer: "I cover all of Romford including the town centre, Harold Hill, Collier Row, Gidea Park, Harold Wood, Rush Green, and surrounding areas. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM — call or WhatsApp 07971 331814, or email, first.",
       },
     ],
     relatedServices: [
@@ -292,7 +292,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
     ],
     ctaTitle: 'BROKEN LAPTOP IN ROMFORD?',
-    ctaDescription: 'Drop off at my Harold Hill workshop. Open 7 days, 9AM-9PM — call first. £20 diagnostic — waived with repair.',
+    ctaDescription: 'Drop off at my Harold Hill workshop. Open 7 days, 9AM-9PM — call, email or WhatsApp first. £20 diagnostic — waived with repair.',
     areasTitle: 'LAPTOP REPAIR ACROSS HAVERING & ESSEX',
   },
 
@@ -357,7 +357,7 @@ export const servicePages: Record<string, ServicePageData> = {
     processSteps: [
       {
         title: 'DROP-OFF IN HAROLD HILL',
-        description: 'Customers from Dagenham, Becontree, Dagenham Heathway, and surrounding areas drop off at my workshop at 38 Hilldene Avenue, Harold Hill. Open 7 days, 9AM-9PM — call 07971 331814 first.',
+        description: 'Customers from Dagenham, Becontree, Dagenham Heathway, and surrounding areas drop off at my workshop at 38 Hilldene Avenue, Harold Hill. Open 7 days, 9AM-9PM — call or WhatsApp 07971 331814, or email, first.',
       },
       {
         title: 'FAST TURNAROUND',
@@ -387,7 +387,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'What areas of Dagenham do you cover for laptop repairs?',
-        answer: 'I cover all of Dagenham including Dagenham Heathway, Becontree, Dagenham Dock, Dagenham East, and the surrounding Barking & Dagenham areas. Customers from the RM8, RM9, and RM10 postcodes can drop off at my Harold Hill workshop, open 7 days, 9AM-9PM — call 07971 331814 first.',
+        answer: 'I cover all of Dagenham including Dagenham Heathway, Becontree, Dagenham Dock, Dagenham East, and the surrounding Barking & Dagenham areas. Customers from the RM8, RM9, and RM10 postcodes can drop off at my Harold Hill workshop, open 7 days, 9AM-9PM — call or WhatsApp 07971 331814, or email, first.',
       },
     ],
     relatedServices: [
@@ -414,7 +414,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
     ],
     ctaTitle: 'BROKEN LAPTOP IN DAGENHAM?',
-    ctaDescription: 'Drop off at my Harold Hill workshop. Open 7 days, 9AM-9PM — call first. £20 diagnostic — waived with repair.',
+    ctaDescription: 'Drop off at my Harold Hill workshop. Open 7 days, 9AM-9PM — call, email or WhatsApp first. £20 diagnostic — waived with repair.',
     areasTitle: 'LAPTOP REPAIR ACROSS HAVERING & ESSEX',
   },
 
@@ -509,7 +509,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Do you cover all of Romford for virus removal?',
-        answer: 'Yes! I serve all of Romford including the town centre, Harold Hill, Collier Row, Gidea Park, Harold Wood, and surrounding areas. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM — call 07971 331814 first.',
+        answer: 'Yes! I serve all of Romford including the town centre, Harold Hill, Collier Row, Gidea Park, Harold Wood, and surrounding areas. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM — call or WhatsApp 07971 331814, or email, first.',
       },
     ],
     relatedServices: [
@@ -586,8 +586,8 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         iconName: 'mobile',
-        title: 'TABLET RECOVERY',
-        description: 'Recover photos and files from damaged or broken tablets. Android and iOS devices.',
+        title: 'PHONE & TABLET RECOVERY',
+        description: 'Recover photos, contacts, and files from damaged or broken phones and tablets. Android and iOS devices.',
         color: 'purple',
       },
       {
@@ -631,7 +631,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'What areas of Havering do you cover for data recovery?',
-        answer: 'I cover all of Havering including Romford, Harold Hill, Hornchurch, Upminster, Rainham, Harold Wood, Gidea Park, Collier Row, and Elm Park. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM — call 07971 331814 first.',
+        answer: 'I cover all of Havering including Romford, Harold Hill, Hornchurch, Upminster, Rainham, Harold Wood, Gidea Park, Collier Row, and Elm Park. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM — call or WhatsApp 07971 331814, or email, first.',
       },
     ],
     relatedServices: [
@@ -723,7 +723,7 @@ export const servicePages: Record<string, ServicePageData> = {
     processSteps: [
       {
         title: 'LOWER PRICES',
-        description: 'I charge significantly less than Apple for the same repairs. No appointment needed, no waiting weeks for parts.',
+        description: 'I charge significantly less than Apple for the same repairs. No Genius Bar queue: just call, email or WhatsApp first.',
       },
       {
         title: 'FASTER TURNAROUND',
@@ -1032,7 +1032,7 @@ export const servicePages: Record<string, ServicePageData> = {
     slug: 'it-support-romford',
     seo: {
       title: 'IT Support Romford - Small Business & Home Office',
-      description: 'Local IT support in Romford for small businesses and home offices. On-site visits, PCs, networks, printers, backups. £20 diagnostic. Call 07971 331814.',
+      description: 'Local IT support in Romford for small businesses and home offices. PCs, networks, printers, backups. On-site for WiFi and network problems. £20 diagnostic. Call 07971 331814.',
       keywords: 'it support romford, it support brentwood, small business it support romford, it support havering, business computer support romford, office network setup romford, it support harold hill, home office it support essex',
       publishedTime: '2026-12-13',
       modifiedTime: '2026-12-13',
@@ -1043,7 +1043,7 @@ export const servicePages: Record<string, ServicePageData> = {
       ],
     },
     heroTitle: 'IT SUPPORT ROMFORD',
-    heroDescription: "IT support for small businesses, shops, offices and home workers across Romford, Brentwood and Havering. One local engineer, since 2007 — no call centre, no ticket queue. I come to you, fix the problem, and set things up so it doesn't come back.",
+    heroDescription: "IT support for small businesses, shops, offices and home workers across Romford, Brentwood and Havering. One local engineer, since 2007 — no call centre, no ticket queue. I fix the problem and set things up so it doesn't come back.",
     heroBadgeIcon: 'desktop',
     heroBadgeText: 'SMALL BUSINESS & HOME OFFICE IT',
     servicesTitle: 'WHAT I LOOK AFTER',
@@ -1093,7 +1093,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: 'ON-SITE OR DROP-OFF',
-        description: 'For network and office problems I come to you. Single machines can be dropped in at my Harold Hill workshop.',
+        description: 'For WiFi and network problems, and site surveys, I come to you. Single machines can be dropped in at my Harold Hill workshop.',
       },
       {
         title: 'DIAGNOSE, THEN QUOTE',
@@ -1111,7 +1111,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Can you come to our office?',
-        answer: "Yes. I provide on-site support for businesses across Romford, Brentwood and the surrounding areas, including network setup, virus removal and computer maintenance at your premises. Ring 07971 331814 and I'll tell you how soon I can get there.",
+        answer: "For site surveys and WiFi or network problems, yes: I come to you across Romford, Brentwood and the surrounding areas. Other work is done at my Harold Hill workshop. Ring 07971 331814 to arrange.",
       },
       {
         question: 'Do I need a monthly IT contract?',
@@ -1244,7 +1244,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'How long does a computer upgrade take?',
-        answer: "Most upgrades are completed same day or within 24 hours. SSD cloning can take a few hours depending on the amount of data. I'm open 7 days, 9AM-9PM, and you can drop off at my Harold Hill workshop — just call first.",
+        answer: "Most upgrades are completed same day or within 24 hours. SSD cloning can take a few hours depending on the amount of data. I'm open 7 days, 9AM-9PM, and you can drop off at my Harold Hill workshop — just call, email or WhatsApp first.",
       },
     ],
     relatedServices: [
@@ -1458,7 +1458,7 @@ export const servicePages: Record<string, ServicePageData> = {
     processSteps: [
       {
         title: '1. DROP-OFF',
-        description: "Drop your computer to my workshop in Harold Hill, about 15 minutes up the A12 from Ilford. Open 7 days a week, 9AM-9PM — call 07971 331814 first.",
+        description: "Drop your computer to my workshop in Harold Hill, about 15 minutes up the A12 from Ilford. Open 7 days a week, 9AM-9PM — call or WhatsApp 07971 331814, or email, first.",
       },
       {
         title: '2. £20 DIAGNOSTIC',
@@ -1476,7 +1476,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'Do you really cover Ilford? Where are you based?',
-        answer: "I'm based in Harold Hill, Romford — about 15 minutes from Ilford up the A12. Customers from Ilford, Gants Hill, Seven Kings, Goodmayes, Newbury Park, Barkingside, and Clayhall drop off at my workshop at 38 Hilldene Avenue. Open 7 days a week, 9AM-9PM — call 07971 331814 first.",
+        answer: "I'm based in Harold Hill, Romford — about 15 minutes from Ilford up the A12. Customers from Ilford, Gants Hill, Seven Kings, Goodmayes, Newbury Park, Barkingside, and Clayhall drop off at my workshop at 38 Hilldene Avenue. Open 7 days a week, 9AM-9PM — call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'How much does computer repair cost in Ilford?',
@@ -1515,7 +1515,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
     ],
     ctaTitle: 'COMPUTER PROBLEMS IN ILFORD?',
-    ctaDescription: 'Drop off at my Harold Hill workshop. Open 7 days, 9AM-9PM — call first. £20 diagnostic — waived with repair.',
+    ctaDescription: 'Drop off at my Harold Hill workshop. Open 7 days, 9AM-9PM — call, email or WhatsApp first. £20 diagnostic — waived with repair.',
     areasTitle: 'COMPUTER REPAIR ACROSS ILFORD, REDBRIDGE & ESSEX',
   },
 };

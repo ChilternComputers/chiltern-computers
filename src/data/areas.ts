@@ -64,7 +64,7 @@ export const areas: AreaData[] = [
       {
         question: 'Where is your nearest computer repair shop to Romford town centre?',
         answer:
-          "I'm based just 2 miles from Romford town centre in Harold Hill. Whether you're near The Liberty, Romford Market, or Romford Station, you can drop off at my workshop on Hilldene Avenue, 7 days a week, 9AM to 9PM. Call first.",
+          "I'm based just 2 miles from Romford town centre in Harold Hill. Whether you're near The Liberty, Romford Market, or Romford Station, you can drop off at my workshop on Hilldene Avenue, 7 days a week, 9AM to 9PM. Call, email or WhatsApp first.",
       },
       {
         question: 'How much does computer repair cost in Romford?',
@@ -82,7 +82,7 @@ export const areas: AreaData[] = [
           "I repair all computer brands including MacBooks, iMacs, Dell, HP, Lenovo, Asus, and custom-built PCs. Whether it's a Windows PC or Apple Mac, I can diagnose and fix the issue.",
       },
     ],
-    localContent: "Romford town centre is just 2 miles from my Harold Hill workshop — a quick drive down the A12 or a short bus ride on the 174. Many Romford customers drop off on the way to the station or during a shopping trip to The Liberty. I regularly service businesses along South Street and the High Street. Whether you're near Romford station, Queen's Hospital, or Raphael Park, you can drop off 7 days a week, 9AM to 9PM — just call first.",
+    localContent: "Romford town centre is just 2 miles from my Harold Hill workshop — a quick drive down the A12 or a short bus ride on the 174. Many Romford customers drop off on the way to the station or during a shopping trip to The Liberty. I regularly service businesses along South Street and the High Street. Whether you're near Romford station, Queen's Hospital, or Raphael Park, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first.",
   },
   {
     slug: 'harold-wood',
@@ -96,7 +96,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Harold Wood?',
         answer:
-          "Yes! I'm just 1.5 miles from Harold Wood, making me one of the closest computer repair shops. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM — just call first.",
+          "Yes! I'm just 1.5 miles from Harold Wood, making me one of the closest computer repair shops. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM — just call, email or WhatsApp first.",
       },
       {
         question: 'How much does laptop repair cost in Harold Wood?',
@@ -111,10 +111,10 @@ export const areas: AreaData[] = [
       {
         question: 'Do you sell computers in Harold Wood?',
         answer:
-          'Yes, I sell both new and refurbished PCs and laptops. I can deliver to Harold Wood or you can collect from my Harold Hill workshop.',
+          'Yes, I sell both new and refurbished PCs and laptops. You collect from my Harold Hill workshop.',
       },
     ],
-    localContent: "Harold Wood is practically next door — less than a mile from my workshop. If you're near Harold Wood station, the Harwood Hall estate, or Gubbins Lane, you can drop off 7 days a week, 9AM to 9PM — just call first. Many Harold Wood customers walk round to drop off and pick up the same day. The 294 bus runs right past my door from Harold Wood Broadway.",
+    localContent: "Harold Wood is practically next door — less than a mile from my workshop. If you're near Harold Wood station, the Harwood Hall estate, or Gubbins Lane, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first. Many Harold Wood customers walk round to drop off and pick up the same day. The 294 bus runs right past my door from Harold Wood Broadway.",
   },
   {
     slug: 'hornchurch',
@@ -128,7 +128,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Hornchurch for computer repairs?',
         answer:
-          'Yes! I provide full computer repair services to Hornchurch and all RM11/RM12 postcodes. Drop off at my Harold Hill workshop, 3 miles away, 7 days a week, 9AM to 9PM — call 07971 331814 first.',
+          'Yes! I provide full computer repair services to Hornchurch and all RM11/RM12 postcodes. Drop off at my Harold Hill workshop, 3 miles away, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.',
       },
       {
         question: 'How quickly can you repair my computer in Hornchurch?',
@@ -160,12 +160,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Upminster?',
         answer:
-          'Yes! I provide full computer and laptop repair services to Upminster and surrounding RM14 areas. Bring it to my Harold Hill workshop, open 7 days a week, 9AM to 9PM — call first.',
+          'Yes! I provide full computer and laptop repair services to Upminster and surrounding RM14 areas. Bring it to my Harold Hill workshop, open 7 days a week, 9AM to 9PM — call, email or WhatsApp first.',
       },
       {
         question: 'How far is your shop from Upminster?',
         answer:
-          "I'm based in Harold Hill, about 4 miles from Upminster. You can drop off at my workshop at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
+          "I'm based in Harold Hill, about 4 miles from Upminster. You can drop off at my workshop at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: "What's your turnaround time for Upminster customers?",
@@ -191,7 +191,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Dagenham?',
         answer:
-          'Yes! I provide full computer and laptop repair services to all Dagenham postcodes including RM8, RM9, and RM10. You can drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM — call first.',
+          'Yes! I provide full computer and laptop repair services to all Dagenham postcodes including RM8, RM9, and RM10. You can drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM — call, email or WhatsApp first.',
       },
       {
         question: 'How much does computer repair cost in Dagenham?',
@@ -209,7 +209,7 @@ export const areas: AreaData[] = [
           'Yes, I repair all computer brands including Apple MacBooks, iMacs, Dell, HP, Lenovo, Asus, Acer, and custom-built PCs. I have experience with both Windows and macOS systems.',
       },
     ],
-    localContent: "Dagenham is about 5 miles west — a straight run along the A12. I cover all Dagenham postcodes: RM8 (Dagenham East), RM9 (Becontree), and RM10 (Dagenham Heathway). You can drop off at my Harold Hill workshop 7 days a week, 9AM to 9PM — just call first. Several Dagenham businesses rely on me for regular IT support and I've built PCs for gaming enthusiasts across Becontree too.",
+    localContent: "Dagenham is about 5 miles west — a straight run along the A12. I cover all Dagenham postcodes: RM8 (Dagenham East), RM9 (Becontree), and RM10 (Dagenham Heathway). You can drop off at my Harold Hill workshop 7 days a week, 9AM to 9PM — just call, email or WhatsApp first. Several Dagenham businesses rely on me for regular IT support and I've built PCs for gaming enthusiasts across Becontree too.",
   },
   {
     slug: 'rainham',
@@ -228,7 +228,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I get my computer to you from Rainham?',
         answer:
-          'Bring it to my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 5 miles from Rainham. I\'m open 7 days a week, 9AM to 9PM. Call 07971 331814 first.',
+          'Bring it to my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 5 miles from Rainham. I\'m open 7 days a week, 9AM to 9PM. Call or WhatsApp 07971 331814, or email, first.',
       },
       {
         question: 'What services do you offer in Rainham?',
@@ -240,7 +240,7 @@ export const areas: AreaData[] = [
         answer: "Yes! I'm open 7 days a week, 9AM to 9PM, including weekends and bank holidays.",
       },
     ],
-    localContent: "Rainham is about 5 miles from my Harold Hill workshop, and I cover all RM13 postcodes. Whether you're near Rainham Station, Rainham Marshes, or Ferry Lane, you can drop your computer off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — just call 07971 331814 first.",
+    localContent: "Rainham is about 5 miles from my Harold Hill workshop, and I cover all RM13 postcodes. Whether you're near Rainham Station, Rainham Marshes, or Ferry Lane, you can drop your computer off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — just call or WhatsApp 07971 331814, or email, first.",
   },
   {
     slug: 'brentwood',
@@ -259,7 +259,7 @@ export const areas: AreaData[] = [
       {
         question: 'How far are you from Brentwood?',
         answer:
-          "I'm based in Harold Hill, about 5 miles from Brentwood town centre. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
+          "I'm based in Harold Hill, about 5 miles from Brentwood town centre. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'Do you support businesses in Brentwood?',
@@ -285,7 +285,7 @@ export const areas: AreaData[] = [
       {
         question: 'Where is your nearest computer shop to Gidea Park?',
         answer:
-          "I'm just 2.5 miles from Gidea Park in Harold Hill. Easy access from Gidea Park Station or Main Road. Drop off 7 days a week, 9AM to 9PM — call first.",
+          "I'm just 2.5 miles from Gidea Park in Harold Hill. Easy access from Gidea Park Station or Main Road. Drop off 7 days a week, 9AM to 9PM — call, email or WhatsApp first.",
       },
       {
         question: 'Do you offer laptop screen repair for Gidea Park residents?',
@@ -378,7 +378,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Elm Park?',
         answer:
-          'Yes! I cover Elm Park and all RM12 postcodes. Bring your computer to my Harold Hill workshop, about 4 miles from Elm Park, 7 days a week, 9AM to 9PM — call first.',
+          'Yes! I cover Elm Park and all RM12 postcodes. Bring your computer to my Harold Hill workshop, about 4 miles from Elm Park, 7 days a week, 9AM to 9PM — call, email or WhatsApp first.',
       },
       {
         question: 'Can you fix my laptop screen in Elm Park?',
@@ -388,7 +388,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer home visits to Elm Park?',
         answer:
-          "For most repairs, it's quicker and more cost-effective to bring your computer to me. However, I can arrange home visits for certain issues.",
+          "Repairs are done at my Harold Hill workshop. On-site visits are limited to site surveys and WiFi or network problems.",
       },
       {
         question: 'What payment methods do you accept?',
@@ -409,7 +409,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Emerson Park?',
         answer:
-          'Yes! I provide full computer and laptop repair services to Emerson Park and the RM11 area. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM — call 07971 331814 first.',
+          'Yes! I provide full computer and laptop repair services to Emerson Park and the RM11 area. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.',
       },
       {
         question: 'How far are you from Emerson Park?',
@@ -445,7 +445,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I get my computer to you from Cranham?',
         answer:
-          "Bring it to my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 4 miles from Cranham. I'm open 7 days a week, 9AM to 9PM. Call 07971 331814 first.",
+          "Bring it to my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 4 miles from Cranham. I'm open 7 days a week, 9AM to 9PM. Call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'Do you fix slow computers in Cranham?',
@@ -476,7 +476,7 @@ export const areas: AreaData[] = [
       {
         question: 'Where do I drop off my computer from Noak Hill?',
         answer:
-          'At my workshop, 38 Hilldene Avenue, Harold Hill, RM3 8YP — just 1.5 miles from Noak Hill. Open 7 days a week, 9AM to 9PM. Call 07971 331814 first.',
+          'At my workshop, 38 Hilldene Avenue, Harold Hill, RM3 8YP — just 1.5 miles from Noak Hill. Open 7 days a week, 9AM to 9PM. Call or WhatsApp 07971 331814, or email, first.',
       },
       {
         question: 'Do you repair gaming PCs in Noak Hill?',
@@ -502,7 +502,7 @@ export const areas: AreaData[] = [
       {
         question: 'How close are you to Chase Cross?',
         answer:
-          "I'm just 1 mile from Chase Cross — one of the closest areas I serve. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call first.",
+          "I'm just 1 mile from Chase Cross — one of the closest areas I serve. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call, email or WhatsApp first.",
       },
       {
         question: 'Do you offer same day repairs for Chase Cross?',
@@ -538,7 +538,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I get my computer to you from South Hornchurch?',
         answer:
-          "Bring it to my Harold Hill workshop at 38 Hilldene Avenue, RM3 8YP, about 5 miles from South Hornchurch. Open 7 days a week, 9AM to 9PM — just call 07971 331814 first.",
+          "Bring it to my Harold Hill workshop at 38 Hilldene Avenue, RM3 8YP, about 5 miles from South Hornchurch. Open 7 days a week, 9AM to 9PM — just call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'What services do you offer for South Hornchurch customers?',
@@ -569,7 +569,7 @@ export const areas: AreaData[] = [
       {
         question: 'How far are you from Ardleigh Green?',
         answer:
-          "I'm based in Harold Hill, about 2.5 miles from Ardleigh Green. You can drop off at my workshop at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
+          "I'm based in Harold Hill, about 2.5 miles from Ardleigh Green. You can drop off at my workshop at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'Can you fix a laptop that won\'t turn on?',
@@ -595,12 +595,12 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Hainault for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Hainault and IG7 postcodes. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM — call first.',
+          'Yes! I provide computer repair services to Hainault and IG7 postcodes. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM — call, email or WhatsApp first.',
       },
       {
         question: 'How far are you from Hainault?',
         answer:
-          "I'm about 4 miles from Hainault in Harold Hill. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — just call 07971 331814 first.",
+          "I'm about 4 miles from Hainault in Harold Hill. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — just call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'Do you remove viruses and malware?',
@@ -626,7 +626,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Barking?',
         answer:
-          'Yes! I cover Barking and all IG11 postcodes. Drop off at my Harold Hill workshop, about 6 miles from Barking, 7 days a week, 9AM to 9PM — call 07971 331814 first.',
+          'Yes! I cover Barking and all IG11 postcodes. Drop off at my Harold Hill workshop, about 6 miles from Barking, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.',
       },
       {
         question: 'How much does a repair cost for Barking customers?',
@@ -662,7 +662,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I get my computer to you from Ilford?',
         answer:
-          "Bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 5 miles from Ilford. I'm open 7 days a week, 9AM to 9PM. Call 07971 331814 first.",
+          "Bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 5 miles from Ilford. I'm open 7 days a week, 9AM to 9PM. Call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'Do you offer data recovery in Ilford?',
@@ -693,7 +693,7 @@ export const areas: AreaData[] = [
       {
         question: 'Where do I bring my computer from Havering-atte-Bower?',
         answer:
-          'To my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — just 2 miles away. Open 7 days a week, 9AM to 9PM. Call 07971 331814 first.',
+          'To my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — just 2 miles away. Open 7 days a week, 9AM to 9PM. Call or WhatsApp 07971 331814, or email, first.',
       },
       {
         question: 'Can you fix my internet or Wi-Fi issues?',
@@ -755,7 +755,7 @@ export const areas: AreaData[] = [
       {
         question: 'How far are you from Pilgrims Hatch?',
         answer:
-          "I'm about 6 miles from Pilgrims Hatch in Harold Hill. Bring your computer to 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
+          "I'm about 6 miles from Pilgrims Hatch in Harold Hill. Bring your computer to 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'Do you repair all computer brands?',
@@ -786,7 +786,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I get my computer to you from Warley?',
         answer:
-          "Drop it off at my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 5.5 miles from Warley. I'm open 7 days a week, 9AM to 9PM. Call 07971 331814 first.",
+          "Drop it off at my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 5.5 miles from Warley. I'm open 7 days a week, 9AM to 9PM. Call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'Do you offer SSD upgrades?',
@@ -817,7 +817,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I get my computer to you from Wennington?',
         answer:
-          "Bring it to my Harold Hill workshop at 38 Hilldene Avenue, RM3 8YP — about 6 miles from Wennington. I'm open 7 days a week, 9AM to 9PM. Call 07971 331814 first.",
+          "Bring it to my Harold Hill workshop at 38 Hilldene Avenue, RM3 8YP — about 6 miles from Wennington. I'm open 7 days a week, 9AM to 9PM. Call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'What services do you offer in Wennington?',
@@ -843,7 +843,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Stapleford Abbotts?',
         answer:
-          "Yes! I'm just 3.5 miles from Stapleford Abbotts in Harold Hill. Drop off at my workshop 7 days a week, 9AM to 9PM — call first.",
+          "Yes! I'm just 3.5 miles from Stapleford Abbotts in Harold Hill. Drop off at my workshop 7 days a week, 9AM to 9PM — call, email or WhatsApp first.",
       },
       {
         question: 'What does a diagnostic cost for Stapleford Abbotts customers?',
@@ -874,7 +874,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Becontree?',
         answer:
-          'Yes! I cover Becontree and surrounding RM8/RM9 postcodes. Drop off at my Harold Hill workshop, about 5.5 miles from Becontree, 7 days a week, 9AM to 9PM — call first.',
+          'Yes! I cover Becontree and surrounding RM8/RM9 postcodes. Drop off at my Harold Hill workshop, about 5.5 miles from Becontree, 7 days a week, 9AM to 9PM — call, email or WhatsApp first.',
       },
       {
         question: 'How much does a repair cost for Becontree customers?',
@@ -910,7 +910,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I get my computer to you from Rush Green?',
         answer:
-          "Bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP — 3.5 miles from Rush Green. Call 07971 331814 first. I'm open 7 days, 9AM to 9PM.",
+          "Bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP — 3.5 miles from Rush Green. Call or WhatsApp 07971 331814, or email, first. I'm open 7 days, 9AM to 9PM.",
       },
       {
         question: 'Do you fix slow computers for Rush Green customers?',
@@ -972,7 +972,7 @@ export const areas: AreaData[] = [
       {
         question: 'Where do I drop off my computer from Marks Gate?',
         answer:
-          'At my workshop, 38 Hilldene Avenue, Harold Hill, RM3 8YP — 3 miles from Marks Gate. Open 7 days a week, 9AM to 9PM. Call 07971 331814 first.',
+          'At my workshop, 38 Hilldene Avenue, Harold Hill, RM3 8YP — 3 miles from Marks Gate. Open 7 days a week, 9AM to 9PM. Call or WhatsApp 07971 331814, or email, first.',
       },
       {
         question: 'What are your prices for Marks Gate customers?',
@@ -1003,7 +1003,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I get my computer to you from Harold Park?',
         answer:
-          'Drop it off at 38 Hilldene Avenue, Harold Hill, RM3 8YP — just 1.5 miles from Harold Park. I\'m open 7 days a week, 9AM to 9PM. Call 07971 331814 first.',
+          'Drop it off at 38 Hilldene Avenue, Harold Hill, RM3 8YP — just 1.5 miles from Harold Park. I\'m open 7 days a week, 9AM to 9PM. Call or WhatsApp 07971 331814, or email, first.',
       },
       {
         question: 'What computer repairs do you offer?',
@@ -1034,7 +1034,7 @@ export const areas: AreaData[] = [
       {
         question: 'How far are you from Heath Park?',
         answer:
-          "I'm about 2.5 miles from Heath Park in Harold Hill. You can drop off at my workshop at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
+          "I'm about 2.5 miles from Heath Park in Harold Hill. You can drop off at my workshop at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'Can you speed up my old computer?',
@@ -1065,7 +1065,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I get my computer to you from Hacton?',
         answer:
-          "Bring it to my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 4 miles from Hacton. Call 07971 331814 first. I'm open 7 days a week, 9AM to 9PM.",
+          "Bring it to my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 4 miles from Hacton. Call or WhatsApp 07971 331814, or email, first. I'm open 7 days a week, 9AM to 9PM.",
       },
       {
         question: 'Do you fix desktop PCs as well as laptops?',
@@ -1096,7 +1096,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I get my computer to you from Corbets Tey?',
         answer:
-          "Bring it to my Harold Hill workshop at 38 Hilldene Avenue, RM3 8YP — about 5 miles from Corbets Tey. Open 7 days a week, 9AM to 9PM. Call 07971 331814 first.",
+          "Bring it to my Harold Hill workshop at 38 Hilldene Avenue, RM3 8YP — about 5 miles from Corbets Tey. Open 7 days a week, 9AM to 9PM. Call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'Do you offer data recovery?',
@@ -1127,7 +1127,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I get my computer to you from North Ockendon?',
         answer:
-          'North Ockendon is about 5 miles from my base in Harold Hill. Bring your computer to 38 Hilldene Avenue, RM3 8YP — open 7 days a week, 9AM to 9PM. Call 07971 331814 first.',
+          'North Ockendon is about 5 miles from my base in Harold Hill. Bring your computer to 38 Hilldene Avenue, RM3 8YP — open 7 days a week, 9AM to 9PM. Call or WhatsApp 07971 331814, or email, first.',
       },
       {
         question: 'What services do you offer in North Ockendon?',
@@ -1158,7 +1158,7 @@ export const areas: AreaData[] = [
       {
         question: 'How far are you from Gants Hill?',
         answer:
-          "I'm about 5 miles from Gants Hill in Harold Hill. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
+          "I'm about 5 miles from Gants Hill in Harold Hill. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'Do you fix laptops and desktops?',
@@ -1220,7 +1220,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I get my computer to you from Newbury Park?',
         answer:
-          "Bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 5 miles from Newbury Park. Call 07971 331814 first. I'm open 7 days a week, 9AM to 9PM.",
+          "Bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 5 miles from Newbury Park. Call or WhatsApp 07971 331814, or email, first. I'm open 7 days a week, 9AM to 9PM.",
       },
       {
         question: 'Do you fix slow laptops?',
@@ -1251,7 +1251,7 @@ export const areas: AreaData[] = [
       {
         question: 'How far are you from Shenfield?',
         answer:
-          "I'm about 6 miles from Shenfield in Harold Hill. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
+          "I'm about 6 miles from Shenfield in Harold Hill. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'Do you repair gaming PCs in Shenfield?',
@@ -1292,7 +1292,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you sell computers?',
         answer:
-          'Yes, I sell both new and refurbished PCs and laptops. All refurbished machines come with Windows 11. Delivery available.',
+          'Yes, I sell both new and refurbished PCs and laptops. All refurbished machines come with Windows 11.',
       },
     ],
   },
@@ -1313,7 +1313,7 @@ export const areas: AreaData[] = [
       {
         question: 'How far are you from Clayhall?',
         answer:
-          "I'm about 5 miles from Clayhall in Harold Hill. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call 07971 331814 first.",
+          "I'm about 5 miles from Clayhall in Harold Hill. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'Can you fix a laptop with a broken screen?',
@@ -1339,7 +1339,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Aldborough Hatch?',
         answer:
-          "Yes! I'm just 4 miles from Aldborough Hatch in Harold Hill. Drop off at my workshop 7 days a week, 9AM to 9PM — call first.",
+          "Yes! I'm just 4 miles from Aldborough Hatch in Harold Hill. Drop off at my workshop 7 days a week, 9AM to 9PM — call, email or WhatsApp first.",
       },
       {
         question: 'What does a diagnostic cost for Aldborough Hatch customers?',
@@ -1375,7 +1375,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I get my computer to you from Fairlop?',
         answer:
-          "Drop it off at my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP. Call 07971 331814 first. I'm open 7 days a week, 9AM to 9PM.",
+          "Drop it off at my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP. Call or WhatsApp 07971 331814, or email, first. I'm open 7 days a week, 9AM to 9PM.",
       },
       {
         question: 'Do you fix computers that won\'t start?',
@@ -1406,7 +1406,7 @@ export const areas: AreaData[] = [
       {
         question: 'How do I get my computer to you from Hutton?',
         answer:
-          "Bring it to my Harold Hill workshop at 38 Hilldene Avenue, RM3 8YP — about 6 miles from Hutton. Call 07971 331814 first. I'm open 7 days a week, 9AM to 9PM.",
+          "Bring it to my Harold Hill workshop at 38 Hilldene Avenue, RM3 8YP — about 6 miles from Hutton. Call or WhatsApp 07971 331814, or email, first. I'm open 7 days a week, 9AM to 9PM.",
       },
       {
         question: 'Do you offer data recovery in Hutton?',
