@@ -903,7 +903,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'network-wifi-romford': {
     slug: 'network-wifi-romford',
     seo: {
-      title: 'WiFi & Network Repair Romford - Fast Turnaround',
+      title: 'WiFi & Network Repair Romford',
       description: 'WiFi and network repair in Romford. Dead spots, slow speeds, dropouts & router setup. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'wifi repair romford, network setup romford, wifi problems romford, internet not working romford, router setup romford, slow wifi romford, wifi dead spots romford, network troubleshooting romford',
       publishedTime: '2026-03-08',
@@ -1025,8 +1025,8 @@ export const servicePages: Record<string, ServicePageData> = {
   'it-support-romford': {
     slug: 'it-support-romford',
     seo: {
-      title: 'IT Support Romford - Small Business & Home Office',
-      description: 'Local IT support in Romford for small businesses and home offices. PCs, networks, printers, backups. On-site for WiFi and network problems. £20 diagnostic. Call 07971 331814.',
+      title: 'IT Support Romford for Small Business',
+      description: 'Local IT support in Romford for small businesses and home offices. PCs, networks, printers, backups. On-site for WiFi and network problems. Call 07971 331814.',
       keywords: 'it support romford, it support brentwood, small business it support romford, it support havering, business computer support romford, office network setup romford, it support harold hill, home office it support essex',
       publishedTime: '2026-12-13',
       modifiedTime: '2026-12-13',
