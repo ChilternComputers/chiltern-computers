@@ -1123,7 +1123,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'What does business IT support cost?',
-        answer: "It depends on the job, and you get a price before any work starts. As an example, a local accountancy firm's network failure — replacing the router, setting up separate guest WiFi and automatic backups, and getting three workstations back online the same day — cost £80 plus the router. See my pricing page for individual repairs.",
+        answer: "It depends on the job, and you get a price before any work starts. See my pricing page for individual repairs.",
       },
     ],
     relatedServices: [
