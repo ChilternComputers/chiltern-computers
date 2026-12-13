@@ -12,11 +12,14 @@ const currentPath = Astro.url.pathname;
     <div class="hdr-bg-orb"></div>
   </div>
 
-  <!-- Emergency Contact Bar — only visible when closed -->
-  <div id="emergency-bar" class="hdr-emergency">
+  <!-- Emergency Contact Bar — only visible when closed.
+       The "closed" wording is NOT in the static HTML: search engines read raw HTML
+       and were showing "CLOSED — EMERGENCY REPAIRS?" as the page title/snippet.
+       The script below writes it in only after hours (London time). -->
+  <div id="emergency-bar" class="hdr-emergency" data-nosnippet>
     <p class="tech-font hdr-emergency-text">
       <Icon name="alert" size={12} class="icon-inline-sm" style="color:var(--solar-orange);" />
-      <span style="color:var(--aurora-green);">CLOSED — EMERGENCY REPAIRS?</span>
+      <span id="emergency-bar-label" style="color:var(--aurora-green);"></span>
       Call <a href={`tel:${siteConfig.phone.mobile}`} class="hdr-emergency-link">{siteConfig.phone.mobileDisplay}</a>
     </p>
   </div>
@@ -84,7 +87,8 @@ const currentPath = Astro.url.pathname;
 
   <script>
     function updateAllBusinessStatus() {
-      const hour = new Date().getHours();
+      // Opening hours are UK time, whatever the visitor's (or crawler's) clock says.
+      const hour = Number(new Intl.DateTimeFormat('en-GB', { hour: 'numeric', hourCycle: 'h23', timeZone: 'Europe/London' }).format(new Date()));
       const isOpen = hour >= 9 && hour < 21;
       document.querySelectorAll('[data-business-status]').forEach(function(el) {
         const iconEl = el.querySelector('[data-business-status-icon]');
@@ -94,6 +98,8 @@ const currentPath = Astro.url.pathname;
         el.style.color = isOpen ? 'var(--aurora-green)' : 'var(--solar-orange)';
       });
       const emergencyBar = document.getElementById('emergency-bar');
+      const emergencyLabel = document.getElementById('emergency-bar-label');
+      if (emergencyLabel) emergencyLabel.textContent = isOpen ? '' : 'CLOSED — EMERGENCY REPAIRS?';
       if (emergencyBar) emergencyBar.style.display = isOpen ? 'none' : 'block';
     }
     updateAllBusinessStatus();
