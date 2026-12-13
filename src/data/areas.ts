@@ -40,9 +40,9 @@ export const areas: AreaData[] = [
           'I offer full PC and laptop repairs including virus removal, data recovery, screen replacements, keyboard repairs, hardware upgrades, and more. I also sell new and refurbished computers.',
       },
       {
-        question: 'Do you offer same day repairs in Harold Hill?',
+        question: 'How long do repairs take in Harold Hill?',
         answer:
-          "Yes! As I'm based in Harold Hill, most software repairs and virus removal can be completed same day. Hardware repairs typically take 24-48 hours depending on parts availability.",
+          "Most repairs are ready the next working day or within 2-3 days. I order parts in for each job, and a part that has to come from abroad can take a few weeks.",
       },
       {
         question: 'What are your opening hours in Harold Hill?',
@@ -50,7 +50,7 @@ export const areas: AreaData[] = [
           "I'm open 7 days a week, 9AM to 9PM. You can drop off your computer or call me on 07971 331814 to arrange a convenient time.",
       },
     ],
-    localContent: "As my home base, Harold Hill is where it all started. I'm at 38 Hilldene Avenue — just a short walk from Hilldene Shopping Centre and Harold Hill Library. Most of my Harold Hill customers drop off before work and collect the same evening. If you're on the Dagnam Park estate or near Gallows Corner, I'm under 5 minutes away by car. Free street parking outside my workshop. I know Harold Hill inside out — I've been repairing computers for residents and businesses here since 2007.",
+    localContent: "As my home base, Harold Hill is where it all started. I'm at 38 Hilldene Avenue — just a short walk from Hilldene Shopping Centre and Harold Hill Library. I'm open 7 days a week, 9AM to 9PM, so you can drop off or collect in the evening after work. If you're on the Dagnam Park estate or near Gallows Corner, I'm under 5 minutes away by car. Free street parking outside my workshop. I know Harold Hill inside out — I've been repairing computers for residents and businesses here since 2007.",
   },
   {
     slug: 'romford',
@@ -72,9 +72,9 @@ export const areas: AreaData[] = [
           'My repairs start from just £30 for software fixes, with hardware repairs typically £50-£80. I charge just £20 for a full diagnostic, usually completed within an hour. If you go ahead with the repair, the £20 is waived. If I can\'t fix it, you don\'t pay for the repair — only the £20 diagnostic. If it\'s obviously beyond repair when you bring it in, there\'s no charge at all.',
       },
       {
-        question: 'Do you offer same day computer repairs in Romford?',
+        question: 'How long do computer repairs take for Romford customers?',
         answer:
-          "Yes! Most software repairs and virus removal for Romford customers can be completed same day. Hardware repairs typically take 24-48 hours depending on parts availability. I'm open 7 days a week for your convenience.",
+          "Most repairs are ready the next working day or within 2-3 days. If a part has to be ordered from abroad it can take a few weeks. I'm open 7 days a week for your convenience.",
       },
       {
         question: 'Do you repair Macs and Apple laptops in Romford?',
@@ -82,7 +82,7 @@ export const areas: AreaData[] = [
           "I repair all computer brands including MacBooks, iMacs, Dell, HP, Lenovo, Asus, and custom-built PCs. Whether it's a Windows PC or Apple Mac, I can diagnose and fix the issue.",
       },
     ],
-    localContent: "Romford town centre is just 2 miles from my Harold Hill workshop — a quick drive down the A12 or a short bus ride on the 174. Many Romford customers drop off on the way to the station or during a shopping trip to The Liberty. I regularly service businesses along South Street and the High Street. Whether you're near Romford station, Queen's Hospital, or Raphael Park, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first.",
+    localContent: "Romford town centre is just 2 miles from my Harold Hill workshop — a quick drive down the A12 or a short bus ride on the 174. You can drop off on the way to the station or during a shopping trip to The Liberty. Whether you're near Romford station, Queen's Hospital, or Raphael Park, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first.",
   },
   {
     slug: 'harold-wood',
@@ -101,12 +101,12 @@ export const areas: AreaData[] = [
       {
         question: 'How much does laptop repair cost in Harold Wood?',
         answer:
-          'Laptop repairs start from £30 for software issues. Screen replacements from £60, keyboard repairs from £50. I offer a £20 diagnostic check — waived if you proceed with repair.',
+          'Laptop repairs start from £30 for software issues. Screen replacements from £90, keyboard repairs from £50. I offer a £20 diagnostic check — waived if you proceed with repair.',
       },
       {
-        question: 'Can you fix my computer the same day?',
+        question: 'How quickly can you fix my computer?',
         answer:
-          'Most software repairs and virus removal can be completed same day. For Harold Wood customers, I offer priority service due to my close proximity.',
+          'Most repairs are ready the next working day or within 2-3 days. If a part has to be ordered from abroad it can take a few weeks.',
       },
       {
         question: 'Do you sell computers in Harold Wood?',
@@ -114,7 +114,7 @@ export const areas: AreaData[] = [
           'Yes, I sell both new and refurbished PCs and laptops. You collect from my Harold Hill workshop.',
       },
     ],
-    localContent: "Harold Wood is practically next door — less than a mile from my workshop. If you're near Harold Wood station, the Harwood Hall estate, or Gubbins Lane, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first. Many Harold Wood customers walk round to drop off and pick up the same day. The 294 bus runs right past my door from Harold Wood Broadway.",
+    localContent: "Harold Wood is practically next door — less than a mile from my workshop. If you're near Harold Wood station, the Harwood Hall estate, or Gubbins Lane, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first. It's close enough to walk round to drop off and collect. The 294 bus runs right past my door from Harold Wood Broadway.",
   },
   {
     slug: 'hornchurch',
@@ -133,7 +133,7 @@ export const areas: AreaData[] = [
       {
         question: 'How quickly can you repair my computer in Hornchurch?',
         answer:
-          'Most repairs are completed within 24-48 hours. I offer same-day service for urgent repairs.',
+          'Most repairs are ready the next working day or within 2-3 days. If a part has to be ordered from abroad it can take a few weeks.',
       },
       {
         question: 'What brands do you repair for Hornchurch customers?',
@@ -146,7 +146,7 @@ export const areas: AreaData[] = [
           'Yes, I provide IT support for Hornchurch businesses including ongoing maintenance contracts, emergency repairs, and network support.',
       },
     ],
-    localContent: "Hornchurch is about 3 miles south of my workshop — a quick drive down Straight Road or the A124. I regularly service customers near Hornchurch station, St Andrew's Church, Harrow Lodge Park, and the Queens Theatre area. The 252 bus from Hornchurch stops near Harold Hill. Several Hornchurch businesses use me for ongoing IT support, and I've built gaming PCs for plenty of Emerson Park residents too.",
+    localContent: "Hornchurch is about 3 miles south of my workshop — a quick drive down Straight Road or the A124. I cover the areas around Hornchurch station, St Andrew's Church, Harrow Lodge Park, and the Queens Theatre. The 252 bus from Hornchurch stops near Harold Hill. I offer IT support for Hornchurch businesses, and I build gaming PCs too.",
   },
   {
     slug: 'upminster',
@@ -170,7 +170,7 @@ export const areas: AreaData[] = [
       {
         question: "What's your turnaround time for Upminster customers?",
         answer:
-          "Most repairs completed within 24-48 hours. Same-day service available for urgent repairs. I'm open 7 days a week, 9AM-9PM.",
+          "Most repairs are ready the next working day or within 2-3 days. If a part has to be ordered from abroad it can take a few weeks. I'm open 7 days a week, 9AM-9PM.",
       },
       {
         question: 'Do you repair gaming PCs in Upminster?',
@@ -196,12 +196,12 @@ export const areas: AreaData[] = [
       {
         question: 'How much does computer repair cost in Dagenham?',
         answer:
-          'Competitive fixed prices with a £20 diagnostic check — waived if you go ahead with repair. Virus removal from £40, screen replacements from £60, software repairs from £30. Call 07971 331814 for a quote.',
+          'Competitive fixed prices with a £20 diagnostic check — waived if you go ahead with repair. Virus removal from £40, screen replacements from £90, software repairs from £30. After the diagnostic I phone you with a quote.',
       },
       {
         question: 'How quickly can you repair my computer?',
         answer:
-          "Most repairs are completed within 24-48 hours. For urgent repairs, I offer same-day service for Dagenham customers. I'm open 7 days a week, 9AM to 9PM.",
+          "Most repairs are ready the next working day or within 2-3 days. If a part has to be ordered from abroad it can take a few weeks. I'm open 7 days a week, 9AM to 9PM.",
       },
       {
         question: 'Do you repair Macs and Apple laptops in Dagenham?',
@@ -209,7 +209,7 @@ export const areas: AreaData[] = [
           'Yes, I repair all computer brands including Apple MacBooks, iMacs, Dell, HP, Lenovo, Asus, Acer, and custom-built PCs. I have experience with both Windows and macOS systems.',
       },
     ],
-    localContent: "Dagenham is about 5 miles west — a straight run along the A12. I cover all Dagenham postcodes: RM8 (Dagenham East), RM9 (Becontree), and RM10 (Dagenham Heathway). You can drop off at my Harold Hill workshop 7 days a week, 9AM to 9PM — just call, email or WhatsApp first. Several Dagenham businesses rely on me for regular IT support and I've built PCs for gaming enthusiasts across Becontree too.",
+    localContent: "Dagenham is about 5 miles west — a straight run along the A12. I cover all Dagenham postcodes: RM8 (Dagenham East), RM9 (Becontree), and RM10 (Dagenham Heathway). You can drop off at my Harold Hill workshop 7 days a week, 9AM to 9PM — just call, email or WhatsApp first. I offer IT support for Dagenham businesses, and I build gaming PCs too.",
   },
   {
     slug: 'rainham',
@@ -269,7 +269,7 @@ export const areas: AreaData[] = [
       {
         question: "What's the fastest way to get my computer repaired?",
         answer:
-          'Call me on 07971 331814, then drop it off at my Harold Hill workshop — open 7 days a week, 9AM to 9PM. Most repairs completed within 24-48 hours.',
+          'Call me on 07971 331814, then drop it off at my Harold Hill workshop — open 7 days a week, 9AM to 9PM. Most repairs are ready the next working day or within 2-3 days.',
       },
     ],
   },
@@ -290,7 +290,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer laptop screen repair for Gidea Park residents?',
         answer:
-          'Yes! Laptop screen replacements from £60. I stock screens for most popular laptop models and can often complete same day.',
+          'Yes! Laptop screen replacements from £90. I order the right screen in for your model, and most are fitted the next working day or within 2-3 days.',
       },
       {
         question: 'Can you upgrade my computer?',
@@ -331,7 +331,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you sell refurbished laptops in Collier Row?',
         answer:
-          'Yes! I have a range of quality refurbished laptops starting from £150, all with Windows 11.',
+          'Yes! I have a range of quality refurbished laptops starting from £250, all with Windows 11.',
       },
     ],
   },
@@ -352,7 +352,7 @@ export const areas: AreaData[] = [
       {
         question: "What's your pricing for Chadwell Heath customers?",
         answer:
-          'Same competitive prices for all customers. Software repairs from £30, virus removal from £40, screen repairs from £60. £20 diagnostic check — waived if you proceed with repair.',
+          'Same competitive prices for all customers. Software repairs from £30, virus removal from £40, screen repairs from £90. £20 diagnostic check — waived if you proceed with repair.',
       },
       {
         question: 'How do I book a repair from Chadwell Heath?',
@@ -383,7 +383,7 @@ export const areas: AreaData[] = [
       {
         question: 'Can you fix my laptop screen in Elm Park?',
         answer:
-          'Yes! I repair cracked and broken laptop screens. Most common screens in stock for quick turnaround.',
+          'Yes! I repair cracked and broken laptop screens. I order the right screen in for your model. A screen that has to come from abroad can take a few weeks.',
       },
       {
         question: 'Do you offer home visits to Elm Park?',
@@ -424,7 +424,7 @@ export const areas: AreaData[] = [
       {
         question: 'What are your prices for Emerson Park customers?',
         answer:
-          'Same competitive prices for all customers. Software repairs from £30, virus removal from £40, screen replacements from £60. £20 diagnostic — waived if you proceed with repair. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
+          'Same competitive prices for all customers. Software repairs from £30, virus removal from £40, screen replacements from £90. £20 diagnostic — waived if you proceed with repair. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
       },
     ],
   },
@@ -505,9 +505,9 @@ export const areas: AreaData[] = [
           "I'm just 1 mile from Chase Cross — one of the closest areas I serve. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call, email or WhatsApp first.",
       },
       {
-        question: 'Do you offer same day repairs for Chase Cross?',
+        question: 'How long do repairs take for Chase Cross?',
         answer:
-          "Absolutely! Given my close proximity, most software repairs and virus removal for Chase Cross customers are completed same day. I'm open 7 days a week, 9AM to 9PM.",
+          "Most repairs are ready the next working day or within 2-3 days. If a part has to be ordered from abroad it can take a few weeks. I'm open 7 days a week, 9AM to 9PM.",
       },
       {
         question: 'What laptop brands do you repair?',
@@ -517,7 +517,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you sell refurbished computers?',
         answer:
-          'Yes! I have a range of quality refurbished PCs and laptops starting from £150, all with Windows 11 installed.',
+          'Yes! I have a range of quality refurbished PCs and laptops starting from £250, all with Windows 11 installed.',
       },
     ],
   },
@@ -605,7 +605,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you remove viruses and malware?',
         answer:
-          "Yes! Virus and malware removal is one of my core services. I'll thoroughly clean your system and install protection to prevent future infections. Most virus removals completed same day.",
+          "Yes! Virus and malware removal is one of my core services. I'll thoroughly clean your system and install protection to prevent future infections.",
       },
       {
         question: 'Can you upgrade my old computer?',
@@ -631,7 +631,7 @@ export const areas: AreaData[] = [
       {
         question: 'How much does a repair cost for Barking customers?',
         answer:
-          'Software repairs start from just £30, virus removal from £40, and screen replacements from £60. I offer a £20 diagnostic check — waived if you proceed with the repair. No fix, no fee: if I can\'t fix it, you don\'t pay for the repair, only the £20 diagnostic.',
+          'Software repairs start from just £30, virus removal from £40, and screen replacements from £90. I offer a £20 diagnostic check — waived if you proceed with the repair. No fix, no fee: if I can\'t fix it, you don\'t pay for the repair, only the £20 diagnostic.',
       },
       {
         question: 'Do you repair both PCs and laptops in Barking?',
@@ -641,7 +641,7 @@ export const areas: AreaData[] = [
       {
         question: 'How long do repairs take for Barking customers?',
         answer:
-          "Most software repairs and virus removal can be completed within 24 hours. Hardware repairs typically take 24-48 hours depending on parts. I'm open 7 days a week for your convenience.",
+          "Most repairs are ready the next working day or within 2-3 days. If a part has to be ordered from abroad it can take a few weeks. I'm open 7 days a week for your convenience.",
       },
     ],
   },
@@ -791,7 +791,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you offer SSD upgrades?',
         answer:
-          "Yes! An SSD upgrade is one of the best ways to speed up an older computer. I'll clone your existing drive so you don't lose any data. Upgrades from £60 including fitting.",
+          "Yes! An SSD upgrade is one of the best ways to speed up an older computer. I'll clone your existing drive so you don't lose any data. Fitting is £75 plus the cost of the SSD.",
       },
       {
         question: 'Do you offer a warranty on Warley repairs?',
@@ -853,7 +853,7 @@ export const areas: AreaData[] = [
       {
         question: 'Can you fix my laptop screen for Stapleford Abbotts customers?',
         answer:
-          'Yes! I repair cracked, broken, and flickering laptop screens. I stock screens for most popular models and can often complete the repair within 24 hours.',
+          'Yes! I repair cracked, broken, and flickering laptop screens. I order the right screen in for your model. A screen that has to come from abroad can take a few weeks.',
       },
       {
         question: 'Do you help with printer and Wi-Fi setup?',
@@ -879,12 +879,12 @@ export const areas: AreaData[] = [
       {
         question: 'How much does a repair cost for Becontree customers?',
         answer:
-          'Software repairs from £30, virus removal from £40, screen replacements from £60. £20 diagnostic check — waived if you go ahead with repair. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
+          'Software repairs from £30, virus removal from £40, screen replacements from £90. £20 diagnostic check — waived if you go ahead with repair. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
       },
       {
         question: 'How long do repairs take for Becontree customers?',
         answer:
-          "Most software repairs and virus removal completed within 24 hours. Hardware repairs typically 24-48 hours depending on parts. I'm open 7 days a week.",
+          "Most repairs are ready the next working day or within 2-3 days. If a part has to be ordered from abroad it can take a few weeks. I'm open 7 days a week.",
       },
       {
         question: 'Do you repair gaming PCs for Becontree customers?',
@@ -967,7 +967,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Marks Gate?',
         answer:
-          "Yes! I'm just 3 miles from Marks Gate in Harold Hill. One of my closer service areas, with same day repairs available.",
+          "Yes! I'm just 3 miles from Marks Gate in Harold Hill. One of my closer service areas.",
       },
       {
         question: 'Where do I drop off my computer from Marks Gate?',
@@ -977,12 +977,12 @@ export const areas: AreaData[] = [
       {
         question: 'What are your prices for Marks Gate customers?',
         answer:
-          'Competitive fixed prices with a £20 diagnostic check — waived if you proceed with repair. Software repairs from £30, virus removal from £40, screen replacements from £60. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
+          'Competitive fixed prices with a £20 diagnostic check — waived if you proceed with repair. Software repairs from £30, virus removal from £40, screen replacements from £90. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
       },
       {
         question: 'Do you sell refurbished laptops to Marks Gate customers?',
         answer:
-          'Yes! I have a range of quality refurbished PCs and laptops starting from £150, all with Windows 11 installed.',
+          'Yes! I have a range of quality refurbished PCs and laptops starting from £250, all with Windows 11 installed.',
       },
     ],
   },
@@ -998,7 +998,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you cover Harold Park for computer repairs?',
         answer:
-          "Yes! Harold Park is one of my closest areas at just 1.5 miles away. I'm practically neighbours — same day repair available.",
+          "Yes! Harold Park is one of my closest areas at just 1.5 miles away. I'm practically neighbours.",
       },
       {
         question: 'How do I get my computer to you from Harold Park?',
@@ -1011,9 +1011,9 @@ export const areas: AreaData[] = [
           'Full PC and laptop repairs including virus removal, data recovery, screen replacements, keyboard repairs, SSD upgrades, and more. All brands repaired.',
       },
       {
-        question: 'Do you offer same day service?',
+        question: 'How long do repairs take?',
         answer:
-          "Yes! Given my close proximity to Harold Park, most software repairs and virus removal can be completed same day. I'm open 7 days a week, 9AM to 9PM.",
+          "Most repairs are ready the next working day or within 2-3 days. If a part has to be ordered from abroad it can take a few weeks. I'm open 7 days a week, 9AM to 9PM.",
       },
     ],
   },
@@ -1168,7 +1168,7 @@ export const areas: AreaData[] = [
       {
         question: 'What are your prices for Gants Hill customers?',
         answer:
-          'Software repairs from £30, virus removal from £40, screen replacements from £60. £20 diagnostic check — waived if you go ahead with repair. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
+          'Software repairs from £30, virus removal from £40, screen replacements from £90. £20 diagnostic check — waived if you go ahead with repair. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
       },
     ],
   },
@@ -1225,7 +1225,7 @@ export const areas: AreaData[] = [
       {
         question: 'Do you fix slow laptops?',
         answer:
-          "Yes! I'll diagnose why your laptop is running slow — whether it's malware, a failing hard drive, or simply needing an SSD upgrade. Most issues resolved same day.",
+          "Yes! I'll diagnose why your laptop is running slow — whether it's malware, a failing hard drive, or simply needing an SSD upgrade.",
       },
       {
         question: 'Do you offer a no fix, no fee guarantee for Newbury Park customers?',
@@ -1318,12 +1318,12 @@ export const areas: AreaData[] = [
       {
         question: 'Can you fix a laptop with a broken screen?',
         answer:
-          'Yes! I repair cracked, broken, and flickering laptop screens. I stock screens for most popular models and can often complete the repair within 24 hours.',
+          'Yes! I repair cracked, broken, and flickering laptop screens. I order the right screen in for your model. A screen that has to come from abroad can take a few weeks.',
       },
       {
         question: 'Do you offer virus removal?',
         answer:
-          "Yes! Virus and malware removal is one of my core services. I'll clean your system thoroughly and install protection to prevent future infections. Most completed same day.",
+          "Yes! Virus and malware removal is one of my core services. I'll clean your system thoroughly and install protection to prevent future infections.",
       },
     ],
   },

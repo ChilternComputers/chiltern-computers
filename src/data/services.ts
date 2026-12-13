@@ -55,7 +55,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'pc-repair-romford': {
     slug: 'pc-repair-romford',
     seo: {
-      title: 'PC Repair Romford - Same Day Service',
+      title: 'PC Repair Romford - Fast Turnaround',
       description: 'PC repair in Romford. Blue screens, startup failures, hardware faults & overheating fixed. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'pc repair romford, computer repair romford, motherboard repair romford, desktop repair romford, pc not turning on romford, blue screen fix romford, computer not starting romford, pc repair near me',
       publishedTime: '2026-03-08',
@@ -69,7 +69,7 @@ export const servicePages: Record<string, ServicePageData> = {
     heroTitle: 'PC REPAIR ROMFORD',
     heroDescription: 'Professional desktop PC repair services in Romford. I fix blue screens, startup failures, hardware faults, overheating, and more. Fixing all PC brands and custom-built systems since 2007.',
     heroBadgeIcon: 'desktop',
-    heroBadgeText: 'SAME DAY PC REPAIRS',
+    heroBadgeText: 'FAST PC REPAIRS',
     servicesTitle: 'COMMON PC ISSUES I FIX',
     services: [
       {
@@ -117,7 +117,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: '2. QUOTE & APPROVAL',
-        description: "I explain what's wrong in plain English and give you a clear quote. No jargon, no hidden costs — you decide whether to go ahead.",
+        description: "After the diagnostic I phone you, explain what's wrong in plain English and give you a clear quote. No jargon, no hidden costs. Nothing is repaired until you agree.",
       },
       {
         title: '3. REPAIR & TEST',
@@ -131,7 +131,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'How much does PC repair cost in Romford?',
-        answer: 'PC repairs typically start from £40 for software fixes and go up depending on the issue. Hardware replacements depend on parts needed. I always provide a clear quote after my £20 diagnostic — which is waived if you proceed with the repair.',
+        answer: 'PC repairs typically start from £30 for software fixes and go up depending on the issue. Hardware replacements depend on parts needed. I always provide a clear quote after my £20 diagnostic — which is waived if you proceed with the repair.',
       },
       {
         question: "My PC won't turn on at all — can you fix it?",
@@ -143,7 +143,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'How quickly can you repair my PC?',
-        answer: "Most PC repairs are completed within 24-48 hours. Simple fixes like software issues or component swaps are often done same day. I'm open 7 days a week, 9AM-9PM, and you can drop off at my Harold Hill workshop — just call, email or WhatsApp first.",
+        answer: "Most PC repairs are ready the next working day or within 2-3 days. Parts are ordered in for each job, and a part that has to come from abroad can take a few weeks. I'm open 7 days a week, 9AM-9PM, and you can drop off at my Harold Hill workshop — just call, email or WhatsApp first.",
       },
     ],
     relatedServices: [
@@ -177,7 +177,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'laptop-repair-romford': {
     slug: 'laptop-repair-romford',
     seo: {
-      title: 'Laptop Repair Romford - Same Day Service',
+      title: 'Laptop Repair Romford - Fast Turnaround',
       description: 'Laptop repair in Romford. Screen, keyboard & battery replacement. Overheating fixes. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'laptop repair romford, laptop screen repair romford, fix slow laptop romford, overheating laptop repair romford, laptop keyboard repair romford, laptop battery replacement romford, laptop not charging romford, broken laptop screen romford',
       publishedTime: '2026-03-08',
@@ -189,9 +189,9 @@ export const servicePages: Record<string, ServicePageData> = {
       ],
     },
     heroTitle: 'LAPTOP REPAIR ROMFORD',
-    heroDescription: 'Professional laptop repair services in Romford. I fix all laptop brands including Dell, HP, Lenovo, Asus, Acer, and Apple MacBooks. Screen replacements, keyboard repairs, battery issues, and overheating fixes — most repairs completed same day.',
+    heroDescription: 'Professional laptop repair services in Romford. I fix all laptop brands including Dell, HP, Lenovo, Asus, Acer, and Apple MacBooks. Screen replacements, keyboard repairs, battery issues, and overheating fixes, with most repairs ready the next working day or within 2-3 days.',
     heroBadgeIcon: 'laptop',
-    heroBadgeText: 'SAME DAY LAPTOP REPAIRS',
+    heroBadgeText: 'FAST LAPTOP REPAIRS',
     servicesTitle: 'ROMFORD LAPTOP REPAIR SERVICES',
     services: [
       {
@@ -234,8 +234,8 @@ export const servicePages: Record<string, ServicePageData> = {
     processTitle: 'WHY ROMFORD CHOOSES ME FOR LAPTOP REPAIRS',
     processSteps: [
       {
-        title: 'SAME DAY SERVICE',
-        description: 'Most laptop repairs completed within 24-48 hours. Screen replacements often done same day when I have parts in stock.',
+        title: 'FAST TURNAROUND',
+        description: 'Most laptop repairs are ready the next working day or within 2-3 days. Screens are ordered in for each job, and one that has to come from abroad can take a few weeks.',
       },
       {
         title: '£20 DIAGNOSTIC CHECK',
@@ -253,7 +253,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'How much does laptop screen replacement cost in Romford?',
-        answer: 'Laptop screen replacement typically costs between £60-£120 depending on the screen size and type (standard LCD vs touchscreen). I provide a free quote before any work begins and prices include fitting.',
+        answer: 'Laptop screen replacement starts from £90, depending on the screen size and type (standard LCD vs touchscreen). After the £20 diagnostic I phone you with a quote, and nothing is repaired until you agree.',
       },
       {
         question: 'Can you fix a laptop that keeps overheating?',
@@ -279,7 +279,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'shield',
         title: 'Virus Removal',
-        description: 'Same-day virus and malware removal. I clean your laptop and protect against future threats.',
+        description: 'Virus and malware removal. I clean your laptop and protect against future threats.',
         url: '/services/virus-removal-romford/',
         color: 'green',
       },
@@ -299,7 +299,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'laptop-repair-dagenham': {
     slug: 'laptop-repair-dagenham',
     seo: {
-      title: 'Laptop Repair Dagenham - Same Day Service',
+      title: 'Laptop Repair Dagenham - Fast Turnaround',
       description: 'Laptop repair in Dagenham. Screen, keyboard & battery replacement. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'laptop repair dagenham, laptop screen repair dagenham, laptop keyboard repair dagenham, laptop battery replacement dagenham, laptop repair near me, laptop screen replacement dagenham, broken laptop screen dagenham, laptop not charging dagenham, laptop repair barking dagenham',
       publishedTime: '2025-01-15',
@@ -313,7 +313,7 @@ export const servicePages: Record<string, ServicePageData> = {
     heroTitle: 'LAPTOP REPAIR DAGENHAM',
     heroDescription: 'Professional laptop repair services for Dagenham and Barking & Dagenham. I fix all laptop brands including Dell, HP, Lenovo, Asus, Acer, and Apple MacBooks. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM.',
     heroBadgeIcon: 'laptop',
-    heroBadgeText: 'SAME DAY LAPTOP REPAIRS',
+    heroBadgeText: 'FAST LAPTOP REPAIRS',
     servicesTitle: 'DAGENHAM LAPTOP REPAIR SERVICES',
     services: [
       {
@@ -361,7 +361,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: 'FAST TURNAROUND',
-        description: 'Most laptop repairs completed within 24-48 hours. Screen replacements often done same day when I have parts in stock.',
+        description: 'Most laptop repairs are ready the next working day or within 2-3 days. Screens are ordered in for each job, and one that has to come from abroad can take a few weeks.',
       },
       {
         title: '£20 DIAGNOSTIC CHECK',
@@ -375,7 +375,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'How much does laptop screen replacement cost in Dagenham?',
-        answer: 'Laptop screen replacement typically costs between £60-£120 depending on the screen size and type (standard LCD vs touchscreen). I provide a free quote before any work begins and prices include fitting.',
+        answer: 'Laptop screen replacement starts from £90, depending on the screen size and type (standard LCD vs touchscreen). After the £20 diagnostic I phone you with a quote, and nothing is repaired until you agree.',
       },
       {
         question: 'Do you repair MacBooks in Dagenham?',
@@ -408,7 +408,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'shield',
         title: 'Virus Removal',
-        description: 'Same-day virus and malware removal. I clean your laptop and protect against future threats.',
+        description: 'Virus and malware removal. I clean your laptop and protect against future threats.',
         url: '/services/virus-removal-romford/',
         color: 'orange',
       },
@@ -421,9 +421,9 @@ export const servicePages: Record<string, ServicePageData> = {
   'virus-removal-romford': {
     slug: 'virus-removal-romford',
     seo: {
-      title: 'Virus Removal Romford - Same Day Service',
-      description: 'Virus removal in Romford. Same day malware, spyware & ransomware cleanup. £20 diagnostic — waived with repair. Call 07971 331814.',
-      keywords: 'virus removal romford, malware removal romford, spyware removal romford, ransomware removal romford, computer virus romford, virus removal near me, same day virus removal, computer virus repair romford, virus cleanup romford, malware scan romford',
+      title: 'Virus Removal Romford - Fast Turnaround',
+      description: 'Virus removal in Romford. Malware, spyware & ransomware cleanup, fast turnaround. £20 diagnostic — waived with repair. Call 07971 331814.',
+      keywords: 'virus removal romford, malware removal romford, spyware removal romford, ransomware removal romford, computer virus romford, virus removal near me, fast virus removal, computer virus repair romford, virus cleanup romford, malware scan romford',
       publishedTime: '2025-01-15',
       modifiedTime: '2026-03-08',
       breadcrumbs: [
@@ -433,9 +433,9 @@ export const servicePages: Record<string, ServicePageData> = {
       ],
     },
     heroTitle: 'VIRUS REMOVAL ROMFORD',
-    heroDescription: 'Professional virus and malware removal for Romford residents and businesses. I eliminate all types of malware including viruses, spyware, ransomware, and adware. Same day service available.',
+    heroDescription: 'Professional virus and malware removal for Romford residents and businesses. I eliminate all types of malware including viruses, spyware, ransomware, and adware. Most jobs are ready the next working day or within 2-3 days.',
     heroBadgeIcon: 'virus',
-    heroBadgeText: 'SAME DAY VIRUS REMOVAL',
+    heroBadgeText: 'FAST VIRUS REMOVAL',
     servicesTitle: 'SIGNS YOUR ROMFORD COMPUTER HAS A VIRUS',
     services: [
       {
@@ -501,11 +501,11 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Can you remove ransomware and recover my files?',
-        answer: "Yes, I specialise in ransomware removal. While file recovery depends on the type of ransomware, I have high success rates with many variants. I'll always give you an honest assessment of what's possible.",
+        answer: "Yes, I specialise in ransomware removal. File recovery depends on the type of ransomware, and I'll always give you an honest assessment of what's possible.",
       },
       {
         question: 'How long does virus removal take?',
-        answer: 'Most virus removals are completed same day or within 24 hours. Severe infections or ransomware cases may take 24-48 hours. I always aim to get your computer back to you as quickly as possible.',
+        answer: 'Most virus removals are ready the next working day or within 2-3 days. I always aim to get your computer back to you as quickly as possible.',
       },
       {
         question: 'Do you cover all of Romford for virus removal?',
@@ -536,7 +536,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
     ],
     ctaTitle: 'COMPUTER INFECTED IN ROMFORD?',
-    ctaDescription: "Don't wait - viruses can steal your data and spread. Call now for same day removal.",
+    ctaDescription: "Don't wait - viruses can steal your data and spread. Call now to book it in.",
     areasTitle: 'VIRUS REMOVAL ACROSS HAVERING & ESSEX',
   },
 
@@ -619,15 +619,15 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'How much does data recovery cost in Havering?',
-        answer: 'Data recovery costs vary depending on the type of failure. Simple logical recoveries (deleted files, formatted drives) start from £60. More complex recoveries from failed drives typically cost £80-£150. The £20 diagnostic comes off the bill if the recovery goes ahead, and I give you a quote before any work.',
+        answer: 'Data recovery starts from £30, and the cost depends on the type of failure. The £20 diagnostic comes off the bill if the recovery goes ahead. After the diagnostic I phone you with a quote, and nothing is done until you agree.',
       },
       {
         question: "What's your success rate for data recovery?",
-        answer: "My success rate is approximately 80-90% for logical failures (deleted files, corrupted drives) and 60-70% for physical failures (clicking drives, head crashes). I always provide an honest assessment of recovery chances before starting work.",
+        answer: "Data recovery is roughly 50-50, and it depends on the damage. I always give you an honest assessment of the chances before starting work.",
       },
       {
         question: 'How long does data recovery take?',
-        answer: "Most data recovery jobs are completed within 2-5 days. Simple recoveries can sometimes be done same day. Complex cases requiring specialist techniques may take longer. I'll give you an estimated timeframe after initial assessment.",
+        answer: "Most data recovery jobs are completed within 2-5 days. Complex cases requiring specialist techniques may take longer. I'll give you an estimated timeframe after initial assessment.",
       },
       {
         question: 'What areas of Havering do you cover for data recovery?',
@@ -665,7 +665,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'mac-repair-romford': {
     slug: 'mac-repair-romford',
     seo: {
-      title: 'Mac Repair Romford - Same Day Service',
+      title: 'Mac Repair Romford - Fast Turnaround',
       description: 'Mac repair in Romford. MacBook, iMac & Mac Mini repairs. SSD upgrades, screen replacement, battery fixes. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'mac repair romford, macbook repair romford, apple repair romford, imac repair romford, macbook screen repair romford, macbook battery replacement romford, mac running slow romford, apple computer repair near me',
       publishedTime: '2026-03-08',
@@ -727,7 +727,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: 'FASTER TURNAROUND',
-        description: 'Most Mac repairs completed within 24-48 hours. No need to book a Genius Bar appointment or wait days for a diagnosis.',
+        description: 'Most Mac repairs are ready the next working day or within 2-3 days. No need to book a Genius Bar appointment or wait days for a diagnosis.',
       },
       {
         title: 'LOCAL & CONVENIENT',
@@ -749,7 +749,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'How much does a MacBook screen replacement cost?',
-        answer: "MacBook screen replacements vary by model, typically ranging from £120-£250. This is usually significantly cheaper than Apple's out-of-warranty pricing. I provide a clear quote before starting any work.",
+        answer: "MacBook screen replacements vary by model, typically ranging from £120-£250. This is usually significantly cheaper than Apple's out-of-warranty pricing. After the £20 diagnostic I phone you with a quote, and nothing is repaired until you agree.",
       },
       {
         question: "Can you recover data from a Mac that won't start?",
@@ -787,7 +787,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'gaming-pc-repair-romford': {
     slug: 'gaming-pc-repair-romford',
     seo: {
-      title: 'Gaming PC Repair Romford - Same Day Service',
+      title: 'Gaming PC Repair Romford - Fast Turnaround',
       description: 'Gaming PC repair in Romford. GPU failures, overheating, crashes & PSU issues fixed. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'gaming pc repair romford, gpu repair romford, gaming computer fix romford, overheating gaming pc romford, gaming pc crashing romford, graphics card repair romford, gaming pc not turning on romford, pc gaming repair near me',
       publishedTime: '2026-03-08',
@@ -909,7 +909,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'network-wifi-romford': {
     slug: 'network-wifi-romford',
     seo: {
-      title: 'WiFi & Network Repair Romford - Same Day Service',
+      title: 'WiFi & Network Repair Romford - Fast Turnaround',
       description: 'WiFi and network repair in Romford. Dead spots, slow speeds, dropouts & router setup. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'wifi repair romford, network setup romford, wifi problems romford, internet not working romford, router setup romford, slow wifi romford, wifi dead spots romford, network troubleshooting romford',
       publishedTime: '2026-03-08',
@@ -1097,11 +1097,11 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: 'DIAGNOSE, THEN QUOTE',
-        description: '£20 diagnostic, waived if you go ahead with the repair. You get a clear price before any work is done. No fix, no fee.',
+        description: '£20 diagnostic, waived if you go ahead with the repair. I then phone you with a clear price, and nothing is repaired until you agree. No fix, no fee.',
       },
       {
         title: 'FIXED AND HANDED BACK',
-        description: "Most repairs are done within 24-48 hours, with same-day service available for urgent problems. I explain what was wrong in plain English and what I've done to stop it happening again.",
+        description: "Most repairs are ready the next working day or within 2-3 days. I explain what was wrong in plain English and what I've done to stop it happening again.",
       },
     ],
     faqs: [
@@ -1232,7 +1232,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'Is it worth upgrading my old computer or should I buy new?',
-        answer: "In most cases, upgrading is much better value. An SSD and RAM upgrade can make a 5-year-old PC feel new for under £100. I'll give you an honest assessment — if your system is too old to benefit from upgrades, I'll tell you.",
+        answer: "In most cases, upgrading is much better value. An SSD and RAM upgrade can make a 5-year-old PC feel new. I'll give you an honest assessment — if your system is too old to benefit from upgrades, I'll tell you.",
       },
       {
         question: 'Will I lose my files during an SSD upgrade?',
@@ -1244,7 +1244,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'How long does a computer upgrade take?',
-        answer: "Most upgrades are completed same day or within 24 hours. SSD cloning can take a few hours depending on the amount of data. I'm open 7 days, 9AM-9PM, and you can drop off at my Harold Hill workshop — just call, email or WhatsApp first.",
+        answer: "Parts are ordered in for each job, and most upgrades are ready the next working day or within 2-3 days. SSD cloning can take a few hours depending on the amount of data. I'm open 7 days, 9AM-9PM, and you can drop off at my Harold Hill workshop — just call, email or WhatsApp first.",
       },
     ],
     relatedServices: [
@@ -1278,7 +1278,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'windows-installation-romford': {
     slug: 'windows-installation-romford',
     seo: {
-      title: 'Windows Installation Romford - Same Day Service',
+      title: 'Windows Installation Romford - Fast Turnaround',
       description: 'Windows installation in Romford. Fresh installs, upgrades to Windows 11, driver setup & data migration. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'windows install romford, windows reinstall romford, windows 11 upgrade romford, fresh windows install romford, windows setup romford, format and reinstall romford, windows not working romford, clean install windows romford',
       publishedTime: '2026-03-08',
@@ -1366,7 +1366,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'How long does a Windows installation take?',
-        answer: "A typical Windows installation takes 2-4 hours including driver setup and updates. With data backup and restoration, it's usually completed same day or within 24 hours. I'm open 7 days, 9AM-9PM — drop off at my Harold Hill workshop.",
+        answer: "A typical Windows installation takes 2-4 hours including driver setup and updates. Most are ready the next working day or within 2-3 days, including data backup and restoration. I'm open 7 days, 9AM-9PM — drop off at my Harold Hill workshop.",
       },
     ],
     relatedServices: [
@@ -1426,7 +1426,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'laptop',
         title: 'LAPTOP REPAIR',
-        description: 'Cracked screens, broken keyboards, worn batteries, and charging port faults. Most laptop repairs completed within 24-48 hours.',
+        description: 'Cracked screens, broken keyboards, worn batteries, and charging port faults. Most laptop repairs are ready the next working day or within 2-3 days.',
         color: 'green',
       },
       {
@@ -1462,11 +1462,11 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: '2. £20 DIAGNOSTIC',
-        description: 'A full diagnostic to pinpoint the exact problem, usually within a few hours. Just £20 — waived if you go ahead with the repair.',
+        description: 'A full diagnostic to pinpoint the exact problem, usually within an hour. Just £20 — waived if you go ahead with the repair.',
       },
       {
         title: '3. CLEAR QUOTE, THEN REPAIR',
-        description: "I explain what's wrong in plain English and quote before any work starts. No jargon, no hidden costs — you decide whether to proceed.",
+        description: "After the diagnostic I phone you, explain what's wrong in plain English and give you a quote. No jargon, no hidden costs. Nothing is repaired until you agree.",
       },
       {
         title: '4. PICK UP, TESTED AND WORKING',
@@ -1480,11 +1480,11 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'How much does computer repair cost in Ilford?',
-        answer: 'Most software repairs start from £40 and hardware repairs are quoted based on parts needed. The £20 diagnostic is waived if you go ahead with the repair, and under my no fix, no fee policy, if I can\'t fix it you don\'t pay for the repair — only the £20 diagnostic.',
+        answer: 'Most software repairs start from £30 and hardware repairs are quoted based on parts needed. The £20 diagnostic is waived if you go ahead with the repair, and under my no fix, no fee policy, if I can\'t fix it you don\'t pay for the repair — only the £20 diagnostic.',
       },
       {
         question: 'How quickly can you repair my computer?',
-        answer: 'Most repairs are completed within 24-48 hours of drop-off. Simple software fixes and SSD upgrades are often done same day. Screen replacements depend on parts availability, but I keep common sizes in stock.',
+        answer: 'Most repairs are ready the next working day or within 2-3 days. Parts, including screens, are ordered in for each job, and a part that has to come from abroad can take a few weeks.',
       },
       {
         question: 'Do you repair MacBooks and iMacs for Ilford customers?',
@@ -1502,7 +1502,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'shield',
         title: 'Virus Removal',
-        description: 'Same-day virus and malware removal. I clean your computer and protect against future threats.',
+        description: 'Virus and malware removal. I clean your computer and protect against future threats.',
         url: '/services/virus-removal-romford/',
         color: 'green',
       },

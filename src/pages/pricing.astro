@@ -22,9 +22,9 @@ const pricingSchema = {
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Computer Diagnostic' }, price: '20', priceCurrency: 'GBP' },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Virus & Malware Removal' }, price: '40', priceCurrency: 'GBP', description: 'From £40' },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Windows Reinstall' }, price: '50', priceCurrency: 'GBP' },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Laptop Screen Replacement' }, price: '60', priceCurrency: 'GBP', description: 'From £60 + parts' },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'SSD Upgrade' }, price: '60', priceCurrency: 'GBP', description: 'From £60 inc. clone' },
-      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Data Recovery' }, price: '60', priceCurrency: 'GBP', description: 'From £60' },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Laptop Screen Replacement' }, price: '90', priceCurrency: 'GBP', description: 'From £90' },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'SSD Upgrade' }, price: '75', priceCurrency: 'GBP', description: '£75 plus the cost of the SSD' },
+      { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'Data Recovery' }, price: '30', priceCurrency: 'GBP', description: 'From £30' },
       { '@type': 'Offer', itemOffered: { '@type': 'Service', name: 'New PC Setup' }, price: '50', priceCurrency: 'GBP' },
     ],
   },
@@ -33,7 +33,7 @@ const pricingSchema = {
 
 <Layout
   title="Pricing - Computer Repair Costs Romford"
-  description="Transparent computer repair pricing from Chiltern Computers. £20 diagnostic, virus removal from £40, screen repair from £60. No fix, no fee."
+  description="Transparent computer repair pricing from Chiltern Computers. £20 diagnostic, virus removal from £40, screen repair from £90. No fix, no fee."
   type="website"
   modifiedTime="2026-03-18"
   breadcrumbs={[
@@ -150,7 +150,7 @@ const pricingSchema = {
           <ul class="alien-font" style="list-style: none; padding: 0; margin: 0; color: var(--comet-silver); font-size: 14px;">
             <li style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;"><Icon name="check-circle" size={14} style="color: var(--aurora-green); flex-shrink:0;" /> Hardware health check</li>
             <li style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;"><Icon name="check-circle" size={14} style="color: var(--aurora-green); flex-shrink:0;" /> Software & OS assessment</li>
-            <li style="display: flex; align-items: center; gap: 8px;"><Icon name="check-circle" size={14} style="color: var(--aurora-green); flex-shrink:0;" /> Written report & quote</li>
+            <li style="display: flex; align-items: center; gap: 8px;"><Icon name="check-circle" size={14} style="color: var(--aurora-green); flex-shrink:0;" /> Phone call with findings & quote</li>
           </ul>
         </div>
 
@@ -195,10 +195,10 @@ const pricingSchema = {
           </div>
           <ul class="alien-font" style="list-style: none; padding: 0; margin: 0; color: var(--comet-silver); font-size: 14px;">
             <li style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05);">
-              <span>Laptop screen replacement</span><span style="color: var(--solar-orange); font-weight: 600;">From £60</span>
+              <span>Laptop screen replacement</span><span style="color: var(--solar-orange); font-weight: 600;">From £90</span>
             </li>
             <li style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05);">
-              <span>SSD upgrade (inc. clone)</span><span style="color: var(--solar-orange); font-weight: 600;">From £60</span>
+              <span>SSD upgrade (inc. clone)</span><span style="color: var(--solar-orange); font-weight: 600;">£75 + SSD</span>
             </li>
             <li style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.05);">
               <span>RAM upgrade</span><span style="color: var(--solar-orange); font-weight: 600;">From £30</span>
@@ -210,7 +210,7 @@ const pricingSchema = {
               <span>Keyboard replacement</span><span style="color: var(--solar-orange); font-weight: 600;">From £50</span>
             </li>
             <li style="display: flex; justify-content: space-between; padding: 10px 0;">
-              <span>Data recovery</span><span style="color: var(--solar-orange); font-weight: 600;">From £60</span>
+              <span>Data recovery</span><span style="color: var(--solar-orange); font-weight: 600;">From £30</span>
             </li>
           </ul>
           <p class="alien-font" style="color: var(--text-muted); font-size: 13px; margin-top: 12px;">Parts covered by the manufacturer's warranty. Parts priced at cost.</p>
