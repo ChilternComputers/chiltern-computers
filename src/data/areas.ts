@@ -30,24 +30,14 @@ const allAreas: AreaData[] = [
     nearby: ['Harold Wood', 'Collier Row', 'Romford', 'Noak Hill'],
     faqs: [
       {
-        question: 'Where is your computer repair shop in Harold Hill?',
+        question: "Where is your computer repair workshop in Harold Hill?",
         answer:
-          "I'm based at 38 Hilldene Avenue, Harold Hill, RM3 8YP. I'm right in the heart of Harold Hill, easily accessible from Hilldene Shopping Centre and Harold Hill Library.",
+          "I'm at 38 Hilldene Avenue, Harold Hill, RM3 8YP, a short walk from Hilldene Shopping Centre and Harold Hill Library. Drop-off and collection are by arrangement, so call, email or WhatsApp 07971 331814 first.",
       },
       {
-        question: 'What computer repair services do you offer in Harold Hill?',
+        question: "Is Harold Hill where you are actually based?",
         answer:
-          'I offer full PC and laptop repairs including virus removal, data recovery, screen replacements, keyboard repairs, hardware upgrades, and more. I also sell new and refurbished computers.',
-      },
-      {
-        question: 'How long do repairs take in Harold Hill?',
-        answer:
-          "Most repairs are ready the next working day or within 2-3 days. I order parts in for each job, and a part that has to come from abroad can take a few weeks.",
-      },
-      {
-        question: 'What are your opening hours in Harold Hill?',
-        answer:
-          "I'm open 7 days a week, 9AM to 9PM. You can drop off your computer or call me on 07971 331814 to arrange a convenient time.",
+          "Yes. Harold Hill is my home base, and I've been repairing computers for residents and businesses here since 2007. All the work is done at the Hilldene Avenue workshop.",
       },
     ],
     localContent: "As my home base, Harold Hill is where it all started. I'm at 38 Hilldene Avenue — just a short walk from Hilldene Shopping Centre and Harold Hill Library. I'm open 7 days a week, 9AM to 9PM, so you can drop off or collect in the evening after work. If you're on the Dagnam Park estate or near Gallows Corner, I'm under 5 minutes away by car. I know Harold Hill inside out — I've been repairing computers for residents and businesses here since 2007.",
@@ -62,24 +52,14 @@ const allAreas: AreaData[] = [
     nearby: ['Harold Hill', 'Gidea Park', 'Collier Row', 'Hornchurch'],
     faqs: [
       {
-        question: 'Where is your nearest computer repair shop to Romford town centre?',
+        question: "Where is your nearest computer repair shop to Romford town centre?",
         answer:
-          "I'm based just 2 miles from Romford town centre in Harold Hill. Whether you're near The Liberty, Romford Market, or Romford Station, you can drop off at my workshop on Hilldene Avenue, 7 days a week, 9AM to 9PM. Call, email or WhatsApp first.",
+          "My workshop is in Harold Hill, about 2 miles from Romford town centre. Whether you're near The Liberty, Romford Market or Romford Station, you bring the computer to 38 Hilldene Avenue, RM3 8YP. Call, email or WhatsApp first.",
       },
       {
-        question: 'How much does computer repair cost in Romford?',
+        question: "Do you have a shop in Romford itself?",
         answer:
-          'My repairs start from just £30 for software fixes, with hardware repairs from £50 plus parts. I charge just £20 for a full diagnostic, usually completed within an hour. If you go ahead with the repair, the £20 is waived. If I can\'t fix it, you don\'t pay for the repair — only the £20 diagnostic. If it\'s obviously beyond repair when you bring it in, there\'s no charge at all.',
-      },
-      {
-        question: 'How long do computer repairs take for Romford customers?',
-        answer:
-          "Most repairs are ready the next working day or within 2-3 days. If a part has to be ordered from abroad it can take a few weeks. I'm open 7 days a week for your convenience.",
-      },
-      {
-        question: 'Do you repair Macs and Apple laptops in Romford?',
-        answer:
-          "I repair all computer brands including MacBooks, iMacs, Dell, HP, Lenovo, Asus, and custom-built PCs. Whether it's a Windows PC or Apple Mac, I can diagnose and fix the issue.",
+          "No, there's no counter in Romford town centre. The repairs are done at my Harold Hill workshop, about 2 miles away, and drop-off and collection both happen there.",
       },
     ],
     localContent: "Romford town centre is just 2 miles from my Harold Hill workshop — a quick drive down the A12 or a short bus ride on the 174. You can drop off on the way to the station or during a shopping trip to The Liberty. Whether you're near Romford station, Queen's Hospital, or Raphael Park, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first.",
@@ -94,24 +74,14 @@ const allAreas: AreaData[] = [
     nearby: ['Harold Hill', 'Romford', 'Gidea Park', 'Brentwood'],
     faqs: [
       {
-        question: 'Do you offer computer repair in Harold Wood?',
+        question: "How far is your workshop from Harold Wood?",
         answer:
-          "Yes! I'm just 1.5 miles from Harold Wood, making me one of the closest computer repair shops. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM — just call, email or WhatsApp first.",
+          "About 1.5 miles. Harold Wood shares the RM3 postcode area with Harold Hill, where my workshop is, so it's close whether you're by Harold Wood Station or Gubbins Lane.",
       },
       {
-        question: 'How much does laptop repair cost in Harold Wood?',
+        question: "Where do I drop my computer off if I live in Harold Wood?",
         answer:
-          'Laptop repairs start from £30 for software issues. Screen replacements from £90, keyboard repairs from £50. I offer a £20 diagnostic check — waived if you proceed with repair.',
-      },
-      {
-        question: 'How quickly can you fix my computer?',
-        answer:
-          'Most repairs are ready the next working day or within 2-3 days. If a part has to be ordered from abroad it can take a few weeks.',
-      },
-      {
-        question: 'Do you sell computers in Harold Wood?',
-        answer:
-          'Yes, I sell both new and refurbished PCs and laptops. You collect from my Harold Hill workshop.',
+          "At 38 Hilldene Avenue, Harold Hill, RM3 8YP. Get in touch first by phone, email or WhatsApp on 07971 331814 so I know to expect you, then bring it over. Collection is from the same address.",
       },
     ],
     localContent: "Harold Wood is close by, about 1.5 miles from my workshop. If you're near Harold Wood station or Gubbins Lane, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first.",
@@ -126,24 +96,14 @@ const allAreas: AreaData[] = [
     nearby: ['Upminster', 'Emerson Park', 'Elm Park', 'Romford'],
     faqs: [
       {
-        question: 'Do you cover Hornchurch for computer repairs?',
+        question: "Do you cover Hornchurch for computer repairs?",
         answer:
-          'Yes! I provide full computer repair services to Hornchurch and all RM11/RM12 postcodes. Drop off at my Harold Hill workshop, 3 miles away, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.',
+          "I do. I take in repairs from Hornchurch and the RM11 and RM12 postcodes, whether you're near the High Street, the Queens Theatre or Hornchurch Country Park. My workshop is in Harold Hill, about 3 miles to the north.",
       },
       {
-        question: 'How quickly can you repair my computer in Hornchurch?',
+        question: "How do I get a computer to you from Hornchurch?",
         answer:
-          'Most repairs are ready the next working day or within 2-3 days. If a part has to be ordered from abroad it can take a few weeks.',
-      },
-      {
-        question: 'What brands do you repair for Hornchurch customers?',
-        answer:
-          'I repair all brands including Dell, HP, Lenovo, Asus, Acer, Apple MacBooks, and custom-built PCs. Both Windows and Mac systems.',
-      },
-      {
-        question: 'Do you offer business IT support in Hornchurch?',
-        answer:
-          'Yes, I provide IT support for Hornchurch businesses including repairs, emergency repairs, and network support. No contracts: you pay for the work you need.',
+          "You bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP, about 3 miles from Hornchurch. I don't collect or deliver, so please call or WhatsApp 07971 331814, or email, before setting off.",
       },
     ],
     localContent: "Hornchurch is about 3 miles south of my workshop — a quick drive down Straight Road or the A124. I cover the areas around Hornchurch station, St Andrew's Church, Harrow Lodge Park, and the Queens Theatre. I offer IT support for Hornchurch businesses, and I build gaming PCs too.",
@@ -158,24 +118,14 @@ const allAreas: AreaData[] = [
     nearby: ['Cranham', 'Hornchurch', 'Rainham', 'Harold Wood'],
     faqs: [
       {
-        question: 'Do you offer computer repair in Upminster?',
+        question: "How far is your shop from Upminster?",
         answer:
-          'Yes! I provide full computer and laptop repair services to Upminster and surrounding RM14 areas. Bring it to my Harold Hill workshop, open 7 days a week, 9AM to 9PM — call, email or WhatsApp first.',
+          "Roughly 4 miles. I'm in Harold Hill, so from Upminster Windmill, Upminster Park or anywhere else in RM14 it means a trip to 38 Hilldene Avenue, RM3 8YP.",
       },
       {
-        question: 'How far is your shop from Upminster?',
+        question: "Do you take in repairs from Upminster?",
         answer:
-          "I'm based in Harold Hill, about 4 miles from Upminster. You can drop off at my workshop at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.",
-      },
-      {
-        question: "What's your turnaround time for Upminster customers?",
-        answer:
-          "Most repairs are ready the next working day or within 2-3 days. If a part has to be ordered from abroad it can take a few weeks. I'm open 7 days a week, 9AM-9PM.",
-      },
-      {
-        question: 'Do you repair gaming PCs in Upminster?',
-        answer:
-          'Yes! I specialise in gaming PC repairs and upgrades. I can also build custom gaming PCs to your specifications.',
+          "Yes, from Upminster and the surrounding RM14 area, including neighbouring Cranham. Message or ring me on 07971 331814 first and we'll agree a time for you to drop it off.",
       },
     ],
   },
@@ -189,24 +139,14 @@ const allAreas: AreaData[] = [
     nearby: ['Barking', 'Chadwell Heath', 'Rainham', 'Romford'],
     faqs: [
       {
-        question: 'Do you offer computer repair in Dagenham?',
+        question: "Do you offer computer repair in Dagenham?",
         answer:
-          'Yes! I provide full computer and laptop repair services to all Dagenham postcodes including RM8, RM9, and RM10. You can drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM — call, email or WhatsApp first.',
+          "Yes, for all three Dagenham postcodes: RM8, RM9 and RM10. The work is done at my Harold Hill workshop, about 5 miles from Dagenham, so you would need to bring the computer over to me.",
       },
       {
-        question: 'How much does computer repair cost in Dagenham?',
+        question: "Where do Dagenham customers drop off?",
         answer:
-          'Clear prices, quoted before any work starts, with a £20 diagnostic check — waived if you go ahead with repair. Virus removal from £40, screen replacements from £90, software repairs from £30. After the diagnostic I phone you with a quote.',
-      },
-      {
-        question: 'How quickly can you repair my computer?',
-        answer:
-          "Most repairs are ready the next working day or within 2-3 days. If a part has to be ordered from abroad it can take a few weeks. I'm open 7 days a week, 9AM to 9PM.",
-      },
-      {
-        question: 'Do you repair Macs and Apple laptops in Dagenham?',
-        answer:
-          'Yes, I repair all computer brands including Apple MacBooks, iMacs, Dell, HP, Lenovo, Asus, Acer, and custom-built PCs. I have experience with both Windows and macOS systems.',
+          "At 38 Hilldene Avenue, Harold Hill, RM3 8YP, which is about 5 miles from Dagenham. Call, email or WhatsApp before you travel so the trip isn't wasted.",
       },
     ],
     localContent: "Dagenham is about 5 miles west — a straight run along the A12. I cover all Dagenham postcodes: RM8, RM9 and RM10. You can drop off at my Harold Hill workshop 7 days a week, 9AM to 9PM — just call, email or WhatsApp first. I offer IT support for Dagenham businesses, and I build gaming PCs too.",
@@ -221,23 +161,14 @@ const allAreas: AreaData[] = [
     nearby: ['Dagenham', 'South Hornchurch', 'Wennington', 'Upminster'],
     faqs: [
       {
-        question: 'Do you cover Rainham for computer repairs?',
+        question: "How do I get my computer to you from Rainham?",
         answer:
-          'Yes! I provide computer repair services to Rainham and all RM13 postcodes. Drop off at my Harold Hill workshop, about 5 miles from Rainham, 7 days a week, 9AM to 9PM.',
+          "Bring it to my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP, which is about 5 miles from Rainham. Call or WhatsApp 07971 331814, or email, before you set out.",
       },
       {
-        question: 'How do I get my computer to you from Rainham?',
+        question: "Do you cover Rainham and the RM13 postcode?",
         answer:
-          'Bring it to my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — about 5 miles from Rainham. I\'m open 7 days a week, 9AM to 9PM. Call or WhatsApp 07971 331814, or email, first.',
-      },
-      {
-        question: 'What services do you offer in Rainham?',
-        answer:
-          'Full PC and laptop repairs, virus removal, data recovery, screen replacements, upgrades, and more. I also sell new and refurbished computers.',
-      },
-      {
-        question: 'Are you open at weekends for Rainham customers?',
-        answer: "Yes! I'm open 7 days a week, 9AM to 9PM, including weekends and bank holidays.",
+          "Yes. I take repairs from across RM13, whether you're by Rainham Station, Ferry Lane or out towards Rainham Marshes, and from neighbouring Wennington and South Hornchurch too.",
       },
     ],
     localContent: "Rainham is about 5 miles from my Harold Hill workshop, and I cover all RM13 postcodes. Whether you're near Rainham Station, Rainham Marshes, or Ferry Lane, you can drop your computer off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — just call or WhatsApp 07971 331814, or email, first.",
@@ -252,24 +183,14 @@ const allAreas: AreaData[] = [
     nearby: ['Harold Wood', 'Romford', 'Pilgrims Hatch', 'Warley'],
     faqs: [
       {
-        question: 'Do you offer computer repair in Brentwood?',
+        question: "How far are you from Brentwood?",
         answer:
-          'Yes! I cover Brentwood and all CM13, CM14, CM15 postcodes. Customers from Brentwood High Street, Shenfield, and surrounding areas can drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
+          "About 5 miles from Brentwood town centre. My workshop is in Harold Hill, on the Romford side, at 38 Hilldene Avenue, RM3 8YP.",
       },
       {
-        question: 'How far are you from Brentwood?',
+        question: "Do you take repairs from Brentwood's CM postcodes?",
         answer:
-          "I'm based in Harold Hill, about 5 miles from Brentwood town centre. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.",
-      },
-      {
-        question: 'Do you support businesses in Brentwood?',
-        answer:
-          'Yes, I provide IT support for Brentwood businesses including repairs and maintenance. No contracts: you pay for the work you need.',
-      },
-      {
-        question: "What's the fastest way to get my computer repaired?",
-        answer:
-          'Call me on 07971 331814, then drop it off at my Harold Hill workshop — open 7 days a week, 9AM to 9PM. Most repairs are ready the next working day or within 2-3 days.',
+          "Yes: CM13, CM14 and CM15. If you're near Brentwood High Street, Brentwood Station or Shenfield, contact me first on 07971 331814 and then drop the computer off at the workshop.",
       },
     ],
   },
@@ -283,24 +204,14 @@ const allAreas: AreaData[] = [
     nearby: ['Romford', 'Harold Wood', 'Hornchurch', 'Emerson Park'],
     faqs: [
       {
-        question: 'Where is your nearest computer shop to Gidea Park?',
+        question: "Where is your nearest computer workshop to Gidea Park?",
         answer:
-          "I'm just 2.5 miles from Gidea Park in Harold Hill. Easy access from Gidea Park Station or Main Road. Drop off 7 days a week, 9AM to 9PM — call, email or WhatsApp first.",
+          "In Harold Hill, about 2.5 miles from Gidea Park. From Gidea Park Station, Main Road or the Raphael Park side, you bring it to 38 Hilldene Avenue, RM3 8YP.",
       },
       {
-        question: 'Do you offer laptop screen repair for Gidea Park residents?',
+        question: "Can I drop a laptop off from Gidea Park without arranging it first?",
         answer:
-          'Yes! Laptop screen replacements from £90, including the screen and fitting. I order the right screen in for your model, and most are fitted the next working day or within 2-3 days.',
-      },
-      {
-        question: 'Can you upgrade my computer?',
-        answer:
-          'Yes, I offer RAM upgrades, SSD upgrades, graphics card installations, and more. I can advise on the best upgrades for your needs and budget.',
-      },
-      {
-        question: 'Do you offer data recovery in Gidea Park?',
-        answer:
-          "Yes, I provide data recovery services for failed hard drives, SSDs, and USB drives. Recovery is not guaranteed and depends on the type of failure; I assess it in the £20 diagnostic.",
+          "Please get in touch first. I'm a one-man workshop, so a call, email or WhatsApp to 07971 331814 before you leave RM2 means I'll be ready for you.",
       },
     ],
   },
@@ -314,24 +225,14 @@ const allAreas: AreaData[] = [
     nearby: ['Harold Hill', 'Romford', 'Chadwell Heath', 'Hainault'],
     faqs: [
       {
-        question: 'How close are you to Collier Row?',
+        question: "How close are you to Collier Row?",
         answer:
-          "I'm just 2 miles from Collier Row in Harold Hill. One of the closest computer repair shops to Collier Row Road and Chase Cross.",
+          "About 2 miles. My workshop is in Harold Hill, which neighbours Collier Row, so it's not far from Collier Row Road or Chase Cross.",
       },
       {
-        question: 'Do you fix virus-infected computers?',
+        question: "Where do I take my computer from Collier Row?",
         answer:
-          "Yes! Virus and malware removal is one of my specialties. I'll clean your computer and install protection to help guard against future infections.",
-      },
-      {
-        question: 'Can I drop off my computer out of hours?',
-        answer:
-          "I'm open 9AM-9PM, 7 days a week. Call ahead on 07971 331814 and I can arrange a convenient time for you.",
-      },
-      {
-        question: 'Do you sell refurbished laptops in Collier Row?',
-        answer:
-          'Yes! I supply refurbished laptops from £250, ordered in to suit you and supplied with Windows 11 where the hardware supports it.',
+          "To 38 Hilldene Avenue, Harold Hill, RM3 8YP. I don't have a shop in RM5 itself. Ring, email or WhatsApp me before you come, and collect from the same place once it's fixed.",
       },
     ],
   },
@@ -345,24 +246,14 @@ const allAreas: AreaData[] = [
     nearby: ['Dagenham', 'Collier Row', 'Romford', 'Goodmayes'],
     faqs: [
       {
-        question: 'Do you cover Chadwell Heath?',
+        question: "Do you cover Chadwell Heath?",
         answer:
-          'Yes! I provide computer repair services to Chadwell Heath and all RM6 postcodes. Drop off at my Harold Hill workshop, about 4 miles away, 7 days a week, 9AM to 9PM.',
+          "Yes, Chadwell Heath and the RM6 postcode. I'm about 4 miles away in Harold Hill, and that's where the repair is done.",
       },
       {
-        question: "What's your pricing for Chadwell Heath customers?",
+        question: "How do I book a repair from Chadwell Heath?",
         answer:
-          'Same competitive prices for all customers. Software repairs from £30, virus removal from £40, screen repairs from £90. £20 diagnostic check — waived if you proceed with repair.',
-      },
-      {
-        question: 'How do I book a repair from Chadwell Heath?',
-        answer:
-          'Call me on 07971 331814 or visit my contact page. Then drop your computer off at my Harold Hill workshop — open 7 days a week, 9AM to 9PM.',
-      },
-      {
-        question: 'Do you repair all laptop brands?',
-        answer:
-          'Yes, I repair Dell, HP, Lenovo, Asus, Acer, Apple MacBooks, Samsung, and all other brands.',
+          "Call or WhatsApp 07971 331814, or email, and tell me what's wrong. Then bring the computer from Chadwell Heath to my workshop at 38 Hilldene Avenue, RM3 8YP.",
       },
     ],
   },
@@ -376,24 +267,14 @@ const allAreas: AreaData[] = [
     nearby: ['Hornchurch', 'Rainham', 'Dagenham', 'Romford'],
     faqs: [
       {
-        question: 'Do you offer computer repair in Elm Park?',
+        question: "Do you offer computer repair in Elm Park?",
         answer:
-          'Yes! I cover Elm Park and all RM12 postcodes. Bring your computer to my Harold Hill workshop, about 4 miles from Elm Park, 7 days a week, 9AM to 9PM — call, email or WhatsApp first.',
+          "Yes. Elm Park is in RM12 and about 4 miles from my Harold Hill workshop, so it's a drop-off job: contact me first, then bring the computer to 38 Hilldene Avenue, RM3 8YP.",
       },
       {
-        question: 'Can you fix my laptop screen in Elm Park?',
+        question: "Do you offer home visits to Elm Park?",
         answer:
-          'Yes! I repair cracked and broken laptop screens. I order the right screen in for your model. A screen that has to come from abroad can take a few weeks.',
-      },
-      {
-        question: 'Do you offer home visits to Elm Park?',
-        answer:
-          "Repairs are done at my Harold Hill workshop. On-site visits are limited to site surveys and WiFi or network problems.",
-      },
-      {
-        question: 'What payment methods do you accept?',
-        answer:
-          "I accept cash, bank transfer and PayPal.",
+          "Repairs are done at my Harold Hill workshop, not at your home in Elm Park. On-site visits are limited to site surveys and WiFi or network problems.",
       },
     ],
   },
@@ -593,24 +474,14 @@ const allAreas: AreaData[] = [
     nearby: ['Collier Row', 'Chadwell Heath', 'Romford', 'Ilford'],
     faqs: [
       {
-        question: 'Do you cover Hainault for computer repairs?',
+        question: "How far are you from Hainault?",
         answer:
-          'Yes! I provide computer repair services to Hainault and IG7 postcodes. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM — call, email or WhatsApp first.',
+          "Around 4 miles. Hainault is in IG7 and my workshop is in Harold Hill, RM3, at 38 Hilldene Avenue.",
       },
       {
-        question: 'How far are you from Hainault?',
+        question: "Do you accept repairs from Hainault even though it's in Redbridge?",
         answer:
-          "I'm about 4 miles from Hainault in Harold Hill. Drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — just call or WhatsApp 07971 331814, or email, first.",
-      },
-      {
-        question: 'Do you remove viruses and malware?',
-        answer:
-          "Yes! Virus and malware removal is one of my core services. I'll thoroughly clean your system and install protection to help guard against future infections.",
-      },
-      {
-        question: 'Can you upgrade my old computer?',
-        answer:
-          'Yes, I offer RAM upgrades, SSD upgrades, graphics card installations, and more. An SSD upgrade alone can make an old PC feel brand new. Free advice on the best upgrades for your budget.',
+          "Yes. Hainault is in Redbridge, not Havering, but I'm happy to take repairs from IG7. Let me know by phone, email or WhatsApp before you travel over from Hainault Station or New North Road.",
       },
     ],
   },
@@ -686,24 +557,14 @@ const allAreas: AreaData[] = [
     nearby: ['Harold Hill', 'Noak Hill', 'Collier Row', 'Stapleford Abbotts'],
     faqs: [
       {
-        question: 'Do you cover Havering-atte-Bower?',
+        question: "Where do I bring my computer from Havering-atte-Bower?",
         answer:
-          "Yes! I'm just 2 miles from Havering-atte-Bower in Harold Hill. One of the closest areas I serve.",
+          "To my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP, about 2 miles from the village. Call or WhatsApp 07971 331814, or email, first.",
       },
       {
-        question: 'Where do I bring my computer from Havering-atte-Bower?',
+        question: "Do you cover Havering-atte-Bower?",
         answer:
-          'To my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP — just 2 miles away. Open 7 days a week, 9AM to 9PM. Call or WhatsApp 07971 331814, or email, first.',
-      },
-      {
-        question: 'Can you fix my internet or Wi-Fi issues?',
-        answer:
-          "Yes, I can diagnose and resolve connectivity issues including slow Wi-Fi, network dropouts, and router problems. I'll get you back online quickly.",
-      },
-      {
-        question: 'Do you sell new computers?',
-        answer:
-          'Yes, I sell both new and refurbished PCs and laptops. I can advise on the best machine for your needs and budget, and set it up ready to use.',
+          "Yes. The village is in RM4, around 2 miles from Harold Hill, and it sits next to Noak Hill and Stapleford Abbotts, which I cover too.",
       },
     ],
   },

@@ -4,8 +4,7 @@
 // Astro.url.pathname; the three bespoke service pages (repairs, new-used,
 // custom-pcs) import their entries directly.
 //
-// SEO purpose: the blog's money posts (repair costs, best-repair-near,
-// build tips) previously had no internal links from outside the blog silo —
+// SEO purpose: the blog's money posts (repair costs and similar) previously had no internal links from outside the blog silo —
 // GSC had them "Crawled – currently not indexed". Every post here gets
 // descriptive-anchor links from the service pages Google already ranks.
 
@@ -16,17 +15,17 @@ export interface GuideLink {
 }
 
 const POSTS = {
+  cleaner: {
+    title: 'Introducing Chiltern Cleaner: A Free PC Cleaner Done Properly',
+    description:
+      'My PC maintenance tool, free with any service. No ads, no subscription, no nags.',
+    url: '/blog/chiltern-cleaner-free-pc-cleaner/',
+  },
   cost: {
     title: 'How Much Does Computer Repair Cost in Romford?',
     description:
       'Transparent breakdown of typical repair costs — from the £20 diagnostic to hardware repairs. Know what to expect before you book.',
     url: '/blog/computer-repair-cost-romford/',
-  },
-  bestNear: {
-    title: 'Best Computer Repair Near Romford — Local Guide',
-    description:
-      'What makes a great local repair service, and how to find trusted technicians in Havering.',
-    url: '/blog/best-computer-repair-near-romford/',
   },
   worthRepairing: {
     title: 'Is My Computer Worth Repairing?',
@@ -46,35 +45,11 @@ const POSTS = {
       'Slow performance, overheating, strange noises? The key signs your laptop needs expert attention.',
     url: '/blog/signs-laptop-needs-repairing/',
   },
-  laptopSlow: {
-    title: 'Why Your Laptop is Running Slow',
-    description:
-      'The most common causes of slow laptop performance — and how to get it running like new again.',
-    url: '/blog/why-laptop-running-slow-romford-guide/',
-  },
   ssdUpgrade: {
     title: 'SSD Upgrade Guide: New Life for Your Old PC',
     description:
       'The single best upgrade for a slow computer — how it works, what it costs, why it feels brand new.',
     url: '/blog/ssd-upgrade-guide-old-pc/',
-  },
-  virusGuide: {
-    title: 'Virus & Malware Removal — Complete Guide',
-    description:
-      "The warning signs of malware infection, what to do if you're infected, and how to stay protected.",
-    url: '/blog/virus-malware-removal-romford-guide/',
-  },
-  maintenance: {
-    title: 'Computer Maintenance Tips for Businesses',
-    description:
-      'Essential IT maintenance advice to keep business computers in Romford running smoothly year-round.',
-    url: '/blog/computer-maintenance-tips-romford-businesses/',
-  },
-  gamingBuild: {
-    title: 'Gaming PC Build Tips for Essex Gamers',
-    description:
-      'Expert advice on components, budgets, and where to find local support for your custom build.',
-    url: '/blog/gaming-pc-build-tips-essex/',
   },
   gamingHeat: {
     title: 'Gaming PC Overheating? Change That Coolant',
@@ -109,23 +84,23 @@ const POSTS = {
 } satisfies Record<string, GuideLink>;
 
 export const serviceGuides: Record<string, GuideLink[]> = {
-  '/services/pc-repair-romford/': [POSTS.cost, POSTS.worthRepairing, POSTS.bestNear],
-  '/services/laptop-repair-romford/': [POSTS.laptopSigns, POSTS.laptopSlow, POSTS.cost],
-  '/services/laptop-repair-dagenham/': [POSTS.laptopSigns, POSTS.laptopSlow, POSTS.bestNear],
-  '/services/virus-removal-romford/': [POSTS.virusGuide, POSTS.laptopSlow, POSTS.maintenance],
+  '/services/pc-repair-romford/': [POSTS.cost, POSTS.worthRepairing, POSTS.choosingShop],
+  '/services/laptop-repair-romford/': [POSTS.laptopSigns, POSTS.ssdUpgrade, POSTS.cost],
+  '/services/laptop-repair-dagenham/': [POSTS.laptopSigns, POSTS.ssdUpgrade, POSTS.worthRepairing],
+  '/services/virus-removal-romford/': [POSTS.cleaner, POSTS.cost, POSTS.choosingShop],
   '/services/data-recovery-havering/': [POSTS.worthRepairing, POSTS.ssdUpgrade, POSTS.cost],
-  '/services/mac-repair-romford/': [POSTS.macBootcamp, POSTS.cost, POSTS.bestNear],
-  '/services/gaming-pc-repair-romford/': [POSTS.gamingHeat, POSTS.gamingBuild, POSTS.sliRig],
-  '/services/network-wifi-romford/': [POSTS.maintenance, POSTS.laptopSlow, POSTS.bestNear],
+  '/services/mac-repair-romford/': [POSTS.macBootcamp, POSTS.cost, POSTS.worthRepairing],
+  '/services/gaming-pc-repair-romford/': [POSTS.gamingHeat, POSTS.sliRig, POSTS.cost],
+  '/services/network-wifi-romford/': [POSTS.cost, POSTS.choosingShop, POSTS.win10Ending],
   '/services/computer-upgrades-romford/': [POSTS.ssdUpgrade, POSTS.win11Unsupported, POSTS.win10Ending],
   '/services/windows-installation-romford/': [POSTS.win10Ending, POSTS.win11Unsupported, POSTS.macBootcamp],
-  '/services/computer-repair-ilford/': [POSTS.bestNear, POSTS.cost, POSTS.choosingShop],
+  '/services/computer-repair-ilford/': [POSTS.cost, POSTS.choosingShop, POSTS.worthRepairing],
 };
 
 // Direct exports for the bespoke (non-ServicePage) service pages
 export const repairsGuides: GuideLink[] = [POSTS.cost, POSTS.worthRepairing, POSTS.choosingShop];
 export const newUsedGuides: GuideLink[] = [POSTS.win10Ending, POSTS.worthRepairing, POSTS.choosingShop];
-export const customPcsGuides: GuideLink[] = [POSTS.gamingBuild, POSTS.gamingHeat, POSTS.sliRig];
+export const customPcsGuides: GuideLink[] = [POSTS.gamingHeat, POSTS.sliRig];
 
 // Homepage "latest advice" strip
-export const homepageGuides: GuideLink[] = [POSTS.win10Ending, POSTS.cost, POSTS.bestNear];
+export const homepageGuides: GuideLink[] = [POSTS.win10Ending, POSTS.cost, POSTS.worthRepairing];

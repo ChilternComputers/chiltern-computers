@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 
 const publishDate = '2026-06-11';
-const modifiedDate = '2026-06-11';
+const modifiedDate = '2026-12-13';
 const author = 'David Hagon';
 const readTime = '8 min read';
 
@@ -10,12 +10,12 @@ const faqs = [
   {
     question: 'When do Windows 10 security updates actually stop?',
     answer:
-      "Mainstream Windows 10 support ended on 14 October 2025. If you enrolled in Microsoft's consumer Extended Security Updates (ESU) programme, you've been receiving security patches since then — but ESU is a one-year bridge, not a reprieve. It ends on 13 October 2026, and there is no consumer extension beyond that date. After it, a Windows 10 PC receives no security fixes at all.",
+      "Mainstream Windows 10 support ended on 14 October 2025. Microsoft's consumer Extended Security Updates (ESU) programme carried on supplying security patches to enrolled PCs after that, but it was a one-year bridge, not a reprieve. It ended on 13 October 2026, and there is no consumer extension beyond that date. A Windows 10 PC now receives no security fixes at all.",
   },
   {
-    question: "How do I check whether my PC is getting extended security updates?",
+    question: "How do I check whether my PC was getting extended security updates?",
     answer:
-      "Open Settings, go to Windows Update, and look for an 'Enrol now' link or confirmation that you're enrolled in Extended Security Updates. Also check Update History — if the most recent security update is from before October 2025 and you see no ESU enrolment, your PC has been unpatched for months. If you're not sure, bring it in and I'll check it as part of my £20 diagnostic, which is waived if you go ahead with any work.",
+      "Open Settings, go to Windows Update, and look at Update History. If the most recent security update is from around October 2025, the PC was never enrolled and has been unpatched for over a year. If you see security updates dated up to October 2026, it was enrolled, but those have now stopped too. Either way it is no longer being patched. If you're not sure, bring it in and I'll check it as part of my £20 diagnostic, which comes off the bill if you go ahead with any work.",
   },
   {
     question: "My PC says it can't run Windows 11 — do I have to buy a new computer?",
@@ -23,9 +23,9 @@ const faqs = [
       "Usually not. Many PCs that fail Microsoft's official checker only fail on TPM settings that can be enabled in the BIOS, and plenty of 'unsupported' machines with decent hardware can run Windows 11 cleanly with the right installation approach. If your PC runs Windows 10 well — especially if it has an SSD and 8GB+ RAM — there's a good chance it can be moved to Windows 11 for far less than the cost of a new machine.",
   },
   {
-    question: 'Is it really dangerous to keep using Windows 10 after October 2026?',
+    question: 'Is it really dangerous to keep using Windows 10 now the updates have stopped?',
     answer:
-      "For anything connected to the internet, yes. Once patches stop, every newly discovered Windows 10 vulnerability stays open forever, and attackers deliberately target end-of-life systems because they know the holes will never be closed. Online banking, email, and shopping on an unpatched machine is a genuine risk — this is how ransomware and password-stealing infections get in. An offline machine used for nothing but, say, an old printer or hobby software is a different story.",
+      "For anything connected to the internet, yes. Now that patches have stopped, every newly discovered Windows 10 vulnerability stays open forever, and attackers deliberately target end-of-life systems because they know the holes will never be closed. Online banking, email, and shopping on an unpatched machine is a genuine risk — this is how ransomware and password-stealing infections get in. An offline machine used for nothing but, say, an old printer or hobby software is a different story.",
   },
   {
     question: 'How much does a Windows 11 upgrade cost at Chiltern Computers?',
@@ -35,7 +35,7 @@ const faqs = [
   {
     question: 'Will my files and programs survive the move to Windows 11?',
     answer:
-      "Your files, yes — always. I back up documents, photos, music, bookmarks, and email before any installation and restore them afterwards. An in-place upgrade from Windows 10 to 11 typically keeps your installed programs too. A clean install means reinstalling programs, but you get a faster, clutter-free system — I'll advise which route suits your machine.",
+      "Your files normally stay, but they should be backed up first. I back up documents, photos, music, bookmarks, and email before any installation and restore them afterwards. An in-place upgrade from Windows 10 to 11 typically keeps your installed programs too. A clean install means reinstalling programs, but you get a faster, clutter-free system. I'll advise which route suits your machine.",
   },
 ];
 ---
@@ -51,7 +51,7 @@ const faqs = [
   breadcrumbs={[
     { name: 'Home', url: '/' },
     { name: 'Blog', url: '/blog/' },
-    { name: "Windows 10's Final Deadline: Security Updates End October 2026", url: '/blog/windows-10-extended-security-updates-ending-2026/' },
+    { name: 'Windows 10 Security Updates Ended October 2026', url: '/blog/windows-10-extended-security-updates-ending-2026/' },
   ]}
 >
 
@@ -123,21 +123,20 @@ const faqs = [
             When Windows 10 support officially ended in <strong>October 2025</strong>, Microsoft
             offered consumers a one-year safety net: the <strong>Extended Security Updates
             (ESU)</strong> programme. Enrol, and your Windows 10 PC kept receiving security
-            patches as normal. Millions of people did exactly that — or assumed their PC had done
-            it for them — and carried on as if nothing had changed.
+            patches as normal. Plenty of people did exactly that, or assumed their PC had done
+            it for them, and carried on as if nothing had changed.
           </p>
 
           <p>
-            That safety net has an expiry date: <strong>13 October 2026</strong>. After that,
-            there is no further extension for home users. No more security patches, full stop.
-            Every Windows 10 machine still in use becomes permanently unpatched — and writing
-            this in June, that deadline is now four months away.
+            That safety net had an expiry date: <strong>13 October 2026</strong>. It has now
+            passed, and there is no further extension for home users. No more security patches,
+            full stop. Every Windows 10 machine still in use is now permanently unpatched.
           </p>
 
           <p>
-            I'm seeing two groups of customers in the workshop: people who enrolled in ESU and
-            don't realise it runs out this year, and people who never enrolled and have already
-            been unpatched since 2025 without knowing it. This guide is for both.
+            There are two groups of people in this position: those who enrolled in ESU and
+            didn't realise it ran out this year, and those who never enrolled and have been
+            unpatched since 2025 without knowing it. This guide is for both.
           </p>
 
           <h2 class="space-font">First: Check Where You Stand</h2>
@@ -149,15 +148,15 @@ const faqs = [
 
           <ul>
             <li>
-              <strong>You're enrolled in ESU.</strong> You'll have security updates dated after
-              October 2025. You're protected — until 13 October 2026. You've got time to plan,
-              but the clock is running.
+              <strong>You were enrolled in ESU.</strong> You'll have security updates dated after
+              October 2025. You were protected until 13 October 2026, but not any more. It's
+              time to pick one of the options below.
             </li>
             <li>
               <strong>You never enrolled.</strong> Your last security update is from around
               October 2025, meaning your PC has been accumulating unpatched vulnerabilities for
-              months. Treat this as urgent — either enrol in ESU now to cover the remaining
-              months, or move straight to one of the options below.
+              over a year. The ESU programme has ended, so that route is closed. Treat this as
+              urgent and move straight to one of the options below.
             </li>
             <li>
               <strong>You're not sure.</strong> Bring it in. Checking your update status, Windows
@@ -236,12 +235,12 @@ const faqs = [
             <a href="/services/new-used/">new and refurbished computers</a> — quality refurbished
             desktops and laptops with Windows 11 installed, set up, and ready to go, usually for
             much less than an equivalent new machine. I can also transfer everything across from
-            your old PC so you don't lose a single photo or document.
+            your old PC so your photos and documents come with you.
           </p>
 
           <h2 class="space-font">What If You Do Nothing?</h2>
 
-          <p>Being realistic about what happens after 13 October 2026:</p>
+          <p>Being realistic about what happens now that 13 October 2026 has passed:</p>
 
           <ul>
             <li>
@@ -282,20 +281,20 @@ const faqs = [
             }
           </div>
 
-          <h2 class="space-font">Beat the Rush</h2>
+          <h2 class="space-font">Don't Leave It</h2>
 
           <p>
-            Every support deadline produces the same pattern: a quiet summer, then a frantic
-            September and October as everyone realises at once. Parts get scarcer, lead times
-            stretch, and people end up making rushed decisions.
+            The deadline has been and gone, so there is nothing left to wait for. Every month a
+            Windows 10 PC stays online from here, the list of holes that will never be fixed
+            gets longer.
           </p>
 
           <p>
             If you're in Romford, Harold Hill, or anywhere across Havering and the surrounding
-            areas, get ahead of it. Bring your PC in to my Harold Hill workshop and for £20
-            (waived with any work) I'll tell you exactly where it stands: whether it's protected
-            today, whether it can run Windows 11, and what the most cost-effective path forward
-            is for your specific machine. Honest advice, even when the honest advice is "this
+            areas, get it looked at. Call, email or WhatsApp me first on 07971 331814, then
+            bring your PC in to my Harold Hill workshop and for £20 (taken off the bill if the
+            work goes ahead) I'll tell you exactly where it stands: whether it can run Windows
+            11, and what the most cost-effective path forward is for your specific machine. Honest advice, even when the honest advice is "this
             one's not worth upgrading".
           </p>
 

@@ -59,7 +59,7 @@ export const GET: APIRoute = async () => {
 
     // Blog pages (16)
     { url: '/blog/', priority: 0.8, changefreq: 'weekly', lastmod: '2026-06-11' },
-    { url: '/blog/windows-10-extended-security-updates-ending-2026/', priority: 0.8, changefreq: 'monthly', lastmod: '2026-06-11' },
+    { url: '/blog/windows-10-extended-security-updates-ending-2026/', priority: 0.8, changefreq: 'monthly', lastmod: '2026-12-13' },
     { url: '/blog/rare-dual-gpu-sli-pc-romford/', priority: 0.8, changefreq: 'monthly', lastmod: '2026-05-22' },
     { url: '/blog/windows-11-macbook-air-2017-bootcamp-romford/', priority: 0.8, changefreq: 'monthly', lastmod: '2026-05-22' },
     { url: '/blog/gaming-pc-overheating-summer-romford/', priority: 0.8, changefreq: 'monthly', lastmod: '2026-05-05' },
@@ -67,13 +67,8 @@ export const GET: APIRoute = async () => {
     { url: '/blog/signs-laptop-needs-repairing/', priority: 0.7, changefreq: 'monthly', lastmod: '2026-03-18' },
     { url: '/blog/ssd-upgrade-guide-old-pc/', priority: 0.7, changefreq: 'monthly', lastmod: '2026-03-18' },
     { url: '/blog/choosing-computer-repair-shop-essex/', priority: 0.7, changefreq: 'monthly', lastmod: '2026-03-18' },
-    { url: '/blog/virus-malware-removal-romford-guide/', priority: 0.7, changefreq: 'monthly', lastmod: '2026-02-13' },
     { url: '/blog/is-my-computer-worth-repairing-romford/', priority: 0.7, changefreq: 'monthly', lastmod: '2026-02-13' },
     { url: '/blog/upgrade-old-pc-windows-11-unsupported/', priority: 0.7, changefreq: 'monthly', lastmod: '2026-02-13' },
-    { url: '/blog/best-computer-repair-near-romford/', priority: 0.7, changefreq: 'monthly', lastmod: '2026-02-13' },
-    { url: '/blog/why-laptop-running-slow-romford-guide/', priority: 0.7, changefreq: 'monthly', lastmod: '2026-02-13' },
-    { url: '/blog/gaming-pc-build-tips-essex/', priority: 0.7, changefreq: 'monthly', lastmod: '2026-02-13' },
-    { url: '/blog/computer-maintenance-tips-romford-businesses/', priority: 0.7, changefreq: 'monthly', lastmod: '2026-02-13' },
   ];
 
   // Generate XML with proper formatting — only include lastmod when available

@@ -27,7 +27,9 @@
   <!-- Robots -->
   <meta name="robots" content="index, follow">
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:wght@700;800&display=swap');
+    /* Self-hosted fonts only: the site CSP blocks third-party font hosts */
+    @font-face { font-family: 'Space Mono'; src: url('/fonts/SpaceMono-Regular.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+    @font-face { font-family: 'Space Mono'; src: url('/fonts/SpaceMono-Bold.woff2') format('woff2'); font-weight: 700; font-display: swap; }
 
     :root {
       --bg: #0B0F1A;
@@ -37,7 +39,7 @@
       --border: #2A3150;
       --text: #E8ECF4;
       --text-secondary: #9CA3BF;
-      --text-muted: #6B7394;
+      --text-muted: #959DBC;
       --accent: #6366F1;
       --accent-light: #818CF8;
       --accent-glow: rgba(99, 102, 241, 0.15);
@@ -53,11 +55,13 @@
     }
 
     * { margin: 0; padding: 0; box-sizing: border-box; }
+    .skip-link { position: absolute; left: 8px; top: -60px; z-index: 100; padding: 10px 16px; background: #E8ECF4; color: #0B0F1A; font-weight: 700; border-radius: 6px; text-decoration: none; }
+    .skip-link:focus { top: 8px; }
 
     body {
       background: var(--bg);
       color: var(--text);
-      font-family: 'Inter', system-ui, sans-serif;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
       line-height: 1.7;
       -webkit-font-smoothing: antialiased;
     }
@@ -99,7 +103,7 @@
       margin-bottom: 28px;
     }
     .report-header h1 {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: Georgia, 'Times New Roman', serif;
       font-size: clamp(2rem, 4.5vw, 3.5rem);
       font-weight: 800;
       letter-spacing: -0.02em;
@@ -116,7 +120,7 @@
       line-height: 1.8;
     }
     .report-date {
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'Space Mono', ui-monospace, Consolas, monospace;
       font-size: 0.72rem;
       color: var(--text-muted);
       letter-spacing: 0.08em;
@@ -128,7 +132,7 @@
       border-bottom: 1px solid var(--border);
     }
     .section-label {
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'Space Mono', ui-monospace, Consolas, monospace;
       font-size: 0.65rem;
       font-weight: 600;
       letter-spacing: 0.25em;
@@ -137,7 +141,7 @@
       margin-bottom: 12px;
     }
     .section-title {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: Georgia, 'Times New Roman', serif;
       font-size: 1.8rem;
       font-weight: 700;
       margin-bottom: 8px;
@@ -165,7 +169,7 @@
       text-align: center;
     }
     .hero-stat .value {
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'Space Mono', ui-monospace, Consolas, monospace;
       font-size: 2.2rem;
       font-weight: 800;
       color: var(--green);
@@ -224,7 +228,7 @@
       line-height: 1.7;
     }
     .card .stat {
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'Space Mono', ui-monospace, Consolas, monospace;
       font-size: 1.8rem;
       font-weight: 800;
       margin-bottom: 6px;
@@ -281,7 +285,7 @@
     /* Score badges */
     .score {
       display: inline-block;
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'Space Mono', ui-monospace, Consolas, monospace;
       font-weight: 700;
       font-size: 0.8rem;
       padding: 3px 10px;
@@ -325,7 +329,7 @@
       align-items: center;
       justify-content: flex-end;
       padding-right: 12px;
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'Space Mono', ui-monospace, Consolas, monospace;
       font-size: 0.72rem;
       font-weight: 700;
       color: #fff;
@@ -350,7 +354,7 @@
       .portfolio-card { grid-template-columns: 1fr; }
     }
     .portfolio-card .left h3 {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: Georgia, 'Times New Roman', serif;
       font-size: 1.4rem;
       font-weight: 700;
       margin-bottom: 4px;
@@ -380,7 +384,7 @@
       flex: 1;
     }
     .portfolio-card .score-box .val {
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'Space Mono', ui-monospace, Consolas, monospace;
       font-size: 1.6rem;
       font-weight: 800;
       color: var(--green);
@@ -421,7 +425,7 @@
     }
     .comp-mini .name { color: var(--text-secondary); }
     .comp-mini .total {
-      font-family: 'JetBrains Mono', monospace;
+      font-family: 'Space Mono', ui-monospace, Consolas, monospace;
       font-weight: 700;
     }
 
@@ -456,7 +460,7 @@
       margin: 40px 0;
     }
     .verdict-box h3 {
-      font-family: 'Playfair Display', Georgia, serif;
+      font-family: Georgia, 'Times New Roman', serif;
       font-size: 1.6rem;
       color: var(--green);
       margin-bottom: 12px;
@@ -519,6 +523,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <!-- ============================================ -->
   <!-- HEADER -->
@@ -559,6 +564,8 @@
       </div>
     </div>
   </header>
+
+  <main id="main-content">
 
   <!-- ============================================ -->
   <!-- SECTION 3: TOTAL SCORE COMPARISON -->
@@ -657,7 +664,7 @@
           <div class="comp-mini"><span class="name">Flemings Contractors</span><span class="total" style="color: var(--amber);">Checkatrade only</span></div>
           <div class="comp-mini"><span class="name">Painting &amp; Decorations</span><span class="total" style="color: var(--amber);">Checkatrade only</span></div>
           <div style="margin-top: 8px; padding: 12px; background: var(--green-glow); border-radius: 8px; text-align: center;">
-            <span style="font-family: 'JetBrains Mono', monospace; font-weight: 800; color: var(--green); font-size: 1.1rem;">399/400</span>
+            <span style="font-family: 'Space Mono', ui-monospace, Consolas, monospace; font-weight: 800; color: var(--green); font-size: 1.1rem;">399/400</span>
             <span style="font-size: 0.72rem; color: var(--text-secondary); display: block;">top of the portfolio</span>
           </div>
         </div>
@@ -688,7 +695,7 @@
           <div class="comp-mini"><span class="name">GLK Plumbing</span><span class="total" style="color: var(--amber);">dated WP</span></div>
           <div class="comp-mini"><span class="name">RAS Plumbers</span><span class="total" style="color: var(--amber);">template</span></div>
           <div style="margin-top: 8px; padding: 12px; background: var(--green-glow); border-radius: 8px; text-align: center;">
-            <span style="font-family: 'JetBrains Mono', monospace; font-weight: 800; color: var(--green); font-size: 1.1rem;">398/400</span>
+            <span style="font-family: 'Space Mono', ui-monospace, Consolas, monospace; font-weight: 800; color: var(--green); font-size: 1.1rem;">398/400</span>
             <span style="font-size: 0.72rem; color: var(--text-secondary); display: block;">ahead of every local plumber</span>
           </div>
         </div>
@@ -719,7 +726,7 @@
           <div class="comp-mini"><span class="name">Jackrosa Landscapes</span><span class="total" style="color: var(--amber);">dated</span></div>
           <div class="comp-mini"><span class="name">DDL Landscaping</span><span class="total" style="color: var(--amber);">mid-2010s WP</span></div>
           <div style="margin-top: 8px; padding: 12px; background: var(--green-glow); border-radius: 8px; text-align: center;">
-            <span style="font-family: 'JetBrains Mono', monospace; font-weight: 800; color: var(--green); font-size: 1.1rem;">398/400</span>
+            <span style="font-family: 'Space Mono', ui-monospace, Consolas, monospace; font-weight: 800; color: var(--green); font-size: 1.1rem;">398/400</span>
             <span style="font-size: 0.72rem; color: var(--text-secondary); display: block;">ahead of every local landscaper</span>
           </div>
         </div>
@@ -750,7 +757,7 @@
           <div class="comp-mini"><span class="name">Upkeep Contractors</span><span class="total" style="color: var(--amber);">Wix</span></div>
           <div class="comp-mini"><span class="name">Pitch Perfect</span><span class="total" style="color: var(--amber);">Wix</span></div>
           <div style="margin-top: 8px; padding: 12px; background: var(--green-glow); border-radius: 8px; text-align: center;">
-            <span style="font-family: 'JetBrains Mono', monospace; font-weight: 800; color: var(--green); font-size: 1.1rem;">398/400</span>
+            <span style="font-family: 'Space Mono', ui-monospace, Consolas, monospace; font-weight: 800; color: var(--green); font-size: 1.1rem;">398/400</span>
             <span style="font-size: 0.72rem; color: var(--text-secondary); display: block;">ahead of every local roofer</span>
           </div>
         </div>
@@ -781,7 +788,7 @@
           <div class="comp-mini"><span class="name">Heath Park Barbers</span><span class="total" style="color: var(--amber);">basic template</span></div>
           <div class="comp-mini"><span class="name">+ dozens on Booksy / IG</span><span class="total" style="color: var(--red);">No own site</span></div>
           <div style="margin-top: 8px; padding: 12px; background: var(--green-glow); border-radius: 8px; text-align: center;">
-            <span style="font-family: 'JetBrains Mono', monospace; font-weight: 800; color: var(--green); font-size: 1.1rem;">398/400</span>
+            <span style="font-family: 'Space Mono', ui-monospace, Consolas, monospace; font-weight: 800; color: var(--green); font-size: 1.1rem;">398/400</span>
             <span style="font-size: 0.72rem; color: var(--text-secondary); display: block;">ahead of every local barber</span>
           </div>
         </div>
@@ -812,7 +819,7 @@
           <div class="comp-mini"><span class="name">TB Electrics</span><span class="total" style="color: var(--amber);">dated</span></div>
           <div class="comp-mini"><span class="name">EMF Wiring</span><span class="total" style="color: var(--amber);">old WP</span></div>
           <div style="margin-top: 8px; padding: 12px; background: var(--green-glow); border-radius: 8px; text-align: center;">
-            <span style="font-family: 'JetBrains Mono', monospace; font-weight: 800; color: var(--green); font-size: 1.1rem;">396/400</span>
+            <span style="font-family: 'Space Mono', ui-monospace, Consolas, monospace; font-weight: 800; color: var(--green); font-size: 1.1rem;">396/400</span>
             <span style="font-size: 0.72rem; color: var(--text-secondary); display: block;">ahead of every local electrician</span>
           </div>
         </div>
@@ -879,6 +886,8 @@
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- ============================================ -->
   <!-- FOOTER -->

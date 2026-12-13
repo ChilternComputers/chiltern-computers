@@ -1007,7 +1007,7 @@ select:focus {
   }
 }
 
-@media (prefers-contrast: high) {
+@media (prefers-contrast: more) {
   .card,
   .badge {
     border: 2px solid #fff;
@@ -1026,7 +1026,6 @@ select:focus {
 @media print {
   header,
   footer,
-  #cookie-consent,
   #back-to-top {
     display: none;
   }
@@ -1211,7 +1210,6 @@ textarea:user-invalid ~ .field-error {
   .section-bg-4,
   .section-bg-5,
   [style*='cosmic-pulse'],
-  #cookie-accept,
   .hdr-bg-orb,
   .hero-bg-image,
   .floating-particles,
