@@ -4,7 +4,7 @@
   "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && npm run postbuild:sw",
+    "build": "astro build && npm run postbuild:sw && node scripts/csp-hashes.mjs",
     "postbuild:sw": "node -e \"const fs=require('fs');const f='dist/sw.js';if(fs.existsSync(f)){const id=new Date().toISOString().replace(/[-:T]/g,'').slice(0,12);fs.writeFileSync(f,fs.readFileSync(f,'utf8').replace('__BUILD_ID__',id));console.log('[postbuild] sw.js stamped with id',id);}\"",
     "preview": "astro preview",
     "astro": "astro",
