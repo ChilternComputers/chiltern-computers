@@ -32,6 +32,7 @@ extras: Collection and drop-off service available across all service areas
 - Computer upgrades (SSD, RAM, GPU): https://chilterncomputers.net/services/computer-upgrades-romford/
 - Windows installation and upgrades: https://chilterncomputers.net/services/windows-installation-romford/
 - Network and WiFi support: https://chilterncomputers.net/services/network-wifi-romford/
+- IT support for small businesses and home offices (Romford, Brentwood, Havering): https://chilterncomputers.net/services/it-support-romford/
 - Custom gaming PC builds: https://chilterncomputers.net/services/custom-pcs/
 - New and refurbished computers: https://chilterncomputers.net/services/new-used/
 - Web design for small businesses: https://chilterncomputers.net/services/web-design/

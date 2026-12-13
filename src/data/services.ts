@@ -1028,6 +1028,131 @@ export const servicePages: Record<string, ServicePageData> = {
     areasTitle: 'WIFI & NETWORK SUPPORT ACROSS HAVERING & ESSEX',
   },
 
+  'it-support-romford': {
+    slug: 'it-support-romford',
+    seo: {
+      title: 'IT Support Romford - Small Business & Home Office',
+      description: 'Local IT support in Romford for small businesses and home offices. On-site visits, PCs, networks, printers, backups. £20 diagnostic. Call 07971 331814.',
+      keywords: 'it support romford, it support brentwood, small business it support romford, it support havering, business computer support romford, office network setup romford, it support harold hill, home office it support essex',
+      publishedTime: '2026-12-13',
+      modifiedTime: '2026-12-13',
+      breadcrumbs: [
+        { name: 'Home', url: '/' },
+        { name: 'Repairs & Services', url: '/services/repairs/' },
+        { name: 'IT Support Romford', url: '/services/it-support-romford/' },
+      ],
+    },
+    heroTitle: 'IT SUPPORT ROMFORD',
+    heroDescription: "IT support for small businesses, shops, offices and home workers across Romford, Brentwood and Havering. One local engineer, since 2007 — no call centre, no ticket queue. I come to you, fix the problem, and set things up so it doesn't come back.",
+    heroBadgeIcon: 'desktop',
+    heroBadgeText: 'SMALL BUSINESS & HOME OFFICE IT',
+    servicesTitle: 'WHAT I LOOK AFTER',
+    services: [
+      {
+        iconName: 'desktop',
+        title: 'PCS & LAPTOPS',
+        description: 'Repairs, upgrades and clean Windows installs for every machine in the office — diagnosed properly, with parts quoted before anything is fitted.',
+        color: 'cyan',
+      },
+      {
+        iconName: 'wifi',
+        title: 'OFFICE NETWORKS & WIFI',
+        description: 'Router setup, reliable WiFi for staff, separate guest WiFi for customers, and fixing the dropouts that stop everyone working.',
+        color: 'green',
+      },
+      {
+        iconName: 'tools',
+        title: 'PRINTERS & SHARED FILES',
+        description: 'Shared printers and scanners that work from every desk, and file sharing set up so the team can find what they need.',
+        color: 'orange',
+      },
+      {
+        iconName: 'database',
+        title: 'BACKUPS & DATA RECOVERY',
+        description: 'Automatic backups — to a NAS drive or the cloud — so a dead drive is an inconvenience, not a disaster. And data recovery when it has already happened.',
+        color: 'purple',
+      },
+      {
+        iconName: 'shield',
+        title: 'VIRUS REMOVAL & SECURITY',
+        description: 'Malware cleaned out, network secured with proper passwords and encryption, and guest access kept apart from your business machines.',
+        color: 'cyan',
+      },
+      {
+        iconName: 'laptop',
+        title: 'NEW & REFURBISHED KIT',
+        description: 'New and quality refurbished computers supplied, set up and connected to your network, with your old data moved across.',
+        color: 'orange',
+      },
+    ],
+    processTitle: 'HOW IT WORKS',
+    processSteps: [
+      {
+        title: 'CALL OR WHATSAPP',
+        description: "Ring 07971 331814 and describe the problem in your own words. You get me, the engineer — not a call centre. Open 7 days, 9AM-9PM.",
+      },
+      {
+        title: 'ON-SITE OR DROP-OFF',
+        description: 'For network and office problems I come to you. Single machines can be dropped in at my Harold Hill workshop or collected.',
+      },
+      {
+        title: 'DIAGNOSE, THEN QUOTE',
+        description: '£20 diagnostic, waived if you go ahead with the repair. You get a clear price before any work is done. No fix, no fee.',
+      },
+      {
+        title: 'FIXED AND HANDED BACK',
+        description: "Most repairs are done within 24-48 hours, with same-day service available for urgent problems. I explain what was wrong in plain English and what I've done to stop it happening again.",
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do you provide IT support for small businesses in Romford?',
+        answer: 'Yes. I support small businesses, shops, offices and home workers across Romford, Harold Hill, Hornchurch, Upminster, Brentwood and the rest of Havering and Essex — PC and laptop repairs, office networks and WiFi, printers, backups, virus removal and new equipment.',
+      },
+      {
+        question: 'Can you come to our office?',
+        answer: "Yes. I provide on-site support for businesses across Romford, Brentwood and the surrounding areas, including network setup, virus removal and computer maintenance at your premises. Ring 07971 331814 and I'll tell you how soon I can get there.",
+      },
+      {
+        question: 'Do I need a monthly IT contract?',
+        answer: "No. You pay for the work you need, when you need it — no contract to sign. Every job starts with a £20 diagnostic, which is waived if you go ahead with the repair.",
+      },
+      {
+        question: 'Do you cover Brentwood?',
+        answer: "Yes. Brentwood, Shenfield, Hutton, Pilgrims Hatch and Warley are all covered, as well as Romford and the whole of Havering. I'm based in Harold Hill, a short drive away.",
+      },
+      {
+        question: 'What does business IT support cost?',
+        answer: "It depends on the job, and you get a price before any work starts. As an example, a local accountancy firm's network failure — replacing the router, setting up separate guest WiFi and automatic backups, and getting three workstations back online the same day — cost £80 plus the router. See my pricing page for individual repairs.",
+      },
+    ],
+    relatedServices: [
+      {
+        iconName: 'wifi',
+        title: 'Network & WiFi',
+        description: 'Router setup, dead spots, dropouts and network security for homes and offices.',
+        url: '/services/network-wifi-romford/',
+        color: 'cyan',
+      },
+      {
+        iconName: 'database',
+        title: 'Data Recovery',
+        description: 'Lost files from failed drives, deleted folders and corrupted storage.',
+        url: '/services/data-recovery-havering/',
+        color: 'green',
+      },
+      {
+        iconName: 'globe',
+        title: 'Web Design',
+        description: 'Fast, modern websites for small businesses, built and looked after locally.',
+        url: '/services/web-design/',
+        color: 'orange',
+      },
+    ],
+    ctaTitle: 'IT PROBLEMS AT WORK?',
+    ctaDescription: 'One call to a local engineer. Open 7 days, 9AM-9PM. £20 diagnostic — waived with repair.',
+    areasTitle: 'IT SUPPORT ACROSS ROMFORD, BRENTWOOD & HAVERING',
+  },
   'computer-upgrades-romford': {
     slug: 'computer-upgrades-romford',
     seo: {

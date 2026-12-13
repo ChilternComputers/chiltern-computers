@@ -26,6 +26,7 @@ export const GET: APIRoute = async () => {
     { url: '/services/mac-repair-romford/', priority: 0.9, changefreq: 'monthly', lastmod: lastUpdated },
     { url: '/services/gaming-pc-repair-romford/', priority: 0.9, changefreq: 'monthly', lastmod: lastUpdated },
     { url: '/services/network-wifi-romford/', priority: 0.9, changefreq: 'monthly', lastmod: lastUpdated },
+    { url: '/services/it-support-romford/', priority: 0.9, changefreq: 'monthly', lastmod: '2026-12-13' },
     { url: '/services/windows-installation-romford/', priority: 0.9, changefreq: 'monthly', lastmod: lastUpdated },
     { url: '/services/computer-repair-ilford/', priority: 0.9, changefreq: 'monthly', lastmod: '2026-06-11' },
 
