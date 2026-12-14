@@ -1048,7 +1048,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'laptop',
         title: 'NEW & REFURBISHED KIT',
-        description: 'New and quality refurbished computers supplied, set up and connected to your network. Moving your old files across is from £30.',
+        description: 'New and quality refurbished computers supplied, set up and connected to your network. Moving your old files across is priced per job, depending on how much data there is.',
         color: 'orange',
       },
     ],
