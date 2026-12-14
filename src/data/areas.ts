@@ -1290,7 +1290,7 @@ export const otherPlacesCovered: string[] = allAreas.filter((a) => !areaPageSlug
 
 // Helper function to get area by slug
 // Only these towns have a page of their own; the rest are entries on /areas/.
-export const fullAreaPageSlugs = ['harold-hill', 'romford'];
+export const fullAreaPageSlugs = ['harold-hill', 'romford', 'hornchurch', 'dagenham'];
 export function areaHref(slug: string): string {
   return fullAreaPageSlugs.includes(slug) ? `/areas/${slug}/` : `/areas/#${slug}`;
 }

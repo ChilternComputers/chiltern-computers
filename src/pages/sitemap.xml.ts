@@ -43,6 +43,8 @@ export const GET: APIRoute = async () => {
     { url: '/areas/', priority: 0.8, changefreq: 'monthly', lastmod: lastUpdated },
     { url: '/areas/harold-hill/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
     { url: '/areas/romford/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
+    { url: '/areas/hornchurch/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
+    { url: '/areas/dagenham/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
 
     // Blog pages (16)
     { url: '/blog/', priority: 0.8, changefreq: 'weekly', lastmod: '2026-06-11' },
