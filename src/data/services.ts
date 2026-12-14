@@ -533,7 +533,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'data-recovery-havering': {
     slug: 'data-recovery-havering',
     seo: {
-      title: 'Data Recovery Havering - File Recovery Service',
+      title: 'Data Recovery Havering - From £30',
       description: 'Data recovery in Havering. Recover files from failed hard drives, SSDs & USB drives. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'data recovery havering, hard drive recovery romford, ssd data recovery havering, file recovery havering, data recovery near me, recover deleted files havering, hard drive repair romford, data recovery essex, lost files recovery, failed hard drive recovery',
       publishedTime: '2025-01-15',
@@ -748,7 +748,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'gaming-pc-repair-romford': {
     slug: 'gaming-pc-repair-romford',
     seo: {
-      title: 'Gaming PC Repair Romford - £20 Diagnostic',
+      title: 'Gaming PC Repair Romford - Open 7 Days',
       description: 'Gaming PC repair in Romford. GPU failures, overheating, crashes & PSU issues fixed. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'gaming pc repair romford, gpu repair romford, gaming computer fix romford, overheating gaming pc romford, gaming pc crashing romford, graphics card repair romford, gaming pc not turning on romford, pc gaming repair near me',
       publishedTime: '2026-03-08',
@@ -1117,7 +1117,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'computer-upgrades-romford': {
     slug: 'computer-upgrades-romford',
     seo: {
-      title: 'Computer Upgrades Romford - SSD & RAM Upgrades',
+      title: 'Computer Upgrades Romford - SSD & RAM',
       description: 'Computer upgrade service in Romford. SSD upgrades, RAM upgrades, GPU replacements & full rebuilds. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'ssd upgrade romford, pc upgrade romford, computer upgrade service romford, slow computer fix romford, ram upgrade romford, gpu upgrade romford, computer speed upgrade romford, hard drive to ssd romford',
       publishedTime: '2026-03-08',
@@ -1239,7 +1239,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'windows-installation-romford': {
     slug: 'windows-installation-romford',
     seo: {
-      title: 'Windows Installation Romford - £20 Diagnostic',
+      title: 'Windows Installation Romford - From £40',
       description: 'Windows installation in Romford. Fresh installs, upgrades to Windows 11, driver setup. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'windows install romford, windows reinstall romford, windows 11 upgrade romford, fresh windows install romford, windows setup romford, format and reinstall romford, windows not working romford, clean install windows romford',
       publishedTime: '2026-03-08',
