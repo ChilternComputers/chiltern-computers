@@ -379,7 +379,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Do you repair MacBooks in Dagenham?',
-        answer: 'I repair all Apple MacBooks including MacBook Air and MacBook Pro models. Common repairs include keyboard repair and SSD upgrades. I don't replace Mac batteries or screens.',
+        answer: 'I repair all Apple MacBooks including MacBook Air and MacBook Pro models. Common repairs include keyboard repair and SSD upgrades. I do not replace Mac batteries or screens.',
       },
       {
         question: "Can you fix a laptop that won't turn on?",
