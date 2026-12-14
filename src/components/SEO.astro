@@ -229,78 +229,6 @@ const websiteSchema = {
   },
 };
 
-// Additional FAQ Schema for high-traffic question keywords
-const faqSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: [
-    {
-      '@type': 'Question',
-      name: 'What computer repair services do you offer in Harold Hill?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'I offer comprehensive computer repair services including PC repair, laptop repair, virus removal, data recovery, screen repair, hard drive replacement, and computer troubleshooting for residents and businesses in Harold Hill, Romford, and Havering.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'How quickly can you repair my computer?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Most repairs are ready the next working day or within 2-3 days, including virus removal, hardware failures, and software issues. Parts are ordered in for each job, and a part that has to come from abroad can take a few weeks.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: "Can you fix a computer that won't start?",
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: "Absolutely! I specialise in diagnosing and repairing computers that won't start, including power supply issues, motherboard problems, hard drive failures, and software corruption. My diagnostic service will identify the exact cause.",
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Do you offer on-site computer repair services?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'On-site visits are limited to site surveys and WiFi or network problems. For everything else, bring your computer to my Harold Hill workshop.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'How much does computer repair cost?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Computer repair costs vary depending on the issue. I charge £20 for a full diagnostic, usually completed within an hour. If you go ahead with the repair, the diagnostic fee is waived. Software repairs start from £30, and hardware repairs are from £50 plus parts. If I can\'t fix it, you don\'t pay for the repair — only the £20 diagnostic. If it\'s obviously beyond repair when you bring it in, there\'s no charge at all.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'How long does computer repair take?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Most computer repairs are ready the next working day or within 2-3 days. Parts are ordered in for each job, and a part that has to come from abroad can take a few weeks.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Do you offer a warranty on computer repairs?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: "Parts I fit are covered by the manufacturer's warranty.",
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'What laptop brands do you repair?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'I repair all major laptop brands including Dell, HP, Lenovo, Asus, Acer, Toshiba, Samsung, Microsoft Surface, and Apple MacBooks. I also repair custom-built PCs and gaming computers. No matter the brand, I can help.',
-      },
-    },
-  ],
-};
-
 // Standalone Service Schemas for individual service visibility
 const serviceSchemas = [
   {
@@ -426,7 +354,6 @@ const homepageGraph = Astro.url.pathname === '/'
         stripContext(localBusinessSchema),
         stripContext(organizationSchema),
         stripContext(websiteSchema),
-        stripContext(faqSchema),
         ...serviceSchemas.map(stripContext),
       ],
     })
