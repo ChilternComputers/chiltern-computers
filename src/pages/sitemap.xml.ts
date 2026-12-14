@@ -18,7 +18,6 @@ export const GET: APIRoute = async () => {
     { url: '/services/web-design/', priority: 0.9, changefreq: 'monthly', lastmod: '2026-05-13' },
     { url: '/portfolio-report/', priority: 0.7, changefreq: 'monthly', lastmod: '2026-05-13' },
     { url: '/services/data-recovery-havering/', priority: 0.9, changefreq: 'monthly', lastmod: lastUpdated },
-    { url: '/services/laptop-repair-dagenham/', priority: 0.9, changefreq: 'monthly', lastmod: lastUpdated },
     { url: '/services/virus-removal-romford/', priority: 0.9, changefreq: 'monthly', lastmod: lastUpdated },
     { url: '/services/laptop-repair-romford/', priority: 0.9, changefreq: 'monthly', lastmod: lastUpdated },
     { url: '/services/pc-repair-romford/', priority: 0.9, changefreq: 'monthly', lastmod: lastUpdated },

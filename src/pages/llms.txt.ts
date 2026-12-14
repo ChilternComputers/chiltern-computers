@@ -25,7 +25,6 @@ extras: Customers drop off at the Harold Hill workshop (38 Hilldene Avenue, RM3 
 ## Services Offered
 - [PC and desktop repair](https://chilterncomputers.net/services/pc-repair-romford/)
 - [Laptop repair (Romford)](https://chilterncomputers.net/services/laptop-repair-romford/)
-- [Laptop repair (Dagenham)](https://chilterncomputers.net/services/laptop-repair-dagenham/)
 - [Computer repair (Ilford)](https://chilterncomputers.net/services/computer-repair-ilford/)
 - [Virus and malware removal](https://chilterncomputers.net/services/virus-removal-romford/)
 - [Data recovery](https://chilterncomputers.net/services/data-recovery-havering/)

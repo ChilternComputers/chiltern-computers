@@ -11,6 +11,10 @@ interface Props {
 
 const { area } = Astro.props;
 
+// Only the home base and Romford get the full template; other towns get the short version
+// (distance, drop-off details, their own FAQs and links) so the pages aren't near-duplicates.
+const fullPage = ['harold-hill', 'romford'].includes(area.slug);
+
 // Internal-linking: resolve this area's `nearby` names to real area pages
 // (names that don't match a page are simply skipped).
 const nearbyAreas = area.nearby
@@ -101,6 +105,7 @@ const areaServiceSchema = {
   </section>
 
   <!-- Services Grid -->
+  {fullPage && (
   <section class="section-bg section-pad">
     <div class="container">
       <h2
@@ -179,6 +184,7 @@ const areaServiceSchema = {
       </div>
     </div>
   </section>
+  )}
 
   <!-- Area-Specific Content -->
   <section class="section-bg section-pad">
@@ -230,6 +236,7 @@ const areaServiceSchema = {
   </section>
 
   <!-- Why Choose Me -->
+  {fullPage && (
   <section class="section-bg section-pad">
     <div class="container">
       <div class="cosmic-card" style="padding: 40px;">
@@ -300,6 +307,7 @@ const areaServiceSchema = {
       </div>
     </div>
   </section>
+  )}
 
   <!-- FAQ Section -->
   <section class="section-bg section-pad">
@@ -377,7 +385,7 @@ const areaServiceSchema = {
             <Icon name="shield" size={16} class="icon-inline" /> Virus Removal
           </h3>
           <p class="alien-font card-desc">
-            Virus, malware, and ransomware removal for {area.name} residents.
+            Virus and malware removal for {area.name} residents.
           </p>
         </a>
         <a

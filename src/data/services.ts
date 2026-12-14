@@ -422,7 +422,7 @@ export const servicePages: Record<string, ServicePageData> = {
     slug: 'virus-removal-romford',
     seo: {
       title: 'Virus Removal Romford - No Fix, No Fee',
-      description: 'Virus removal in Romford. Malware, spyware & ransomware cleanup. £20 diagnostic — waived with repair. Call 07971 331814.',
+      description: 'Virus removal in Romford. Malware & spyware cleanup. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'virus removal romford, malware removal romford, spyware removal romford, ransomware removal romford, computer virus romford, virus removal near me, fast virus removal, computer virus repair romford, virus cleanup romford, malware scan romford',
       publishedTime: '2025-01-15',
       modifiedTime: '2026-03-08',
@@ -433,7 +433,7 @@ export const servicePages: Record<string, ServicePageData> = {
       ],
     },
     heroTitle: 'VIRUS REMOVAL ROMFORD',
-    heroDescription: 'Professional virus and malware removal for Romford residents and businesses. I remove malware including viruses, spyware, ransomware, and adware. Most jobs are ready the next working day or within 2-3 days.',
+    heroDescription: 'Professional virus and malware removal for Romford residents and businesses. I remove malware including viruses, spyware, and adware. Most jobs are ready the next working day or within 2-3 days.',
     heroBadgeIcon: 'virus',
     heroBadgeText: 'VIRUS REMOVAL',
     servicesTitle: 'SIGNS YOUR ROMFORD COMPUTER HAS A VIRUS',
@@ -498,10 +498,6 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         question: 'How much does virus removal cost in Romford?',
         answer: 'My virus removal service starts from just £40. This includes full malware scan, removal of all infections, system cleanup, and basic security setup. £20 diagnostic check — waived if you go ahead with the repair. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
-      },
-      {
-        question: 'Can you remove ransomware and recover my files?',
-        answer: "Yes, I specialise in ransomware removal. File recovery depends on the type of ransomware, and I'll always give you an honest assessment of what's possible.",
       },
       {
         question: 'How long does virus removal take?',
@@ -590,12 +586,6 @@ export const servicePages: Record<string, ServicePageData> = {
         description: 'Recover photos, contacts, and files from damaged or broken phones and tablets. Android and iOS devices.',
         color: 'purple',
       },
-      {
-        iconName: 'wifi',
-        title: 'RAID & NAS RECOVERY',
-        description: 'Multi-drive RAID arrays and NAS devices. I recover data from degraded, failed, or corrupted RAID configurations.',
-        color: 'cyan',
-      },
     ],
     processTitle: 'COMMON DATA LOSS SCENARIOS I HANDLE',
     processSteps: [
@@ -610,10 +600,6 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         title: 'WATER DAMAGE',
         description: 'Liquid spill on your laptop? I can attempt data recovery from water-damaged storage devices.',
-      },
-      {
-        title: 'RANSOMWARE',
-        description: 'Files encrypted by ransomware? I may be able to help recover your data depending on the variant.',
       },
     ],
     faqs: [
@@ -648,13 +634,6 @@ export const servicePages: Record<string, ServicePageData> = {
         description: 'SSD upgrades with full data cloning. Keep everything, just make it faster.',
         url: '/services/computer-upgrades-romford/',
         color: 'green',
-      },
-      {
-        iconName: 'laptop',
-        title: 'Laptop Repair Dagenham',
-        description: 'Professional laptop repairs in Dagenham including screen, keyboard, and hardware fixes.',
-        url: '/services/laptop-repair-dagenham/',
-        color: 'orange',
       },
     ],
     ctaTitle: 'LOST IMPORTANT DATA IN HAVERING?',
@@ -952,8 +931,8 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         iconName: 'home',
-        title: 'SMART HOME & IOT SETUP',
-        description: 'Connect smart devices, printers, CCTV, and streaming boxes to your network. I ensure everything works together reliably.',
+        title: 'PRINTERS & DEVICES',
+        description: 'Connect printers, smart TVs, and streaming boxes to your network. I ensure everything works together reliably.',
         color: 'orange',
       },
     ],
@@ -969,7 +948,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: 'DEVICE CONNECTIVITY',
-        description: "Printers, smart TVs, smart home devices, and other gadgets not connecting? I'll get everything talking to your network.",
+        description: "Printers, smart TVs, and other gadgets not connecting? I'll get everything talking to your network.",
       },
       {
         title: 'NETWORK SECURITY',
@@ -1063,7 +1042,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'database',
         title: 'BACKUPS & DATA RECOVERY',
-        description: 'Automatic backups — to a NAS drive or the cloud — so a dead drive is an inconvenience, not a disaster. And data recovery when it has already happened.',
+        description: 'Automatic backups, so a dead drive is an inconvenience, not a disaster. And data recovery when it has already happened.',
         color: 'purple',
       },
       {
@@ -1426,7 +1405,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'shield',
         title: 'VIRUS & MALWARE REMOVAL',
-        description: 'Pop-ups, browser hijackers, ransomware, and slow infected systems. Complete cleanup plus protection to help guard against future infections.',
+        description: 'Pop-ups, browser hijackers, and slow infected systems. Complete cleanup plus protection to help guard against future infections.',
         color: 'orange',
       },
       {
@@ -1486,13 +1465,6 @@ export const servicePages: Record<string, ServicePageData> = {
       },
     ],
     relatedServices: [
-      {
-        iconName: 'laptop',
-        title: 'Laptop Repair Dagenham',
-        description: 'Laptop repairs for neighbouring Dagenham and Barking — screens, keyboards, batteries, and more.',
-        url: '/services/laptop-repair-dagenham/',
-        color: 'cyan',
-      },
       {
         iconName: 'shield',
         title: 'Virus Removal',

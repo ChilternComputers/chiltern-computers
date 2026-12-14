@@ -86,7 +86,6 @@ const POSTS = {
 export const serviceGuides: Record<string, GuideLink[]> = {
   '/services/pc-repair-romford/': [POSTS.cost, POSTS.worthRepairing, POSTS.choosingShop],
   '/services/laptop-repair-romford/': [POSTS.laptopSigns, POSTS.ssdUpgrade, POSTS.cost],
-  '/services/laptop-repair-dagenham/': [POSTS.laptopSigns, POSTS.ssdUpgrade, POSTS.worthRepairing],
   '/services/virus-removal-romford/': [POSTS.cleaner, POSTS.cost, POSTS.choosingShop],
   '/services/data-recovery-havering/': [POSTS.worthRepairing, POSTS.ssdUpgrade, POSTS.cost],
   '/services/mac-repair-romford/': [POSTS.macBootcamp, POSTS.cost, POSTS.worthRepairing],
