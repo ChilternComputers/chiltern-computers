@@ -43,18 +43,6 @@ export const GET: APIRoute = async () => {
     { url: '/areas/', priority: 0.8, changefreq: 'monthly', lastmod: lastUpdated },
     { url: '/areas/harold-hill/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
     { url: '/areas/romford/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
-    { url: '/areas/hornchurch/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
-    { url: '/areas/upminster/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
-    { url: '/areas/dagenham/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
-    { url: '/areas/harold-wood/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
-    { url: '/areas/collier-row/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
-    { url: '/areas/gidea-park/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
-    { url: '/areas/brentwood/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
-    { url: '/areas/rainham/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
-    { url: '/areas/elm-park/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
-    { url: '/areas/chadwell-heath/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
-    { url: '/areas/hainault/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
-    { url: '/areas/havering-atte-bower/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
 
     // Blog pages (16)
     { url: '/blog/', priority: 0.8, changefreq: 'weekly', lastmod: '2026-06-11' },

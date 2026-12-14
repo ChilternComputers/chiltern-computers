@@ -1289,6 +1289,12 @@ export const areas: AreaData[] = allAreas.filter((a) => areaPageSlugs.includes(a
 export const otherPlacesCovered: string[] = allAreas.filter((a) => !areaPageSlugs.includes(a.slug)).map((a) => a.name);
 
 // Helper function to get area by slug
+// Only these towns have a page of their own; the rest are entries on /areas/.
+export const fullAreaPageSlugs = ['harold-hill', 'romford'];
+export function areaHref(slug: string): string {
+  return fullAreaPageSlugs.includes(slug) ? `/areas/${slug}/` : `/areas/#${slug}`;
+}
+
 export function getAreaBySlug(slug: string): AreaData | undefined {
   return areas.find((area) => area.slug === slug);
 }

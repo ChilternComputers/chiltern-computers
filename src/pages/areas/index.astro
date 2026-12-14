@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import Icon from '../../components/Icon.astro';
-import { areaPageSlugs, otherPlacesCovered } from '../../data/areas';
+import { areaPageSlugs, fullAreaPageSlugs, otherPlacesCovered } from '../../data/areas';
 
 const allListed = [
   {
@@ -271,7 +271,9 @@ const allListed = [
     description: 'Village near Brentwood and Shenfield',
   },
 ];
-const areas = allListed.filter((a) => areaPageSlugs.includes(a.slug));
+const areas = allListed
+  .filter((a) => areaPageSlugs.includes(a.slug))
+  .map((a) => ({ ...a, full: fullAreaPageSlugs.includes(a.slug) }));
 ---
 
 <Layout
@@ -487,11 +489,14 @@ const areas = allListed.filter((a) => areaPageSlugs.includes(a.slug));
       <div class="container">
         <div class="areas-grid">
           {
-            areas.map((area) => (
-              <a
-                href={`/areas/${area.slug}/`}
+            areas.map((area) => {
+              const Card = area.full ? 'a' : 'div';
+              return (
+              <Card
+                id={area.slug}
+                href={area.full ? `/areas/${area.slug}/` : undefined}
                 class={`cosmic-card ${area.primary ? 'primary' : ''}`}
-                style="padding: 28px;"
+                style="padding: 28px; scroll-margin-top: 120px;"
               >
                 <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
                   {area.primary ? <Icon name="home" size={28} /> : <Icon name="map-pin" size={28} />}
@@ -503,7 +508,7 @@ const areas = allListed.filter((a) => areaPageSlugs.includes(a.slug));
                       {area.name}
                     </h2>
                     <span class="tech-font" style="color: var(--comet-silver); font-size: 12px;">
-                      {area.distance} from base
+                      {area.primary ? 'My workshop is here' : `About ${area.distance} by road`}
                     </span>
                   </div>
                 </div>
@@ -513,17 +518,22 @@ const areas = allListed.filter((a) => areaPageSlugs.includes(a.slug));
                 >
                   {area.description}
                 </p>
-                <div style="display: flex; align-items: center; gap: 8px; color: var(--aurora-green); font-size: 13px; font-weight: 600;">
-                  <span>View Services</span>
-                  <span>→</span>
-                </div>
+                {area.full ? (
+                  <div style="display: flex; align-items: center; gap: 8px; color: var(--aurora-green); font-size: 13px; font-weight: 600;">
+                    <span>More about {area.name}</span>
+                    <span>→</span>
+                  </div>
+                ) : (
+                  <div style="color: var(--comet-silver); font-size: 13px;">Contact me first, then drop off at my Harold Hill workshop.</div>
+                )}
                 {area.primary && (
                   <div style="position: absolute; top: 12px; right: 12px; background: var(--aurora-green); color: var(--deep-space); padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: 700;">
                     HQ
                   </div>
                 )}
-              </a>
-            ))
+              </Card>
+              );
+            })
           }
         </div>
         <div style="max-width: 900px; margin: 40px auto 0; text-align: center;">

@@ -1,7 +1,7 @@
 ---
 // AreaPage.astro - Reusable template for area service pages
 import type { AreaData } from '../data/areas';
-import { areas } from '../data/areas';
+import { areas, areaHref } from '../data/areas';
 import { siteConfig } from '../config';
 import Icon from './Icon.astro';
 
@@ -475,7 +475,7 @@ const areaServiceSchema = {
         </p>
         <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 800px; margin: 0 auto;">
           {nearbyAreas.map((n) => (
-            <a href={`/areas/${n.slug}/`} class="nearby-tag alien-font">
+            <a href={areaHref(n.slug)} class="nearby-tag alien-font">
               Computer Repair {n.name}
             </a>
           ))}
