@@ -877,7 +877,7 @@ export const servicePages: Record<string, ServicePageData> = {
     slug: 'network-wifi-romford',
     seo: {
       title: 'WiFi & Network Repair Romford',
-      description: 'WiFi and network repair in Romford. Dead spots, slow speeds, dropouts & router setup. Quoted after a site survey. Call 07971 331814.',
+      description: 'WiFi and network repair in Romford. Dead spots, slow speeds, dropouts & router setup. On-site visit £50 plus parts. Call 07971 331814.',
       keywords: 'wifi repair romford, network setup romford, wifi problems romford, internet not working romford, router setup romford, slow wifi romford, wifi dead spots romford, network troubleshooting romford',
       publishedTime: '2026-03-08',
       modifiedTime: '2026-03-08',
@@ -964,7 +964,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'How much does WiFi troubleshooting cost?',
-        answer: "WiFi and network problems are quoted after a site survey. I'm open 7 days, 9AM-9PM, and serve all of Romford.",
+        answer: "An on-site WiFi or network visit is £50 plus parts. I'm open 7 days, 9AM-9PM, and serve all of Romford.",
       },
     ],
     relatedServices: [
@@ -991,7 +991,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
     ],
     ctaTitle: 'WIFI PROBLEMS IN ROMFORD?',
-    ctaDescription: "I'll get you connected. Open 7 days, 9AM-9PM. Quoted after a site survey.",
+    ctaDescription: "I'll get you connected. Open 7 days, 9AM-9PM. On-site visit £50 plus parts.",
     areasTitle: 'WIFI & NETWORK SUPPORT ACROSS HAVERING & ESSEX',
   },
 
