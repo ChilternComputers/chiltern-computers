@@ -40,7 +40,7 @@ const allAreas: AreaData[] = [
           "Yes. Harold Hill is my home base, and I've been repairing computers for residents and businesses here since 2007. All the work is done at the Hilldene Avenue workshop.",
       },
     ],
-    localContent: "As my home base, Harold Hill is where it all started. I'm at 38 Hilldene Avenue — just a short walk from Hilldene Shopping Centre and Harold Hill Library. I'm open 7 days a week, 9AM to 9PM, so you can drop off or collect in the evening after work. If you're on the Dagnam Park estate or near Gallows Corner, I'm under 5 minutes away by car. I know Harold Hill inside out — I've been repairing computers for residents and businesses here since 2007.",
+    localContent: "As my home base, Harold Hill is where it all started. I'm at 38 Hilldene Avenue — just a short walk from Hilldene Shopping Centre and Harold Hill Library. I'm open 7 days a week, 9AM to 9PM, so you can drop off or collect in the evening after work. If you're on the Dagnam Park estate or near Gallows Corner, I'm a short drive away. I know Harold Hill inside out — I've been repairing computers for residents and businesses here since 2007.",
   },
   {
     slug: 'romford',

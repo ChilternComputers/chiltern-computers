@@ -55,7 +55,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'pc-repair-romford': {
     slug: 'pc-repair-romford',
     seo: {
-      title: 'PC Repair Romford - No Fix, No Fee',
+      title: 'PC Repair Romford - £20 Diagnostic',
       description: 'PC repair in Romford. Blue screens, startup failures, hardware faults & overheating fixed. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'pc repair romford, computer repair romford, motherboard repair romford, desktop repair romford, pc not turning on romford, blue screen fix romford, computer not starting romford, pc repair near me',
       publishedTime: '2026-03-08',
@@ -177,7 +177,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'laptop-repair-romford': {
     slug: 'laptop-repair-romford',
     seo: {
-      title: 'Laptop Repair Romford - No Fix, No Fee',
+      title: 'Laptop Repair Romford - £20 Diagnostic',
       description: 'Laptop repair in Romford. Screen, keyboard & battery replacement. Overheating fixes. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'laptop repair romford, laptop screen repair romford, fix slow laptop romford, overheating laptop repair romford, laptop keyboard repair romford, laptop battery replacement romford, laptop not charging romford, broken laptop screen romford',
       publishedTime: '2026-03-08',
@@ -299,7 +299,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'laptop-repair-dagenham': {
     slug: 'laptop-repair-dagenham',
     seo: {
-      title: 'Laptop Repair Dagenham - No Fix, No Fee',
+      title: 'Laptop Repair Dagenham - £20 Diagnostic',
       description: 'Laptop repair in Dagenham. Screen, keyboard & battery replacement. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'laptop repair dagenham, laptop screen repair dagenham, laptop keyboard repair dagenham, laptop battery replacement dagenham, laptop repair near me, laptop screen replacement dagenham, broken laptop screen dagenham, laptop not charging dagenham, laptop repair barking dagenham',
       publishedTime: '2025-01-15',
@@ -421,7 +421,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'virus-removal-romford': {
     slug: 'virus-removal-romford',
     seo: {
-      title: 'Virus Removal Romford - No Fix, No Fee',
+      title: 'Virus Removal Romford - £20 Diagnostic',
       description: 'Virus removal in Romford. Malware & spyware cleanup. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'virus removal romford, malware removal romford, spyware removal romford, ransomware removal romford, computer virus romford, virus removal near me, fast virus removal, computer virus repair romford, virus cleanup romford, malware scan romford',
       publishedTime: '2025-01-15',
@@ -638,7 +638,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'mac-repair-romford': {
     slug: 'mac-repair-romford',
     seo: {
-      title: 'Mac Repair Romford - No Fix, No Fee',
+      title: 'Mac Repair Romford - £20 Diagnostic',
       description: 'Mac repair in Romford. MacBook, iMac & Mac Mini repairs. SSD upgrades, battery fixes. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'mac repair romford, macbook repair romford, apple repair romford, imac repair romford, macbook battery replacement romford, mac running slow romford, apple computer repair near me',
       publishedTime: '2026-03-08',
@@ -670,7 +670,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'bolt',
         title: 'BATTERY REPLACEMENT',
-        description: 'MacBook battery swollen, not holding charge, or showing "Service Battery"? I replace batteries for all MacBook models.',
+        description: 'MacBook battery swollen, not holding charge, or showing "Service Battery"? I replace batteries for most MacBook models.',
         color: 'orange',
       },
       {
@@ -754,7 +754,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'gaming-pc-repair-romford': {
     slug: 'gaming-pc-repair-romford',
     seo: {
-      title: 'Gaming PC Repair Romford - No Fix, No Fee',
+      title: 'Gaming PC Repair Romford - £20 Diagnostic',
       description: 'Gaming PC repair in Romford. GPU failures, overheating, crashes & PSU issues fixed. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'gaming pc repair romford, gpu repair romford, gaming computer fix romford, overheating gaming pc romford, gaming pc crashing romford, graphics card repair romford, gaming pc not turning on romford, pc gaming repair near me',
       publishedTime: '2026-03-08',
@@ -842,7 +842,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Do you also build custom gaming PCs?',
-        answer: 'I build custom gaming PCs to any specification and budget. Check out my Custom Gaming PCs page for more details. I also offer upgrade services to improve your existing rig.',
+        answer: 'I build custom gaming PCs from around £600. Check out my Custom Gaming PCs page for more details. I also offer upgrade services to improve your existing rig.',
       },
     ],
     relatedServices: [
@@ -1036,7 +1036,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'database',
         title: 'BACKUPS & DATA RECOVERY',
-        description: 'Automatic backups, so a dead drive is an inconvenience, not a disaster. And data recovery when it has already happened.',
+        description: 'Backup and restore, so a dead drive is an inconvenience, not a disaster. And data recovery attempts when it has already happened.',
         color: 'purple',
       },
       {
@@ -1082,7 +1082,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Do I need a monthly IT contract?',
-        answer: "No. You pay for the work you need, when you need it — no contract to sign. Every job starts with a £20 diagnostic, which is waived if you go ahead with the repair.",
+        answer: "No. You pay for the work you need, when you need it — no contract to sign. Every repair starts with a £20 diagnostic, which is waived if you go ahead with the repair.",
       },
       {
         question: 'Do you cover Brentwood?',
@@ -1245,7 +1245,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'windows-installation-romford': {
     slug: 'windows-installation-romford',
     seo: {
-      title: 'Windows Installation Romford - No Fix, No Fee',
+      title: 'Windows Installation Romford - £20 Diagnostic',
       description: 'Windows installation in Romford. Fresh installs, upgrades to Windows 11, driver setup. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'windows install romford, windows reinstall romford, windows 11 upgrade romford, fresh windows install romford, windows setup romford, format and reinstall romford, windows not working romford, clean install windows romford',
       publishedTime: '2026-03-08',
@@ -1333,7 +1333,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'How long does a Windows installation take?',
-        answer: "A typical Windows installation takes 2-4 hours including driver setup and updates. Most are ready the next working day or within 2-3 days. I'm open 7 days, 9AM-9PM — drop off at my Harold Hill workshop.",
+        answer: "Most Windows installations are ready the next working day or within 2-3 days. I'm open 7 days, 9AM-9PM — drop off at my Harold Hill workshop.",
       },
     ],
     relatedServices: [
