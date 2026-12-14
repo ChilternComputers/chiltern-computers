@@ -47,36 +47,36 @@ const allAreas: AreaData[] = [
     name: 'Romford',
     region: 'Essex',
     postcode: 'RM1',
-    distance: '2 miles',
+    distance: '4 miles',
     landmarks: ['The Liberty Shopping Centre', 'Romford Market', 'Romford Station'],
     nearby: ['Harold Hill', 'Gidea Park', 'Collier Row', 'Hornchurch'],
     faqs: [
       {
         question: "Where is your nearest computer repair shop to Romford town centre?",
         answer:
-          "My workshop is in Harold Hill, about 2 miles from Romford town centre. Whether you're near The Liberty, Romford Market or Romford Station, you bring the computer to 38 Hilldene Avenue, RM3 8YP. Call, email or WhatsApp first.",
+          "My workshop is in Harold Hill, about 4 miles from Romford town centre. Whether you're near The Liberty, Romford Market or Romford Station, you bring the computer to 38 Hilldene Avenue, RM3 8YP. Call, email or WhatsApp first.",
       },
       {
         question: "Do you have a shop in Romford itself?",
         answer:
-          "No, there's no counter in Romford town centre. The repairs are done at my Harold Hill workshop, about 2 miles away, and drop-off and collection both happen there.",
+          "No, there's no counter in Romford town centre. The repairs are done at my Harold Hill workshop, about 4 miles away, and drop-off and collection both happen there.",
       },
     ],
-    localContent: "Romford town centre is just 2 miles from my Harold Hill workshop — a quick drive down the A12 or a short bus ride on the 174. You can drop off on the way to the station or during a shopping trip to The Liberty. Whether you're near Romford station, Queen's Hospital, or Raphael Park, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first.",
+    localContent: "Romford town centre is about 4 miles from my Harold Hill workshop — a drive down the A12 or a short bus ride on the 174. You can drop off on the way to the station or during a shopping trip to The Liberty. Whether you're near Romford station, Queen's Hospital, or Raphael Park, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first.",
   },
   {
     slug: 'harold-wood',
     name: 'Harold Wood',
     region: 'Romford',
     postcode: 'RM3',
-    distance: '1.5 miles',
+    distance: '2 miles',
     landmarks: ['Harold Wood Station', 'Harold Wood Park', 'Gubbins Lane'],
     nearby: ['Harold Hill', 'Romford', 'Gidea Park', 'Brentwood'],
     faqs: [
       {
         question: "How far is your workshop from Harold Wood?",
         answer:
-          "About 1.5 miles. Harold Wood shares the RM3 postcode area with Harold Hill, where my workshop is, so it's close whether you're by Harold Wood Station or Gubbins Lane.",
+          "About 2 miles. Harold Wood shares the RM3 postcode area with Harold Hill, where my workshop is, so it's close whether you're by Harold Wood Station or Gubbins Lane.",
       },
       {
         question: "Where do I drop my computer off if I live in Harold Wood?",
@@ -84,43 +84,43 @@ const allAreas: AreaData[] = [
           "At 38 Hilldene Avenue, Harold Hill, RM3 8YP. Get in touch first by phone, email or WhatsApp on 07971 331814 so I know to expect you, then bring it over. Collection is from the same address.",
       },
     ],
-    localContent: "Harold Wood is close by, about 1.5 miles from my workshop. If you're near Harold Wood station or Gubbins Lane, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first.",
+    localContent: "Harold Wood is close by, about 2 miles from my workshop. If you're near Harold Wood station or Gubbins Lane, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first.",
   },
   {
     slug: 'hornchurch',
     name: 'Hornchurch',
     region: 'Havering',
     postcode: 'RM11/RM12',
-    distance: '3 miles',
+    distance: '3.5 miles',
     landmarks: ['Hornchurch Country Park', 'Queens Theatre', 'High Street'],
     nearby: ['Upminster', 'Emerson Park', 'Elm Park', 'Romford'],
     faqs: [
       {
         question: "Do you cover Hornchurch for computer repairs?",
         answer:
-          "I do. I take in repairs from Hornchurch and the RM11 and RM12 postcodes, whether you're near the High Street, the Queens Theatre or Hornchurch Country Park. My workshop is in Harold Hill, about 3 miles to the north.",
+          "I do. I take in repairs from Hornchurch and the RM11 and RM12 postcodes, whether you're near the High Street, the Queens Theatre or Hornchurch Country Park. My workshop is in Harold Hill, about 3.5 miles to the north.",
       },
       {
         question: "How do I get a computer to you from Hornchurch?",
         answer:
-          "You bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP, about 3 miles from Hornchurch. I don't collect or deliver, so please call or WhatsApp 07971 331814, or email, before setting off.",
+          "You bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP, about 3.5 miles from Hornchurch. I don't collect or deliver, so please call or WhatsApp 07971 331814, or email, before setting off.",
       },
     ],
-    localContent: "Hornchurch is about 3 miles south of my workshop — a quick drive down Straight Road or the A124. I cover the areas around Hornchurch station, St Andrew's Church, Harrow Lodge Park, and the Queens Theatre. I offer IT support for Hornchurch businesses, and I build gaming PCs too.",
+    localContent: "Hornchurch is about 3.5 miles south of my workshop — a quick drive down Straight Road or the A124. I cover the areas around Hornchurch station, St Andrew's Church, Harrow Lodge Park, and the Queens Theatre. I offer IT support for Hornchurch businesses, and I build gaming PCs too.",
   },
   {
     slug: 'upminster',
     name: 'Upminster',
     region: 'Havering',
     postcode: 'RM14',
-    distance: '4 miles',
+    distance: '4.5 miles',
     landmarks: ['Upminster Windmill', 'Upminster Bridge Station', 'Upminster Park'],
     nearby: ['Cranham', 'Hornchurch', 'Rainham', 'Harold Wood'],
     faqs: [
       {
         question: "How far is your shop from Upminster?",
         answer:
-          "Roughly 4 miles. I'm in Harold Hill, so from Upminster Windmill, Upminster Park or anywhere else in RM14 it means a trip to 38 Hilldene Avenue, RM3 8YP.",
+          "Roughly 4.5 miles. I'm in Harold Hill, so from Upminster Windmill, Upminster Park or anywhere else in RM14 it means a trip to 38 Hilldene Avenue, RM3 8YP.",
       },
       {
         question: "Do you take in repairs from Upminster?",
@@ -134,36 +134,36 @@ const allAreas: AreaData[] = [
     name: 'Dagenham',
     region: 'East London',
     postcode: 'RM8/RM9/RM10',
-    distance: '5 miles',
+    distance: '7.5 miles',
     landmarks: ['Dagenham Heathway', 'Eastbrookend Country Park', 'Dagenham Dock'],
     nearby: ['Barking', 'Chadwell Heath', 'Rainham', 'Romford'],
     faqs: [
       {
         question: "Do you offer computer repair in Dagenham?",
         answer:
-          "Yes, for all three Dagenham postcodes: RM8, RM9 and RM10. The work is done at my Harold Hill workshop, about 5 miles from Dagenham, so you would need to bring the computer over to me.",
+          "Yes, for all three Dagenham postcodes: RM8, RM9 and RM10. The work is done at my Harold Hill workshop, about 7.5 miles from Dagenham, so you would need to bring the computer over to me.",
       },
       {
         question: "Where do Dagenham customers drop off?",
         answer:
-          "At 38 Hilldene Avenue, Harold Hill, RM3 8YP, which is about 5 miles from Dagenham. Call, email or WhatsApp before you travel so the trip isn't wasted.",
+          "At 38 Hilldene Avenue, Harold Hill, RM3 8YP, which is about 7.5 miles from Dagenham. Call, email or WhatsApp before you travel so the trip isn't wasted.",
       },
     ],
-    localContent: "Dagenham is about 5 miles west — a straight run along the A12. I cover all Dagenham postcodes: RM8, RM9 and RM10. You can drop off at my Harold Hill workshop 7 days a week, 9AM to 9PM — just call, email or WhatsApp first. I offer IT support for Dagenham businesses, and I build gaming PCs too.",
+    localContent: "Dagenham is about 7.5 miles from my workshop by road. I cover all Dagenham postcodes: RM8, RM9 and RM10. You can drop off at my Harold Hill workshop 7 days a week, 9AM to 9PM — just call, email or WhatsApp first. I offer IT support for Dagenham businesses, and I build gaming PCs too.",
   },
   {
     slug: 'rainham',
     name: 'Rainham',
     region: 'Havering',
     postcode: 'RM13',
-    distance: '5 miles',
+    distance: '7.5 miles',
     landmarks: ['Rainham Station', 'Rainham Marshes', 'Ferry Lane'],
     nearby: ['Dagenham', 'South Hornchurch', 'Wennington', 'Upminster'],
     faqs: [
       {
         question: "How do I get my computer to you from Rainham?",
         answer:
-          "Bring it to my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP, which is about 5 miles from Rainham. Call or WhatsApp 07971 331814, or email, before you set out.",
+          "Bring it to my workshop at 38 Hilldene Avenue, Harold Hill, RM3 8YP, which is about 7.5 miles from Rainham. Call or WhatsApp 07971 331814, or email, before you set out.",
       },
       {
         question: "Do you cover Rainham and the RM13 postcode?",
@@ -171,21 +171,21 @@ const allAreas: AreaData[] = [
           "Yes. I take repairs from across RM13, whether you're by Rainham Station, Ferry Lane or out towards Rainham Marshes, and from neighbouring Wennington and South Hornchurch too.",
       },
     ],
-    localContent: "Rainham is about 5 miles from my Harold Hill workshop, and I cover all RM13 postcodes. Whether you're near Rainham Station, Rainham Marshes, or Ferry Lane, you can drop your computer off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — just call or WhatsApp 07971 331814, or email, first.",
+    localContent: "Rainham is about 7.5 miles from my Harold Hill workshop, and I cover all RM13 postcodes. Whether you're near Rainham Station, Rainham Marshes, or Ferry Lane, you can drop your computer off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM — just call or WhatsApp 07971 331814, or email, first.",
   },
   {
     slug: 'brentwood',
     name: 'Brentwood',
     region: 'Essex',
     postcode: 'CM13/CM14/CM15',
-    distance: '5 miles',
+    distance: '4.5 miles',
     landmarks: ['Brentwood High Street', 'Brentwood Station', 'Shenfield'],
     nearby: ['Harold Wood', 'Romford', 'Pilgrims Hatch', 'Warley'],
     faqs: [
       {
         question: "How far are you from Brentwood?",
         answer:
-          "About 5 miles from Brentwood town centre. My workshop is in Harold Hill, on the Romford side, at 38 Hilldene Avenue, RM3 8YP.",
+          "About 4.5 miles from Brentwood town centre. My workshop is in Harold Hill, on the Romford side, at 38 Hilldene Avenue, RM3 8YP.",
       },
       {
         question: "Do you take repairs from Brentwood's CM postcodes?",
@@ -199,14 +199,14 @@ const allAreas: AreaData[] = [
     name: 'Gidea Park',
     region: 'Romford',
     postcode: 'RM2',
-    distance: '2.5 miles',
+    distance: '2 miles',
     landmarks: ['Gidea Park Station', 'Raphael Park', 'Main Road'],
     nearby: ['Romford', 'Harold Wood', 'Hornchurch', 'Emerson Park'],
     faqs: [
       {
         question: "Where is your nearest computer workshop to Gidea Park?",
         answer:
-          "In Harold Hill, about 2.5 miles from Gidea Park. From Gidea Park Station, Main Road or the Raphael Park side, you bring it to 38 Hilldene Avenue, RM3 8YP.",
+          "In Harold Hill, about 2 miles from Gidea Park. From Gidea Park Station, Main Road or the Raphael Park side, you bring it to 38 Hilldene Avenue, RM3 8YP.",
       },
       {
         question: "Can I drop a laptop off from Gidea Park without arranging it first?",
@@ -220,14 +220,14 @@ const allAreas: AreaData[] = [
     name: 'Collier Row',
     region: 'Romford',
     postcode: 'RM5',
-    distance: '2 miles',
+    distance: '3 miles',
     landmarks: ['Collier Row Recreation Ground', 'Collier Row Road', 'Chase Cross'],
     nearby: ['Harold Hill', 'Romford', 'Chadwell Heath', 'Hainault'],
     faqs: [
       {
         question: "How close are you to Collier Row?",
         answer:
-          "About 2 miles. My workshop is in Harold Hill, which neighbours Collier Row, so it's not far from Collier Row Road or Chase Cross.",
+          "About 3 miles. My workshop is in Harold Hill, which neighbours Collier Row, so it's not far from Collier Row Road or Chase Cross.",
       },
       {
         question: "Where do I take my computer from Collier Row?",
@@ -241,14 +241,14 @@ const allAreas: AreaData[] = [
     name: 'Chadwell Heath',
     region: 'Barking & Dagenham',
     postcode: 'RM6',
-    distance: '4 miles',
+    distance: '6 miles',
     landmarks: ['Chadwell Heath Station', 'Chadwell Heath Lane', 'High Road'],
     nearby: ['Dagenham', 'Collier Row', 'Romford', 'Goodmayes'],
     faqs: [
       {
         question: "Do you cover Chadwell Heath?",
         answer:
-          "Yes, Chadwell Heath and the RM6 postcode. I'm about 4 miles away in Harold Hill, and that's where the repair is done.",
+          "Yes, Chadwell Heath and the RM6 postcode. I'm about 6 miles away in Harold Hill, and that's where the repair is done.",
       },
       {
         question: "How do I book a repair from Chadwell Heath?",
@@ -262,14 +262,14 @@ const allAreas: AreaData[] = [
     name: 'Elm Park',
     region: 'Havering',
     postcode: 'RM12',
-    distance: '4 miles',
+    distance: '5 miles',
     landmarks: ['Elm Park Station', 'Elm Park Library', 'Coronation Drive'],
     nearby: ['Hornchurch', 'Rainham', 'Dagenham', 'Romford'],
     faqs: [
       {
         question: "Do you offer computer repair in Elm Park?",
         answer:
-          "Yes. Elm Park is in RM12 and about 4 miles from my Harold Hill workshop, so it's a drop-off job: contact me first, then bring the computer to 38 Hilldene Avenue, RM3 8YP.",
+          "Yes. Elm Park is in RM12 and about 5 miles from my Harold Hill workshop, so it's a drop-off job: contact me first, then bring the computer to 38 Hilldene Avenue, RM3 8YP.",
       },
       {
         question: "Do you offer home visits to Elm Park?",
@@ -469,14 +469,14 @@ const allAreas: AreaData[] = [
     name: 'Hainault',
     region: 'Redbridge',
     postcode: 'IG7',
-    distance: '4 miles',
+    distance: '6 miles',
     landmarks: ['Hainault Forest Country Park', 'Hainault Station', 'New North Road'],
     nearby: ['Collier Row', 'Chadwell Heath', 'Romford', 'Ilford'],
     faqs: [
       {
         question: "How far are you from Hainault?",
         answer:
-          "Around 4 miles. Hainault is in IG7 and my workshop is in Harold Hill, RM3, at 38 Hilldene Avenue.",
+          "Around 6 miles. Hainault is in IG7 and my workshop is in Harold Hill, RM3, at 38 Hilldene Avenue.",
       },
       {
         question: "Do you accept repairs from Hainault even though it's in Redbridge?",

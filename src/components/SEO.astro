@@ -53,8 +53,8 @@ const localBusinessSchema = {
   telephone: '+447971331814',
   geo: {
     '@type': 'GeoCoordinates',
-    latitude: 51.60589,
-    longitude: 0.23353,
+    latitude: 51.6051,
+    longitude: 0.21164,
   },
   url: baseUrl,
   sameAs: [
@@ -95,8 +95,8 @@ const localBusinessSchema = {
     '@type': 'GeoCircle',
     geoMidpoint: {
       '@type': 'GeoCoordinates',
-      latitude: 51.60589,
-      longitude: 0.23353,
+      latitude: 51.6051,
+      longitude: 0.21164,
     },
     // 15km covers the full claimed area (Brentwood, Shenfield, Ilford) — 10km didn't
     geoRadius: 15000,
@@ -253,7 +253,7 @@ const serviceSchemas = [
     },
     areaServed: {
       '@type': 'GeoCircle',
-      geoMidpoint: { '@type': 'GeoCoordinates', latitude: 51.60589, longitude: 0.23353 },
+      geoMidpoint: { '@type': 'GeoCoordinates', latitude: 51.6051, longitude: 0.21164 },
       geoRadius: 15000,
     },
     hasOfferCatalog: {
@@ -447,8 +447,8 @@ const homepageGraph = Astro.url.pathname === '/'
 <!-- Enhanced Location Meta Tags -->
 <meta name="geo.region" content="GB-ESS" />
 <meta name="geo.placename" content="Harold Hill, Romford" />
-<meta name="geo.position" content="51.60589;0.23353" />
-<meta name="ICBM" content="51.60589, 0.23353" />
+<meta name="geo.position" content="51.6051;0.21164" />
+<meta name="ICBM" content="51.6051, 0.21164" />
 <meta name="DC.title" content={fullTitle} />
 
 <!-- DNS prefetch for external domains -->

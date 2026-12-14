@@ -84,8 +84,8 @@ export const siteConfig = {
 
   // Geographic Coordinates
   geo: {
-    latitude: 51.60589,
-    longitude: 0.23353,
+    latitude: 51.6051,
+    longitude: 0.21164,
   },
 
   // Operating Hours

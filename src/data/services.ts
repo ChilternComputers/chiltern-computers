@@ -1230,7 +1230,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Will I lose my files during an SSD upgrade?',
-        answer: 'I take care to keep your files. I clone your entire hard drive to the new SSD, including Windows, programs and files, so your computer should look the same when you get it back, just much faster. Always back up first; I can back your files up for you (data backup £40).',
+        answer: 'I take care to keep your files. I clone your entire hard drive to the new SSD, including Windows, programs and files, so your computer should look the same when you get it back, just much faster. Always back up first; I can back your files up for you (backup and restore £30).',
       },
       {
         question: 'Can you upgrade laptops as well as desktops?',
@@ -1292,7 +1292,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'star',
         title: 'FRESH INSTALL',
-        description: 'Complete clean installation of Windows 10 or 11. Removes all bloatware and gives you a fresh, fast system. I back up your files first.',
+        description: 'Complete clean installation of Windows 10 or 11. Removes all bloatware and gives you a fresh, fast system. Backup and restore of your files is £30 extra.',
         color: 'cyan',
       },
       {
@@ -1310,7 +1310,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'clipboard',
         title: 'DATA MIGRATION',
-        description: 'I back up and restore your documents, photos, music, bookmarks, and email. No important files left behind after the reinstall.',
+        description: 'For £30 extra I back up and restore your documents, photos, music, bookmarks, and email, so nothing important is left behind after the reinstall.',
         color: 'purple',
       },
       {
@@ -1348,7 +1348,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'Will I lose my files if you reinstall Windows?',
-        answer: 'I take care to keep your files, but always back up first; I can back them up for you (data backup £40). After Windows is set up, I restore your documents, photos, music and desktop items.',
+        answer: 'I take care to keep your files, but always back up first; I can back them up and restore them for you for £30. A clean install wipes the drive, so anything not backed up is lost.',
       },
       {
         question: 'Can my PC run Windows 11?',
@@ -1356,11 +1356,11 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'How much does a Windows reinstall cost?',
-        answer: 'A fresh Windows installation including driver setup, Windows Update, and basic configuration starts from £40. Data backup and restoration is included. My £20 diagnostic fee is waived if you proceed. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
+        answer: 'A fresh Windows installation including driver setup, Windows Update, and basic configuration starts from £40. Backup and restore of your files is not included; it is £30 extra. My £20 diagnostic fee is waived if you proceed. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
       },
       {
         question: 'How long does a Windows installation take?',
-        answer: "A typical Windows installation takes 2-4 hours including driver setup and updates. Most are ready the next working day or within 2-3 days, including data backup and restoration. I'm open 7 days, 9AM-9PM — drop off at my Harold Hill workshop.",
+        answer: "A typical Windows installation takes 2-4 hours including driver setup and updates. Most are ready the next working day or within 2-3 days. I'm open 7 days, 9AM-9PM — drop off at my Harold Hill workshop.",
       },
     ],
     relatedServices: [
