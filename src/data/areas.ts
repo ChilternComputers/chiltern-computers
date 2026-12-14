@@ -103,7 +103,7 @@ const allAreas: AreaData[] = [
       {
         question: "How do I get a computer to you from Hornchurch?",
         answer:
-          "You bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP, about 3.5 miles from Hornchurch. I don't collect or deliver, so please call or WhatsApp 07971 331814, or email, before setting off.",
+          "You bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP, about 3.5 miles from Hornchurch. Collection and return is £30 if you would rather not travel. Either way, please call or WhatsApp 07971 331814, or email, before setting off.",
       },
     ],
     localContent: "Hornchurch is about 3.5 miles south of my workshop. I cover the areas around Hornchurch station, St Andrew's Church, Harrow Lodge Park, and the Queens Theatre. I offer IT support for Hornchurch businesses, and I build gaming PCs too.",

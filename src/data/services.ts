@@ -125,7 +125,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: '4. PARTS WARRANTY',
-        description: "Parts I fit are covered by the manufacturer's warranty. No fix, no fee: if I can't fix it, you only pay the £20 diagnostic.",
+        description: "My labour is guaranteed for 3 months, and parts I fit are covered by the manufacturer's warranty. No fix, no fee: if I can't fix it, you only pay the £20 diagnostic.",
       },
     ],
     faqs: [
@@ -243,7 +243,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: 'PARTS WARRANTY',
-        description: "Parts I fit are covered by the manufacturer's warranty.",
+        description: "My labour is guaranteed for 3 months, and parts I fit are covered by the manufacturer's warranty.",
       },
       {
         title: 'REPAIRING LAPTOPS SINCE 2007',
@@ -369,7 +369,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: 'PARTS WARRANTY',
-        description: "Parts I fit are covered by the manufacturer's warranty.",
+        description: "My labour is guaranteed for 3 months, and parts I fit are covered by the manufacturer's warranty.",
       },
     ],
     faqs: [
@@ -1431,7 +1431,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: '4. PICK UP, TESTED AND WORKING',
-        description: "You pick your computer up tested and working. Parts I fit are covered by the manufacturer's warranty.",
+        description: "You pick your computer up tested and working. My labour is guaranteed for 3 months, and parts I fit are covered by the manufacturer's warranty.",
       },
     ],
     faqs: [
