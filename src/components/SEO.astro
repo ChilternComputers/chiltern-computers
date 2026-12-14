@@ -17,7 +17,7 @@ const {
   description = 'Chiltern Computers - Professional Computer Repair & IT Support in Harold Hill, Romford. Expert virus removal, data recovery, laptop repair & PC repair services.',
   image = '/og-image.webp',
   // Enhanced keywords based on high-traffic research
-  keywords = "computer repair harold hill, computer repair romford, pc repair near me, laptop repair essex, computer repair services, virus removal romford, data recovery harold hill, computer troubleshooting, laptop screen repair, computer won't start, blue screen repair, computer running slow, macbook repair romford, business IT support essex, fast computer repair, on-site computer repair, emergency computer repair, malware removal, hard drive repair, computer tune-up services",
+  keywords = "computer repair harold hill, computer repair romford, pc repair near me, laptop repair essex, computer repair services, virus removal romford, data recovery harold hill, computer troubleshooting, laptop screen repair, computer won't start, blue screen repair, computer running slow, macbook repair romford, business IT support essex, emergency computer repair, malware removal, hard drive repair, computer tune-up services",
   type = 'website',
   publishedTime,
   modifiedTime,
@@ -64,6 +64,9 @@ const localBusinessSchema = {
     'https://www.trustpilot.com/review/chilterncomputers.net',
   ],
   openingHours: ['Mo-Su 09:00-21:00'],
+  specialOpeningHoursSpecification: [
+    { '@type': 'OpeningHoursSpecification', validFrom: '2026-12-24', validThrough: '2026-12-28', opens: '00:00', closes: '00:00' },
+  ],
   priceRange: '££',
   paymentAccepted: ['Cash', 'Bank Transfer', 'PayPal'],
   currenciesAccepted: 'GBP',
@@ -161,7 +164,7 @@ const localBusinessSchema = {
           '@type': 'Service',
           name: 'Business IT Support',
           description:
-            'Professional IT support services for small and medium businesses including network setup and maintenance',
+            'Professional IT support services for small businesses and home offices, including network setup',
           serviceType: 'IT Support',
         },
       },
@@ -292,7 +295,7 @@ const serviceSchemas = [
     serviceType: 'Data Recovery',
     name: 'Data Recovery Services in Essex',
     description:
-      'Professional data recovery from failed hard drives, SSDs, USB drives, and memory cards. I recover photos, documents, and business files from damaged or corrupted storage devices.',
+      'Professional data recovery from failed hard drives, SSDs, USB drives, and memory cards. I attempt recovery of photos, documents, and business files from damaged or corrupted storage devices. Recovery is not guaranteed.',
     provider: {
       '@type': 'LocalBusiness',
       name: 'Chiltern Computers',

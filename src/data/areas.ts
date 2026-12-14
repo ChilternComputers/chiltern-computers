@@ -62,7 +62,7 @@ const allAreas: AreaData[] = [
           "No, there's no counter in Romford town centre. The repairs are done at my Harold Hill workshop, about 4 miles away, and drop-off and collection both happen there.",
       },
     ],
-    localContent: "Romford town centre is about 4 miles from my Harold Hill workshop — a drive down the A12 or a short bus ride on the 174. You can drop off on the way to the station or during a shopping trip to The Liberty. Whether you're near Romford station, Queen's Hospital, or Raphael Park, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first.",
+    localContent: "Romford town centre is about 4 miles from my Harold Hill workshop. Whether you're near Romford station, Queen's Hospital, or Raphael Park, you can drop off 7 days a week, 9AM to 9PM — just call, email or WhatsApp first.",
   },
   {
     slug: 'harold-wood',
@@ -106,7 +106,7 @@ const allAreas: AreaData[] = [
           "You bring it to 38 Hilldene Avenue, Harold Hill, RM3 8YP, about 3.5 miles from Hornchurch. I don't collect or deliver, so please call or WhatsApp 07971 331814, or email, before setting off.",
       },
     ],
-    localContent: "Hornchurch is about 3.5 miles south of my workshop — a quick drive down Straight Road or the A124. I cover the areas around Hornchurch station, St Andrew's Church, Harrow Lodge Park, and the Queens Theatre. I offer IT support for Hornchurch businesses, and I build gaming PCs too.",
+    localContent: "Hornchurch is about 3.5 miles south of my workshop. I cover the areas around Hornchurch station, St Andrew's Church, Harrow Lodge Park, and the Queens Theatre. I offer IT support for Hornchurch businesses, and I build gaming PCs too.",
   },
   {
     slug: 'upminster',

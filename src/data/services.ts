@@ -55,7 +55,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'pc-repair-romford': {
     slug: 'pc-repair-romford',
     seo: {
-      title: 'PC Repair Romford - Fast Turnaround',
+      title: 'PC Repair Romford - No Fix, No Fee',
       description: 'PC repair in Romford. Blue screens, startup failures, hardware faults & overheating fixed. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'pc repair romford, computer repair romford, motherboard repair romford, desktop repair romford, pc not turning on romford, blue screen fix romford, computer not starting romford, pc repair near me',
       publishedTime: '2026-03-08',
@@ -69,7 +69,7 @@ export const servicePages: Record<string, ServicePageData> = {
     heroTitle: 'PC REPAIR ROMFORD',
     heroDescription: 'Professional desktop PC repair services in Romford. I fix blue screens, startup failures, hardware faults, overheating, and more. Fixing all PC brands and custom-built systems since 2007.',
     heroBadgeIcon: 'desktop',
-    heroBadgeText: 'FAST PC REPAIRS',
+    heroBadgeText: 'PC REPAIRS',
     servicesTitle: 'COMMON PC ISSUES I FIX',
     services: [
       {
@@ -99,7 +99,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'database',
         title: 'DATA LOSS & CORRUPTION',
-        description: 'Missing files, corrupted drives, or failing hard disks. I recover your data and replace faulty storage devices.',
+        description: 'Missing files, corrupted drives, or failing hard disks. I attempt to recover your data (the chances are roughly 50-50) and replace faulty storage devices.',
         color: 'cyan',
       },
       {
@@ -177,7 +177,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'laptop-repair-romford': {
     slug: 'laptop-repair-romford',
     seo: {
-      title: 'Laptop Repair Romford - Fast Turnaround',
+      title: 'Laptop Repair Romford - No Fix, No Fee',
       description: 'Laptop repair in Romford. Screen, keyboard & battery replacement. Overheating fixes. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'laptop repair romford, laptop screen repair romford, fix slow laptop romford, overheating laptop repair romford, laptop keyboard repair romford, laptop battery replacement romford, laptop not charging romford, broken laptop screen romford',
       publishedTime: '2026-03-08',
@@ -189,15 +189,15 @@ export const servicePages: Record<string, ServicePageData> = {
       ],
     },
     heroTitle: 'LAPTOP REPAIR ROMFORD',
-    heroDescription: 'Professional laptop repair services in Romford. I fix all laptop brands including Dell, HP, Lenovo, Asus, Acer, and Apple MacBooks. Screen replacements, keyboard repairs, battery issues, and overheating fixes, with most repairs ready the next working day or within 2-3 days.',
+    heroDescription: 'Professional laptop repair services in Romford. I fix all laptop brands including Dell, HP, Lenovo, Asus, Acer, and Apple MacBooks. Screen replacements (not Mac screens), keyboard repairs, battery issues, and overheating fixes, with most repairs ready the next working day or within 2-3 days.',
     heroBadgeIcon: 'laptop',
-    heroBadgeText: 'FAST LAPTOP REPAIRS',
+    heroBadgeText: 'LAPTOP REPAIRS',
     servicesTitle: 'ROMFORD LAPTOP REPAIR SERVICES',
     services: [
       {
         iconName: 'desktop',
         title: 'SCREEN REPLACEMENT',
-        description: 'Cracked, broken or damaged laptop screens replaced. All sizes and brands including touchscreen and IPS displays.',
+        description: 'Cracked, broken or damaged laptop screens replaced. All sizes and brands except Macs, including touchscreen and IPS displays.',
         color: 'cyan',
       },
       {
@@ -234,7 +234,7 @@ export const servicePages: Record<string, ServicePageData> = {
     processTitle: 'WHY ROMFORD CHOOSES ME FOR LAPTOP REPAIRS',
     processSteps: [
       {
-        title: 'FAST TURNAROUND',
+        title: 'TURNAROUND',
         description: 'Most laptop repairs are ready the next working day or within 2-3 days. Screens are ordered in for each job, and one that has to come from abroad can take a few weeks.',
       },
       {
@@ -299,7 +299,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'laptop-repair-dagenham': {
     slug: 'laptop-repair-dagenham',
     seo: {
-      title: 'Laptop Repair Dagenham - Fast Turnaround',
+      title: 'Laptop Repair Dagenham - No Fix, No Fee',
       description: 'Laptop repair in Dagenham. Screen, keyboard & battery replacement. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'laptop repair dagenham, laptop screen repair dagenham, laptop keyboard repair dagenham, laptop battery replacement dagenham, laptop repair near me, laptop screen replacement dagenham, broken laptop screen dagenham, laptop not charging dagenham, laptop repair barking dagenham',
       publishedTime: '2025-01-15',
@@ -313,13 +313,13 @@ export const servicePages: Record<string, ServicePageData> = {
     heroTitle: 'LAPTOP REPAIR DAGENHAM',
     heroDescription: 'Professional laptop repair services for Dagenham and Barking & Dagenham. I fix all laptop brands including Dell, HP, Lenovo, Asus, Acer, and Apple MacBooks. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM.',
     heroBadgeIcon: 'laptop',
-    heroBadgeText: 'FAST LAPTOP REPAIRS',
+    heroBadgeText: 'LAPTOP REPAIRS',
     servicesTitle: 'DAGENHAM LAPTOP REPAIR SERVICES',
     services: [
       {
         iconName: 'desktop',
         title: 'SCREEN REPLACEMENT',
-        description: 'Cracked, broken or damaged laptop screens replaced. All sizes and brands.',
+        description: 'Cracked, broken or damaged laptop screens replaced. All sizes and brands except Macs.',
         color: 'cyan',
       },
       {
@@ -360,7 +360,7 @@ export const servicePages: Record<string, ServicePageData> = {
         description: 'Customers from Dagenham, Becontree, Dagenham Heathway, and surrounding areas drop off at my workshop at 38 Hilldene Avenue, Harold Hill. Open 7 days, 9AM-9PM — call or WhatsApp 07971 331814, or email, first.',
       },
       {
-        title: 'FAST TURNAROUND',
+        title: 'TURNAROUND',
         description: 'Most laptop repairs are ready the next working day or within 2-3 days. Screens are ordered in for each job, and one that has to come from abroad can take a few weeks.',
       },
       {
@@ -421,8 +421,8 @@ export const servicePages: Record<string, ServicePageData> = {
   'virus-removal-romford': {
     slug: 'virus-removal-romford',
     seo: {
-      title: 'Virus Removal Romford - Fast Turnaround',
-      description: 'Virus removal in Romford. Malware, spyware & ransomware cleanup, fast turnaround. £20 diagnostic — waived with repair. Call 07971 331814.',
+      title: 'Virus Removal Romford - No Fix, No Fee',
+      description: 'Virus removal in Romford. Malware, spyware & ransomware cleanup. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'virus removal romford, malware removal romford, spyware removal romford, ransomware removal romford, computer virus romford, virus removal near me, fast virus removal, computer virus repair romford, virus cleanup romford, malware scan romford',
       publishedTime: '2025-01-15',
       modifiedTime: '2026-03-08',
@@ -435,7 +435,7 @@ export const servicePages: Record<string, ServicePageData> = {
     heroTitle: 'VIRUS REMOVAL ROMFORD',
     heroDescription: 'Professional virus and malware removal for Romford residents and businesses. I remove malware including viruses, spyware, ransomware, and adware. Most jobs are ready the next working day or within 2-3 days.',
     heroBadgeIcon: 'virus',
-    heroBadgeText: 'FAST VIRUS REMOVAL',
+    heroBadgeText: 'VIRUS REMOVAL',
     servicesTitle: 'SIGNS YOUR ROMFORD COMPUTER HAS A VIRUS',
     services: [
       {
@@ -665,7 +665,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'mac-repair-romford': {
     slug: 'mac-repair-romford',
     seo: {
-      title: 'Mac Repair Romford - Fast Turnaround',
+      title: 'Mac Repair Romford - No Fix, No Fee',
       description: 'Mac repair in Romford. MacBook, iMac & Mac Mini repairs. SSD upgrades, battery fixes. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'mac repair romford, macbook repair romford, apple repair romford, imac repair romford, macbook battery replacement romford, mac running slow romford, apple computer repair near me',
       publishedTime: '2026-03-08',
@@ -720,7 +720,7 @@ export const servicePages: Record<string, ServicePageData> = {
         description: 'A £20 diagnostic, then a quote by phone before any work starts. No Genius Bar queue: just call, email or WhatsApp first.',
       },
       {
-        title: 'QUICK TURNAROUND',
+        title: 'TURNAROUND',
         description: 'Most Mac repairs are ready the next working day or within 2-3 days. The £20 diagnostic is usually done within an hour.',
       },
       {
@@ -781,7 +781,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'gaming-pc-repair-romford': {
     slug: 'gaming-pc-repair-romford',
     seo: {
-      title: 'Gaming PC Repair Romford - Fast Turnaround',
+      title: 'Gaming PC Repair Romford - No Fix, No Fee',
       description: 'Gaming PC repair in Romford. GPU failures, overheating, crashes & PSU issues fixed. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'gaming pc repair romford, gpu repair romford, gaming computer fix romford, overheating gaming pc romford, gaming pc crashing romford, graphics card repair romford, gaming pc not turning on romford, pc gaming repair near me',
       publishedTime: '2026-03-08',
@@ -1170,7 +1170,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'database',
         title: 'SSD UPGRADE',
-        description: 'The single biggest speed improvement you can make. Replace your old hard drive with an SSD and boot in seconds. I clone your existing data so nothing is lost.',
+        description: 'The single biggest speed improvement you can make. Replace your old hard drive with an SSD and boot in seconds. I clone your existing drive across; back up first.',
         color: 'orange',
       },
       {
@@ -1272,8 +1272,8 @@ export const servicePages: Record<string, ServicePageData> = {
   'windows-installation-romford': {
     slug: 'windows-installation-romford',
     seo: {
-      title: 'Windows Installation Romford - Fast Turnaround',
-      description: 'Windows installation in Romford. Fresh installs, upgrades to Windows 11, driver setup & data migration. £20 diagnostic — waived with repair. Call 07971 331814.',
+      title: 'Windows Installation Romford - No Fix, No Fee',
+      description: 'Windows installation in Romford. Fresh installs, upgrades to Windows 11, driver setup. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'windows install romford, windows reinstall romford, windows 11 upgrade romford, fresh windows install romford, windows setup romford, format and reinstall romford, windows not working romford, clean install windows romford',
       publishedTime: '2026-03-08',
       modifiedTime: '2026-03-08',
@@ -1284,7 +1284,7 @@ export const servicePages: Record<string, ServicePageData> = {
       ],
     },
     heroTitle: 'WINDOWS INSTALLATION ROMFORD',
-    heroDescription: 'Professional Windows installation and reinstallation in Romford. Fresh installs, Windows 11 upgrades, driver setup, and data migration. Get a clean, fast system without losing your important files.',
+    heroDescription: 'Professional Windows installation and reinstallation in Romford. Fresh installs, Windows 11 upgrades, and driver setup. Backup and restore of your files is extra, from £30.',
     heroBadgeIcon: 'repair',
     heroBadgeText: 'WINDOWS INSTALLATION',
     servicesTitle: 'WINDOWS INSTALLATION SERVICES',
@@ -1322,7 +1322,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'repair',
         title: 'SOFTWARE SETUP',
-        description: 'I install your essential apps — Office, browsers, email, printers — so your PC is ready to use straight away.',
+        description: 'I install your essential apps — browsers, email, printers — so your PC is ready to use straight away. Office can be supplied at extra cost.',
         color: 'orange',
       },
     ],
@@ -1342,7 +1342,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: 'WINDOWS ERRORS',
-        description: "Constant blue screens, boot loops, or corrupted system files that can't be repaired? A fresh install resolves all software-related issues.",
+        description: "Constant blue screens, boot loops, or corrupted system files that can't be repaired? A fresh install clears software faults like these.",
       },
     ],
     faqs: [
@@ -1438,13 +1438,13 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'rocket',
         title: 'SSD & RAM UPGRADES',
-        description: 'Slow computer? An SSD upgrade makes a 5-year-old machine feel new — data cloned across so nothing is lost.',
+        description: 'Slow computer? An SSD upgrade makes a 5-year-old machine feel new — your drive is cloned across; back up first.',
         color: 'cyan',
       },
       {
         iconName: 'repair',
         title: 'WINDOWS INSTALLATION',
-        description: 'Fresh Windows 11 installs, upgrades from Windows 10, driver setup, and full data migration. Clean, fast, and ready to use.',
+        description: 'Fresh Windows 11 installs, upgrades from Windows 10, and driver setup. Backup and restore of your files is extra, from £30.',
         color: 'orange',
       },
     ],
@@ -1452,7 +1452,7 @@ export const servicePages: Record<string, ServicePageData> = {
     processSteps: [
       {
         title: '1. DROP-OFF',
-        description: "Drop your computer to my workshop in Harold Hill, about 15 minutes up the A12 from Ilford. Open 7 days a week, 9AM-9PM — call or WhatsApp 07971 331814, or email, first.",
+        description: "Drop your computer to my workshop in Harold Hill. Open 7 days a week, 9AM-9PM — call or WhatsApp 07971 331814, or email, first.",
       },
       {
         title: '2. £20 DIAGNOSTIC',
@@ -1470,7 +1470,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'Do you really cover Ilford? Where are you based?',
-        answer: "I'm based in Harold Hill, Romford — about 15 minutes from Ilford up the A12. Customers from Ilford, Gants Hill, Seven Kings, Goodmayes, Newbury Park, Barkingside, and Clayhall drop off at my workshop at 38 Hilldene Avenue. Open 7 days a week, 9AM-9PM — call or WhatsApp 07971 331814, or email, first.",
+        answer: "I'm based in Harold Hill, Romford. Customers from Ilford, Gants Hill, Seven Kings, Goodmayes, Newbury Park, Barkingside, and Clayhall drop off at my workshop at 38 Hilldene Avenue. Open 7 days a week, 9AM-9PM — call or WhatsApp 07971 331814, or email, first.",
       },
       {
         question: 'How much does computer repair cost in Ilford?',
