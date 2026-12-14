@@ -286,7 +286,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'apple',
         title: 'Mac Repair Romford',
-        description: 'MacBook and iMac repairs — software fixes, SSD upgrades and battery replacement.',
+        description: 'MacBook and iMac repairs — software fixes and SSD upgrades.',
         url: '/services/mac-repair-romford/',
         color: 'orange',
       },
@@ -379,7 +379,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Do you repair MacBooks in Dagenham?',
-        answer: 'I repair all Apple MacBooks including MacBook Air and MacBook Pro models. Common repairs include keyboard repair, battery replacement, and SSD upgrades.',
+        answer: 'I repair all Apple MacBooks including MacBook Air and MacBook Pro models. Common repairs include keyboard repair and SSD upgrades. I don't replace Mac batteries or screens.',
       },
       {
         question: "Can you fix a laptop that won't turn on?",
@@ -639,8 +639,8 @@ export const servicePages: Record<string, ServicePageData> = {
     slug: 'mac-repair-romford',
     seo: {
       title: 'Mac Repair Romford - £20 Diagnostic',
-      description: 'Mac repair in Romford. MacBook, iMac & Mac Mini repairs. SSD upgrades, battery fixes. £20 diagnostic — waived with repair. Call 07971 331814.',
-      keywords: 'mac repair romford, macbook repair romford, apple repair romford, imac repair romford, macbook battery replacement romford, mac running slow romford, apple computer repair near me',
+      description: 'Mac repair in Romford. MacBook, iMac & Mac Mini repairs. SSD upgrades, software fixes. £20 diagnostic — waived with repair. Call 07971 331814.',
+      keywords: 'mac repair romford, macbook repair romford, apple repair romford, imac repair romford, mac running slow romford, apple computer repair near me',
       publishedTime: '2026-03-08',
       modifiedTime: '2026-03-08',
       breadcrumbs: [
@@ -650,7 +650,7 @@ export const servicePages: Record<string, ServicePageData> = {
       ],
     },
     heroTitle: 'MAC REPAIR ROMFORD',
-    heroDescription: 'Professional Apple Mac repair services in Romford. I fix MacBooks, iMacs, and Mac Minis — software issues, SSD upgrades, battery swaps, and more. A local alternative to the Apple Store.',
+    heroDescription: 'Professional Apple Mac repair services in Romford. I fix MacBooks, iMacs, and Mac Minis — software issues, SSD upgrades, and more. A local alternative to the Apple Store.',
     heroBadgeIcon: 'apple',
     heroBadgeText: 'APPLE MAC REPAIRS',
     servicesTitle: 'MAC REPAIR SERVICES',
@@ -666,12 +666,6 @@ export const servicePages: Record<string, ServicePageData> = {
         title: 'SSD UPGRADE',
         description: 'Replace your Mac\'s old hard drive or small SSD with a larger, faster drive. I clone your data across to the new drive.',
         color: 'cyan',
-      },
-      {
-        iconName: 'bolt',
-        title: 'BATTERY REPLACEMENT',
-        description: 'MacBook battery swollen, not holding charge, or showing "Service Battery"? I replace batteries for most MacBook models.',
-        color: 'orange',
       },
       {
         iconName: 'clipboard',
@@ -708,7 +702,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'Which Mac models do you repair?',
-        answer: "I repair MacBook Air, MacBook Pro, iMac, and Mac Mini models. I handle software fixes, SSD upgrades, RAM upgrades (where possible), and battery swaps. I don't replace Mac screens. I don't offer logic board repair, but I can help with most other Mac issues.",
+        answer: "I repair MacBook Air, MacBook Pro, iMac, and Mac Mini models. I handle software fixes, SSD upgrades, and RAM upgrades (where possible). I don't replace Mac screens or batteries. I don't offer logic board repair, but I can help with most other Mac issues.",
       },
       {
         question: 'My Mac is running really slowly — can you speed it up?',
@@ -716,7 +710,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Do you replace MacBook screens?',
-        answer: "No, I don't replace Mac screens. I do handle Mac software problems, SSD upgrades and battery replacements.",
+        answer: "No, I don't replace Mac screens or batteries. I do handle Mac software problems and SSD upgrades.",
       },
       {
         question: "Can you recover data from a Mac that won't start?",
@@ -1455,7 +1449,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Do you repair MacBooks and iMacs for Ilford customers?',
-        answer: 'MacBook Air, MacBook Pro, iMac, and Mac Mini. Common jobs include SSD upgrades, battery replacement, and macOS fixes. No Genius Bar queue: just call, email or WhatsApp first.',
+        answer: 'MacBook Air, MacBook Pro, iMac, and Mac Mini. Common jobs include SSD upgrades and macOS fixes. No Genius Bar queue: just call, email or WhatsApp first.',
       },
     ],
     relatedServices: [
