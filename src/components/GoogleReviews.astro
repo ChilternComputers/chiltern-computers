@@ -20,8 +20,8 @@ const avgRating = hasReviews
 const sources = [...new Set(reviews.map((r) => r.location.replace(/ review$/i, '')))];
 const sourceLine =
   sources.length === 1
-    ? `Real ${sources[0]} reviews`
-    : `Real reviews from ${sources.slice(0, -1).join(', ')} and ${sources[sources.length - 1]}`;
+    ? `A selection of real ${sources[0]} reviews`
+    : `A selection of real reviews from ${sources.slice(0, -1).join(', ')} and ${sources[sources.length - 1]}`;
 ---
 
 <section class="section-bg gr-section" aria-labelledby="reviews-heading">

@@ -118,7 +118,7 @@ const allAreas: AreaData[] = [
     nearby: ['Cranham', 'Hornchurch', 'Rainham', 'Harold Wood'],
     faqs: [
       {
-        question: "How far is your shop from Upminster?",
+        question: "How far is your workshop from Upminster?",
         answer:
           "Roughly 4.5 miles. I'm in Harold Hill, so from Upminster Windmill, Upminster Park or anywhere else in RM14 it means a trip to 38 Hilldene Avenue, RM3 8YP.",
       },
@@ -248,7 +248,7 @@ const allAreas: AreaData[] = [
       {
         question: "Do you cover Chadwell Heath?",
         answer:
-          "Yes, Chadwell Heath and the RM6 postcode. I'm about 6 miles away in Harold Hill, and that's where the repair is done.",
+          "Chadwell Heath and the RM6 postcode. I'm about 6 miles away in Harold Hill, and that's where the repair is done.",
       },
       {
         question: "How do I book a repair from Chadwell Heath?",
@@ -290,7 +290,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Emerson Park?',
         answer:
-          'Yes! I provide full computer and laptop repair services to Emerson Park and the RM11 area. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.',
+          'I provide full computer and laptop repair services to Emerson Park and the RM11 area. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.',
       },
       {
         question: 'How far are you from Emerson Park?',
@@ -300,7 +300,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you repair Apple Macs in Emerson Park?',
         answer:
-          'Yes, I repair all brands including MacBooks, iMacs, Dell, HP, Lenovo, and Asus. Both hardware and software repairs for Windows and macOS.',
+          'I repair all brands including MacBooks, iMacs, Dell, HP, Lenovo, and Asus. Both hardware and software repairs for Windows and macOS.',
       },
       {
         question: 'What are your prices for Emerson Park customers?',
@@ -321,7 +321,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover Cranham for computer repairs?',
         answer:
-          'Yes! I cover Cranham and surrounding RM14 areas. Customers from Front Lane and the surrounding residential streets can drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
+          'I cover Cranham and surrounding RM14 areas. Customers from Front Lane and the surrounding residential streets can drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from Cranham?',
@@ -331,12 +331,12 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you fix slow computers in Cranham?',
         answer:
-          "Yes! I'll identify the cause — whether it's malware, a failing hard drive, or simply needing an SSD upgrade — and get it running fast again.",
+          "I'll identify the cause — whether it's malware, a failing hard drive, or simply needing an SSD upgrade — and get it running fast again.",
       },
       {
         question: 'Can you set up a new computer for me in Cranham?',
         answer:
-          'Yes, I offer full setup services for new PCs and laptops. I can transfer your data from your old computer, install your software, and configure everything ready to use.',
+          'I offer full setup services for new PCs and laptops. I can transfer your data from your old computer, install your software, and configure everything ready to use.',
       },
     ],
   },
@@ -352,7 +352,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Noak Hill?',
         answer:
-          "Yes! Noak Hill is one of my closest areas at just 1.5 miles away. I'm practically on your doorstep — drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM.",
+          "Noak Hill is one of my closest areas at just 1.5 miles away. I'm practically on your doorstep — drop off at 38 Hilldene Avenue, 7 days a week, 9AM to 9PM.",
       },
       {
         question: 'Where do I drop off my computer from Noak Hill?',
@@ -362,12 +362,12 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you repair gaming PCs in Noak Hill?',
         answer:
-          'Yes! I specialise in gaming PC repairs and upgrades including graphics card replacements, RAM upgrades, and custom builds to your specifications.',
+          'I specialise in gaming PC repairs and upgrades including graphics card replacements, RAM upgrades, and custom builds to your specifications.',
       },
       {
         question: 'Can you help with data recovery?',
         answer:
-          'Yes, I provide data recovery from failed hard drives, SSDs, USB drives, and memory cards. A £20 diagnostic determines recoverability, and it comes off the bill if the recovery goes ahead.',
+          'I provide data recovery from failed hard drives, SSDs, USB drives, and memory cards. A £20 diagnostic determines recoverability, and it comes off the bill if the recovery goes ahead.',
       },
     ],
   },
@@ -398,7 +398,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you sell refurbished computers?',
         answer:
-          'Yes! I supply refurbished PCs and laptops from £250, ordered in to suit you and supplied with Windows 11 where the hardware supports it.',
+          'I supply refurbished PCs and laptops from £250, ordered in to suit you and supplied with Windows 11 where the hardware supports it.',
       },
     ],
   },
@@ -414,7 +414,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover South Hornchurch?',
         answer:
-          'Yes! I provide full computer repair services to South Hornchurch and all RM13 postcodes. Drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM.',
+          'I provide full computer repair services to South Hornchurch and all RM13 postcodes. Drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from South Hornchurch?',
@@ -445,7 +445,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Ardleigh Green?',
         answer:
-          'Yes! I cover Ardleigh Green and the wider RM11 area. Customers from Ardleigh Green Road, Squirrels Heath Lane, and all surrounding streets can drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
+          'I cover Ardleigh Green and the wider RM11 area. Customers from Ardleigh Green Road, Squirrels Heath Lane, and all surrounding streets can drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Ardleigh Green?',
@@ -455,12 +455,12 @@ const allAreas: AreaData[] = [
       {
         question: 'Can you fix a laptop that won\'t turn on?',
         answer:
-          "Yes! I diagnose and repair laptops that won't power on. Common causes include faulty chargers, dead batteries, motherboard issues, and power jack problems. £20 diagnostic check included — waived if you proceed with repair.",
+          "I diagnose and repair laptops that won't power on. Common causes include faulty chargers, dead batteries, motherboard issues, and power jack problems. £20 diagnostic check included — waived if you proceed with repair.",
       },
       {
         question: 'Do you provide IT support for small businesses?',
         answer:
-          'Yes, I offer IT support for Ardleigh Green businesses including PC repairs, network setup, maintenance, and emergency repairs at my workshop.',
+          'I offer IT support for Ardleigh Green businesses including PC repairs, network setup, maintenance, and emergency repairs at my workshop.',
       },
     ],
   },
@@ -497,7 +497,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Barking?',
         answer:
-          'Yes! I cover Barking and all IG11 postcodes. Drop off at my Harold Hill workshop, about 6 miles from Barking, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.',
+          'I cover Barking and all IG11 postcodes. Drop off at my Harold Hill workshop, about 6 miles from Barking, 7 days a week, 9AM to 9PM — call or WhatsApp 07971 331814, or email, first.',
       },
       {
         question: 'How much does a repair cost for Barking customers?',
@@ -507,7 +507,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you repair both PCs and laptops in Barking?',
         answer:
-          'Yes, I repair all types of computers — desktops, laptops, all-in-ones, and gaming PCs. All brands including Dell, HP, Lenovo, Asus, Acer, and Apple.',
+          'I repair all types of computers — desktops, laptops, all-in-ones, and gaming PCs. All brands including Dell, HP, Lenovo, Asus, Acer, and Apple.',
       },
       {
         question: 'How long do repairs take for Barking customers?',
@@ -528,7 +528,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover Ilford for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Ilford and all IG1 postcodes. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
+          'I provide computer repair services to Ilford and all IG1 postcodes. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from Ilford?',
@@ -538,12 +538,12 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer data recovery in Ilford?',
         answer:
-          'Yes, I provide professional data recovery from failed hard drives, SSDs, USB drives, and memory cards. The £20 diagnostic comes off the bill if the recovery goes ahead.',
+          'I provide professional data recovery from failed hard drives, SSDs, USB drives, and memory cards. The £20 diagnostic comes off the bill if the recovery goes ahead.',
       },
       {
         question: 'Do you support businesses in Ilford?',
         answer:
-          'Yes, I provide IT support for Ilford businesses including emergency repairs, maintenance, network setup, and hardware procurement. No contracts.',
+          'I provide IT support for Ilford businesses including emergency repairs, maintenance, network setup, and hardware procurement. No contracts.',
       },
     ],
   },
@@ -580,7 +580,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Goodmayes?',
         answer:
-          'Yes! I cover Goodmayes and all IG3 postcodes. Drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM.',
+          'I cover Goodmayes and all IG3 postcodes. Drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I book a repair from Goodmayes?',
@@ -611,7 +611,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover Pilgrims Hatch for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Pilgrims Hatch and surrounding CM15 areas. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
+          'I provide computer repair services to Pilgrims Hatch and surrounding CM15 areas. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Pilgrims Hatch?',
@@ -621,7 +621,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you repair all computer brands?',
         answer:
-          'Yes, I repair Dell, HP, Lenovo, Asus, Acer, Apple MacBooks, Samsung, and all other brands. Both Windows PCs and Apple Macs.',
+          'I repair Dell, HP, Lenovo, Asus, Acer, Apple MacBooks, Samsung, and all other brands. Both Windows PCs and Apple Macs.',
       },
       {
         question: 'What are your opening hours for Pilgrims Hatch customers?',
@@ -642,7 +642,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Warley?',
         answer:
-          'Yes! I cover Warley and surrounding CM14 postcodes. Customers from Warley Hill, Great Warley, and Little Warley can drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
+          'I cover Warley and surrounding CM14 postcodes. Customers from Warley Hill, Great Warley, and Little Warley can drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from Warley?',
@@ -652,7 +652,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer SSD upgrades?',
         answer:
-          "Yes! An SSD upgrade is one of the best ways to speed up an older computer. I'll clone your existing drive so you don't lose any data. Fitting is £75 plus the cost of the SSD.",
+          "An SSD upgrade is one of the best ways to speed up an older computer. I'll clone your existing drive so you don't lose any data. Fitting is £75 plus the cost of the SSD.",
       },
       {
         question: 'Do you offer a warranty on Warley repairs?',
@@ -673,7 +673,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover Wennington?',
         answer:
-          'Yes! I provide computer repair services to Wennington and surrounding RM13 areas. Drop off at my Harold Hill workshop, about 6 miles away, 7 days a week, 9AM to 9PM.',
+          'I provide computer repair services to Wennington and surrounding RM13 areas. Drop off at my Harold Hill workshop, about 6 miles away, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from Wennington?',
@@ -688,7 +688,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Are you open at weekends for Wennington customers?',
         answer:
-          "Yes! I'm open 7 days a week, 9AM to 9PM, including weekends and bank holidays. Call anytime to book a repair.",
+          "I'm open 7 days a week, 9AM to 9PM, including weekends and bank holidays. Call anytime to book a repair.",
       },
     ],
   },
@@ -704,7 +704,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover Stapleford Abbotts?',
         answer:
-          "Yes! I'm just 3.5 miles from Stapleford Abbotts in Harold Hill. Drop off at my workshop 7 days a week, 9AM to 9PM — call, email or WhatsApp first.",
+          "I'm just 3.5 miles from Stapleford Abbotts in Harold Hill. Drop off at my workshop 7 days a week, 9AM to 9PM — call, email or WhatsApp first.",
       },
       {
         question: 'What does a diagnostic cost for Stapleford Abbotts customers?',
@@ -714,12 +714,12 @@ const allAreas: AreaData[] = [
       {
         question: 'Can you fix my laptop screen for Stapleford Abbotts customers?',
         answer:
-          'Yes! I repair cracked, broken, and flickering laptop screens. I order the right screen in for your model. A screen that has to come from abroad can take a few weeks.',
+          'I repair cracked, broken, and flickering laptop screens. I order the right screen in for your model. A screen that has to come from abroad can take a few weeks.',
       },
       {
         question: 'Do you help with printer and Wi-Fi setup?',
         answer:
-          'Yes, I can help with printer setup, Wi-Fi connectivity issues, network configuration, and general IT support for your home or business.',
+          'I can help with printer setup, Wi-Fi connectivity issues, network configuration, and general IT support for your home or business.',
       },
     ],
   },
@@ -735,7 +735,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Becontree?',
         answer:
-          'Yes! I cover Becontree and surrounding RM8/RM9 postcodes. Drop off at my Harold Hill workshop, about 5.5 miles from Becontree, 7 days a week, 9AM to 9PM — call, email or WhatsApp first.',
+          'I cover Becontree and surrounding RM8/RM9 postcodes. Drop off at my Harold Hill workshop, about 5.5 miles from Becontree, 7 days a week, 9AM to 9PM — call, email or WhatsApp first.',
       },
       {
         question: 'How much does a repair cost for Becontree customers?',
@@ -750,7 +750,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you repair gaming PCs for Becontree customers?',
         answer:
-          'Yes! I specialise in gaming PC repairs and upgrades including graphics card replacements, RAM upgrades, cooling solutions, and custom builds.',
+          'I specialise in gaming PC repairs and upgrades including graphics card replacements, RAM upgrades, cooling solutions, and custom builds.',
       },
     ],
   },
@@ -766,7 +766,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover Rush Green for computer repairs?',
         answer:
-          "Yes! I provide computer repair services to Rush Green and all RM7 postcodes. I'm just 3.5 miles away in Harold Hill.",
+          "I provide computer repair services to Rush Green and all RM7 postcodes. I'm just 3.5 miles away in Harold Hill.",
       },
       {
         question: 'How do I get my computer to you from Rush Green?',
@@ -776,12 +776,12 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you fix slow computers for Rush Green customers?',
         answer:
-          "Yes! I'll diagnose why your computer is running slow — whether it's malware, a failing drive, or simply needing a cleanup and SSD upgrade. £20 diagnostic check included — waived if you proceed with repair.",
+          "I'll diagnose why your computer is running slow — whether it's malware, a failing drive, or simply needing a cleanup and SSD upgrade. £20 diagnostic check included — waived if you proceed with repair.",
       },
       {
         question: 'Do you repair Macs and Apple laptops?',
         answer:
-          'Yes, I repair all brands including Apple MacBooks, iMacs, Dell, HP, Lenovo, Asus, and custom-built PCs. Both macOS and Windows systems.',
+          'I repair all brands including Apple MacBooks, iMacs, Dell, HP, Lenovo, Asus, and custom-built PCs. Both macOS and Windows systems.',
       },
     ],
   },
@@ -797,7 +797,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Seven Kings?',
         answer:
-          'Yes! I cover Seven Kings and the wider IG3 area. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
+          'I cover Seven Kings and the wider IG3 area. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I book a repair from Seven Kings?',
@@ -812,7 +812,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer business IT support in Seven Kings?',
         answer:
-          'Yes, I provide IT support for Seven Kings businesses including emergency repairs, maintenance, network setup, and hardware procurement. No contracts.',
+          'I provide IT support for Seven Kings businesses including emergency repairs, maintenance, network setup, and hardware procurement. No contracts.',
       },
     ],
   },
@@ -828,7 +828,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover Marks Gate?',
         answer:
-          "Yes! I'm just 3 miles from Marks Gate in Harold Hill. One of my closer service areas.",
+          "I'm just 3 miles from Marks Gate in Harold Hill. One of my closer service areas.",
       },
       {
         question: 'Where do I drop off my computer from Marks Gate?',
@@ -843,7 +843,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you sell refurbished laptops to Marks Gate customers?',
         answer:
-          'Yes! I supply refurbished PCs and laptops from £250, ordered in to suit you and supplied with Windows 11 where the hardware supports it.',
+          'I supply refurbished PCs and laptops from £250, ordered in to suit you and supplied with Windows 11 where the hardware supports it.',
       },
     ],
   },
@@ -859,7 +859,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover Harold Park for computer repairs?',
         answer:
-          "Yes! Harold Park is one of my closest areas at just 1.5 miles away. I'm practically neighbours.",
+          "Harold Park is one of my closest areas at just 1.5 miles away. I'm practically neighbours.",
       },
       {
         question: 'How do I get my computer to you from Harold Park?',
@@ -890,7 +890,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Heath Park?',
         answer:
-          'Yes! I cover Heath Park and the wider RM2 area. Customers from Heath Park Road, Heath Drive, and all surrounding streets can drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
+          'I cover Heath Park and the wider RM2 area. Customers from Heath Park Road, Heath Drive, and all surrounding streets can drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Heath Park?',
@@ -900,12 +900,12 @@ const allAreas: AreaData[] = [
       {
         question: 'Can you speed up my old computer?',
         answer:
-          "Yes! I specialise in breathing new life into older PCs. An SSD upgrade and RAM increase can transform performance. I'll advise on the most cost-effective upgrades.",
+          "I specialise in breathing new life into older PCs. An SSD upgrade and RAM increase can transform performance. I'll advise on the most cost-effective upgrades.",
       },
       {
         question: 'Do you repair laptops with water damage?',
         answer:
-          'Yes, I can assess and repair liquid-damaged laptops. The sooner you bring it in, the better the chances of recovery. £20 diagnostic check included — waived if you proceed with repair.',
+          'I can assess and repair liquid-damaged laptops. The sooner you bring it in, the better the chances of recovery. £20 diagnostic check included — waived if you proceed with repair.',
       },
     ],
   },
@@ -921,7 +921,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover Hacton for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Hacton and the wider RM12 area. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
+          'I provide computer repair services to Hacton and the wider RM12 area. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from Hacton?',
@@ -931,7 +931,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you fix desktop PCs as well as laptops?',
         answer:
-          'Yes, I repair all types of computers — desktops, laptops, all-in-ones, gaming PCs, and custom builds. All brands including Dell, HP, Lenovo, Asus, and Apple.',
+          'I repair all types of computers — desktops, laptops, all-in-ones, gaming PCs, and custom builds. All brands including Dell, HP, Lenovo, Asus, and Apple.',
       },
       {
         question: 'What if you can\'t fix my computer?',
@@ -952,7 +952,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover Corbets Tey?',
         answer:
-          'Yes! I provide computer repair services to Corbets Tey and surrounding RM14 areas. Drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM.',
+          'I provide computer repair services to Corbets Tey and surrounding RM14 areas. Drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from Corbets Tey?',
@@ -962,12 +962,12 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer data recovery?',
         answer:
-          'Yes, I provide professional data recovery from failed hard drives, SSDs, USB drives, and memory cards. A £20 diagnostic determines recoverability, and it comes off the bill if the recovery goes ahead.',
+          'I provide professional data recovery from failed hard drives, SSDs, USB drives, and memory cards. A £20 diagnostic determines recoverability, and it comes off the bill if the recovery goes ahead.',
       },
       {
         question: 'Can you set up a new computer for me?',
         answer:
-          'Yes, I offer full setup services including data transfer from your old computer, software installation, printer setup, and email configuration. Ready to use when returned.',
+          'I offer full setup services including data transfer from your old computer, software installation, printer setup, and email configuration. Ready to use when returned.',
       },
     ],
   },
@@ -983,7 +983,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover North Ockendon?',
         answer:
-          'Yes! I provide computer repair services to North Ockendon and surrounding areas. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
+          'I provide computer repair services to North Ockendon and surrounding areas. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from North Ockendon?',
@@ -998,7 +998,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Are you open at weekends in North Ockendon?',
         answer:
-          "Yes! I'm open 7 days a week, 9AM to 9PM, including weekends and bank holidays. Perfect for those who can't get to me during the week.",
+          "I'm open 7 days a week, 9AM to 9PM, including weekends and bank holidays. Perfect for those who can't get to me during the week.",
       },
     ],
   },
@@ -1014,7 +1014,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Gants Hill?',
         answer:
-          'Yes! I cover Gants Hill and all IG2 postcodes. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
+          'I cover Gants Hill and all IG2 postcodes. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Gants Hill?',
@@ -1024,7 +1024,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you fix laptops and desktops?',
         answer:
-          'Yes, I repair all types of computers — laptops, desktops, all-in-ones, and gaming PCs. All brands including Dell, HP, Lenovo, Asus, Acer, and Apple.',
+          'I repair all types of computers — laptops, desktops, all-in-ones, and gaming PCs. All brands including Dell, HP, Lenovo, Asus, Acer, and Apple.',
       },
       {
         question: 'What are your prices for Gants Hill customers?',
@@ -1045,7 +1045,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Barkingside?',
         answer:
-          'Yes! I cover Barkingside and all IG6 postcodes. Bring your computer to my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
+          'I cover Barkingside and all IG6 postcodes. Bring your computer to my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Barkingside?',
@@ -1055,7 +1055,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you repair all brands?',
         answer:
-          'Yes, I repair Dell, HP, Lenovo, Asus, Acer, Apple MacBooks, Samsung, and all other brands. Both Windows and Mac systems.',
+          'I repair Dell, HP, Lenovo, Asus, Acer, Apple MacBooks, Samsung, and all other brands. Both Windows and Mac systems.',
       },
       {
         question: 'What are your opening hours for Barkingside customers?',
@@ -1076,7 +1076,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover Newbury Park for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Newbury Park and all IG2 postcodes. Drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM.',
+          'I provide computer repair services to Newbury Park and all IG2 postcodes. Drop off at my Harold Hill workshop, about 5 miles away, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from Newbury Park?',
@@ -1086,7 +1086,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you fix slow laptops?',
         answer:
-          "Yes! I'll diagnose why your laptop is running slow — whether it's malware, a failing hard drive, or simply needing an SSD upgrade.",
+          "I'll diagnose why your laptop is running slow — whether it's malware, a failing hard drive, or simply needing an SSD upgrade.",
       },
       {
         question: 'Do you offer a no fix, no fee guarantee for Newbury Park customers?',
@@ -1107,7 +1107,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Shenfield?',
         answer:
-          'Yes! I cover Shenfield and surrounding CM15 areas. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
+          'I cover Shenfield and surrounding CM15 areas. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Shenfield?',
@@ -1117,12 +1117,12 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you repair gaming PCs in Shenfield?',
         answer:
-          'Yes! I specialise in gaming PC repairs and upgrades including graphics card replacements, RAM upgrades, cooling solutions, and custom builds to your spec.',
+          'I specialise in gaming PC repairs and upgrades including graphics card replacements, RAM upgrades, cooling solutions, and custom builds to your spec.',
       },
       {
         question: 'Can you transfer data from my old computer?',
         answer:
-          "Yes, I offer full data transfer services. I'll move your files, photos, documents, and settings from your old PC to your new one. Quick turnaround.",
+          "I offer full data transfer services. I'll move your files, photos, documents, and settings from your old PC to your new one. Quick turnaround.",
       },
     ],
   },
@@ -1138,7 +1138,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover Upney for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Upney and surrounding IG11 areas. Drop off at my Harold Hill workshop, about 6 miles from Upney, 7 days a week, 9AM to 9PM.',
+          'I provide computer repair services to Upney and surrounding IG11 areas. Drop off at my Harold Hill workshop, about 6 miles from Upney, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I book a repair from Upney?',
@@ -1153,7 +1153,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you sell computers?',
         answer:
-          'Yes, I sell both new and refurbished PCs and laptops. Refurbished machines are supplied with Windows 11 where the hardware supports it.',
+          'I sell both new and refurbished PCs and laptops. Refurbished machines are supplied with Windows 11 where the hardware supports it.',
       },
     ],
   },
@@ -1169,7 +1169,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Clayhall?',
         answer:
-          'Yes! I cover Clayhall and all IG5 postcodes. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
+          'I cover Clayhall and all IG5 postcodes. Drop off at my Harold Hill workshop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How far are you from Clayhall?',
@@ -1179,12 +1179,12 @@ const allAreas: AreaData[] = [
       {
         question: 'Can you fix a laptop with a broken screen?',
         answer:
-          'Yes! I repair cracked, broken, and flickering laptop screens. I order the right screen in for your model. A screen that has to come from abroad can take a few weeks.',
+          'I repair cracked, broken, and flickering laptop screens. I order the right screen in for your model. A screen that has to come from abroad can take a few weeks.',
       },
       {
         question: 'Do you offer virus removal?',
         answer:
-          "Yes! Virus and malware removal is one of my core services. I'll clean your system thoroughly and install protection to help guard against future infections.",
+          "Virus and malware removal is one of my core services. I'll clean your system thoroughly and install protection to help guard against future infections.",
       },
     ],
   },
@@ -1200,7 +1200,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover Aldborough Hatch?',
         answer:
-          "Yes! I'm just 4 miles from Aldborough Hatch in Harold Hill. Drop off at my workshop 7 days a week, 9AM to 9PM — call, email or WhatsApp first.",
+          "I'm just 4 miles from Aldborough Hatch in Harold Hill. Drop off at my workshop 7 days a week, 9AM to 9PM — call, email or WhatsApp first.",
       },
       {
         question: 'What does a diagnostic cost for Aldborough Hatch customers?',
@@ -1215,7 +1215,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Can you help with Wi-Fi and network issues?',
         answer:
-          "Yes, I can diagnose and fix connectivity issues including slow Wi-Fi, network dropouts, router problems, and printer connectivity. I'll get you back online quickly.",
+          "I can diagnose and fix connectivity issues including slow Wi-Fi, network dropouts, router problems, and printer connectivity. I'll get you back online quickly.",
       },
     ],
   },
@@ -1231,7 +1231,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer computer repair in Fairlop?',
         answer:
-          'Yes! I cover Fairlop and the wider IG6 area. Drop off at my Harold Hill workshop, about 4.5 miles from Fairlop, 7 days a week, 9AM to 9PM.',
+          'I cover Fairlop and the wider IG6 area. Drop off at my Harold Hill workshop, about 4.5 miles from Fairlop, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from Fairlop?',
@@ -1241,12 +1241,12 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you fix computers that won\'t start?',
         answer:
-          "Yes! I diagnose and repair PCs and laptops that won't power on. Common causes include power supply failure, motherboard issues, and dead batteries. £20 diagnostic check included — waived if you proceed with repair.",
+          "I diagnose and repair PCs and laptops that won't power on. Common causes include power supply failure, motherboard issues, and dead batteries. £20 diagnostic check included — waived if you proceed with repair.",
       },
       {
         question: 'Do you offer business IT support?',
         answer:
-          'Yes, I provide IT support for local businesses including emergency repairs, ongoing maintenance, network setup, and hardware procurement.',
+          'I provide IT support for local businesses including emergency repairs, ongoing maintenance, network setup, and hardware procurement.',
       },
     ],
   },
@@ -1262,7 +1262,7 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you cover Hutton for computer repairs?',
         answer:
-          'Yes! I provide computer repair services to Hutton and surrounding CM13 areas. Drop off at my Harold Hill workshop, about 6 miles away, 7 days a week, 9AM to 9PM.',
+          'I provide computer repair services to Hutton and surrounding CM13 areas. Drop off at my Harold Hill workshop, about 6 miles away, 7 days a week, 9AM to 9PM.',
       },
       {
         question: 'How do I get my computer to you from Hutton?',
@@ -1272,12 +1272,12 @@ const allAreas: AreaData[] = [
       {
         question: 'Do you offer data recovery in Hutton?',
         answer:
-          'Yes, I provide professional data recovery from failed hard drives, SSDs, USB drives, and memory cards. The £20 diagnostic comes off the bill if the recovery goes ahead.',
+          'I provide professional data recovery from failed hard drives, SSDs, USB drives, and memory cards. The £20 diagnostic comes off the bill if the recovery goes ahead.',
       },
       {
         question: 'Are you open at weekends for Hutton customers?',
         answer:
-          "Yes! I'm open 7 days a week, 9AM to 9PM, including weekends and bank holidays. Perfect if you can't get to me during the working week.",
+          "I'm open 7 days a week, 9AM to 9PM, including weekends and bank holidays. Perfect if you can't get to me during the working week.",
       },
     ],
   },

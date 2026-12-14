@@ -105,7 +105,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'alert',
         title: 'STRANGE NOISES & BEHAVIOUR',
-        description: 'Clicking hard drives, grinding fans, or random shutdowns. I diagnose and fix unusual PC behaviour fast.',
+        description: 'Clicking hard drives, grinding fans, or random shutdowns. I diagnose and fix unusual PC behaviour.',
         color: 'orange',
       },
     ],
@@ -139,7 +139,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Do you repair custom-built gaming PCs?',
-        answer: "Absolutely. I repair all types of PCs including custom-built gaming rigs, pre-built systems, and business desktops. I'm experienced with all hardware configurations and component brands.",
+        answer: "I repair all types of PCs including custom-built gaming rigs, pre-built systems, and business desktops. I'm experienced with all hardware configurations and component brands.",
       },
       {
         question: 'How quickly can you repair my PC?',
@@ -203,7 +203,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'tools',
         title: 'KEYBOARD REPAIR',
-        description: 'Broken keys, sticky keyboards, liquid damage repair and full keyboard replacement for all laptop models.',
+        description: 'Broken keys, sticky keyboards, and full keyboard replacement for all laptop models.',
         color: 'green',
       },
       {
@@ -215,7 +215,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'bolt',
         title: 'CHARGING PORT REPAIR',
-        description: 'Laptop not charging? DC jack and USB-C charging port repairs and replacements for all laptop brands.',
+        description: 'Laptop not charging? I diagnose the fault and replace the charger, battery or charging port where it is a replaceable part. I do not do component-level soldering repairs.',
         color: 'purple',
       },
       {
@@ -247,7 +247,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         title: 'REPAIRING LAPTOPS SINCE 2007',
-        description: "I've been repairing laptops of all brands since 2007, from simple screen swaps to complex motherboard faults.",
+        description: "I've been repairing laptops of all brands since 2007, from screen swaps to hard-to-find faults.",
       },
     ],
     faqs: [
@@ -257,11 +257,11 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Can you fix a laptop that keeps overheating?',
-        answer: 'Yes! Overheating is one of my most common repairs. I clean out dust build-up, replace thermal paste, and repair or replace faulty fans. This usually resolves overheating issues and prevents further damage to your laptop.',
+        answer: 'Overheating is one of my most common repairs. I clean out dust build-up, replace thermal paste, and repair or replace faulty fans. This usually resolves overheating issues and prevents further damage to your laptop.',
       },
       {
         question: 'My laptop is running really slowly — can you fix it?',
-        answer: 'Absolutely. Slow laptops are often caused by a failing hard drive, insufficient RAM, malware, or bloated software. I diagnose the root cause and can upgrade your hard drive to an SSD, add more RAM, or perform a full system cleanup to get it running like new.',
+        answer: 'Slow laptops are often caused by a failing hard drive, insufficient RAM, malware, or bloated software. I diagnose the root cause and can upgrade your hard drive to an SSD, add more RAM, or perform a full system cleanup to get it running like new.',
       },
       {
         question: 'What areas of Romford do you cover for laptop repairs?',
@@ -379,11 +379,11 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Do you repair MacBooks in Dagenham?',
-        answer: 'Yes! I repair all Apple MacBooks including MacBook Air and MacBook Pro models. Common repairs include keyboard repair, battery replacement, and SSD upgrades.',
+        answer: 'I repair all Apple MacBooks including MacBook Air and MacBook Pro models. Common repairs include keyboard repair, battery replacement, and SSD upgrades.',
       },
       {
         question: "Can you fix a laptop that won't turn on?",
-        answer: "Yes, I diagnose and repair laptops that won't power on. Common causes include faulty power supplies, dead batteries, motherboard issues, or failed components. I offer a £20 diagnostic check to identify the exact problem — waived if you proceed with repair.",
+        answer: "I diagnose and repair laptops that won't power on. Common causes include faulty power supplies, dead batteries, motherboard issues, or failed components. I offer a £20 diagnostic check to identify the exact problem — waived if you proceed with repair.",
       },
       {
         question: 'What areas of Dagenham do you cover for laptop repairs?',
@@ -451,12 +451,6 @@ export const servicePages: Record<string, ServicePageData> = {
         color: 'green',
       },
       {
-        iconName: 'lock',
-        title: 'RANSOMWARE',
-        description: 'Files locked or encrypted, demanding payment to unlock.',
-        color: 'orange',
-      },
-      {
         iconName: 'laptop',
         title: 'STRANGE BEHAVIOUR',
         description: 'Programs crashing, settings changing, or unknown programs installed.',
@@ -497,7 +491,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'How much does virus removal cost in Romford?',
-        answer: 'My virus removal service starts from just £40. This includes full malware scan, removal of all infections, system cleanup, and basic security setup. £20 diagnostic check — waived if you go ahead with the repair. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
+        answer: 'My virus removal service starts from just £40. This includes full malware scan, malware removal, system cleanup, and basic security setup. £20 diagnostic check — waived if you go ahead with the repair. No fix, no fee: if I can\'t fix it, you only pay the £20 diagnostic.',
       },
       {
         question: 'How long does virus removal take?',
@@ -505,7 +499,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Do you cover all of Romford for virus removal?',
-        answer: 'Yes! I serve all of Romford including the town centre, Harold Hill, Collier Row, Gidea Park, Harold Wood, and surrounding areas. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM — call or WhatsApp 07971 331814, or email, first.',
+        answer: 'I serve all of Romford including the town centre, Harold Hill, Collier Row, Gidea Park, Harold Wood, and surrounding areas. Drop off at my Harold Hill workshop, open 7 days, 9AM-9PM — call or WhatsApp 07971 331814, or email, first.',
       },
     ],
     relatedServices: [
@@ -718,7 +712,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'My Mac is running really slowly — can you speed it up?',
-        answer: 'Yes! A slow Mac is usually caused by a full hard drive, insufficient RAM, or an ageing mechanical drive. I can upgrade to an SSD, add RAM, clean up macOS, and remove unnecessary startup items to dramatically improve speed.',
+        answer: 'A slow Mac is usually caused by a full hard drive, insufficient RAM, or an ageing mechanical drive. I can upgrade to an SSD, add RAM, clean up macOS, and remove unnecessary startup items to dramatically improve speed.',
       },
       {
         question: 'Do you replace MacBook screens?',
@@ -844,11 +838,11 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'My gaming PC is overheating — can you fix it?',
-        answer: 'Absolutely. I clean out dust, replace old thermal paste, check fan operation, and can upgrade your cooler if needed. Proper cooling is essential for gaming performance and component longevity.',
+        answer: 'I clean out dust, replace old thermal paste, check fan operation, and can upgrade your cooler if needed. Proper cooling is essential for gaming performance and component longevity.',
       },
       {
         question: 'Do you also build custom gaming PCs?',
-        answer: 'Yes! I build custom gaming PCs to any specification and budget. Check out my Custom Gaming PCs page for more details. I also offer upgrade services to improve your existing rig.',
+        answer: 'I build custom gaming PCs to any specification and budget. Check out my Custom Gaming PCs page for more details. I also offer upgrade services to improve your existing rig.',
       },
     ],
     relatedServices: [
@@ -883,7 +877,7 @@ export const servicePages: Record<string, ServicePageData> = {
     slug: 'network-wifi-romford',
     seo: {
       title: 'WiFi & Network Repair Romford',
-      description: 'WiFi and network repair in Romford. Dead spots, slow speeds, dropouts & router setup. £20 diagnostic — waived with repair. Call 07971 331814.',
+      description: 'WiFi and network repair in Romford. Dead spots, slow speeds, dropouts & router setup. Quoted after a site survey. Call 07971 331814.',
       keywords: 'wifi repair romford, network setup romford, wifi problems romford, internet not working romford, router setup romford, slow wifi romford, wifi dead spots romford, network troubleshooting romford',
       publishedTime: '2026-03-08',
       modifiedTime: '2026-03-08',
@@ -958,7 +952,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: "My WiFi doesn't reach upstairs — can you fix this?",
-        answer: 'Yes! Poor WiFi coverage is very common in multi-storey homes. I can optimise your router placement, set up a mesh WiFi system, or install a WiFi extender to ensure strong coverage throughout your entire home.',
+        answer: 'Poor WiFi coverage is very common in multi-storey homes. I can optimise your router placement, set up a mesh WiFi system, or install a WiFi extender to ensure strong coverage throughout your entire home.',
       },
       {
         question: 'My internet keeps disconnecting — is it my router or my ISP?',
@@ -966,11 +960,11 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Can you set up a new router for me?',
-        answer: 'Absolutely. I set up and configure new routers, including WiFi name and password, security settings, port forwarding, and connecting all your devices. I can also recommend the best router for your home and internet plan.',
+        answer: 'I set up and configure new routers, including WiFi name and password, security settings, port forwarding, and connecting all your devices. I can also recommend the best router for your home and internet plan.',
       },
       {
         question: 'How much does WiFi troubleshooting cost?',
-        answer: "My WiFi and network troubleshooting starts with a £20 diagnostic — waived if you proceed with the fix. After the diagnostic I phone you with a quote. I'm open 7 days, 9AM-9PM, and serve all of Romford.",
+        answer: "WiFi and network problems are quoted after a site survey. I'm open 7 days, 9AM-9PM, and serve all of Romford.",
       },
     ],
     relatedServices: [
@@ -997,7 +991,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
     ],
     ctaTitle: 'WIFI PROBLEMS IN ROMFORD?',
-    ctaDescription: "I'll get you connected. Open 7 days, 9AM-9PM. £20 diagnostic — waived with repair.",
+    ctaDescription: "I'll get you connected. Open 7 days, 9AM-9PM. Quoted after a site survey.",
     areasTitle: 'WIFI & NETWORK SUPPORT ACROSS HAVERING & ESSEX',
   },
 
@@ -1054,7 +1048,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'laptop',
         title: 'NEW & REFURBISHED KIT',
-        description: 'New and quality refurbished computers supplied, set up and connected to your network, with your old data moved across.',
+        description: 'New and quality refurbished computers supplied, set up and connected to your network. Moving your old files across is from £30.',
         color: 'orange',
       },
     ],
@@ -1187,15 +1181,15 @@ export const servicePages: Record<string, ServicePageData> = {
     processSteps: [
       {
         title: 'BEFORE: SLOW STARTUP',
-        description: 'Old hard drives take 2-5 minutes to boot Windows. Opening programs takes 30-60 seconds. General feel: sluggish and frustrating.',
+        description: 'An old hard drive can take minutes to start Windows and a long time to open programs.',
       },
       {
         title: 'AFTER: FAST STARTUP',
-        description: 'SSDs boot Windows in 10-20 seconds. Programs open instantly. File transfers up to 10x faster. General feel: fast and responsive.',
+        description: 'An SSD makes an older computer start and open programs much faster.',
       },
       {
         title: 'DATA PRESERVED',
-        description: 'I clone your entire hard drive to the new SSD — Windows, programs, files, everything. When you get your computer back, it looks exactly the same, just much faster.',
+        description: 'I clone your entire hard drive to the new SSD — Windows, programs, files, everything. When you get your computer back, it should look the same, just much faster. Back up first.',
       },
       {
         title: 'HONEST ASSESSMENT',
@@ -1213,7 +1207,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Can you upgrade laptops as well as desktops?',
-        answer: "Yes! Most laptops can have their SSD and RAM upgraded. Some newer ultra-thin models have soldered components, but I'll check compatibility before quoting. I upgrade all major brands including Dell, HP, Lenovo, Asus, and Acer.",
+        answer: "Most laptops can have their SSD and RAM upgraded. Some newer ultra-thin models have soldered components, but I'll check compatibility before quoting. I upgrade all major brands including Dell, HP, Lenovo, Asus, and Acer.",
       },
       {
         question: 'How long does a computer upgrade take?',
@@ -1411,7 +1405,7 @@ export const servicePages: Record<string, ServicePageData> = {
       {
         iconName: 'database',
         title: 'DATA RECOVERY',
-        description: 'Lost files from a failed hard drive, SSD, or USB stick? I recover data from failed and corrupted drives. £20 diagnostic, taken off the bill if the recovery goes ahead.',
+        description: 'Lost files from a failed hard drive, SSD, or USB stick? I attempt recovery from failed and corrupted drives; the chances are roughly 50-50. £20 diagnostic, taken off the bill if the recovery goes ahead.',
         color: 'purple',
       },
       {
@@ -1461,7 +1455,7 @@ export const servicePages: Record<string, ServicePageData> = {
       },
       {
         question: 'Do you repair MacBooks and iMacs for Ilford customers?',
-        answer: 'Yes — MacBook Air, MacBook Pro, iMac, and Mac Mini. Common jobs include SSD upgrades, battery replacement, and macOS fixes. No Genius Bar queue: just call, email or WhatsApp first.',
+        answer: 'MacBook Air, MacBook Pro, iMac, and Mac Mini. Common jobs include SSD upgrades, battery replacement, and macOS fixes. No Genius Bar queue: just call, email or WhatsApp first.',
       },
     ],
     relatedServices: [
