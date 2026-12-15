@@ -533,7 +533,7 @@ export const servicePages: Record<string, ServicePageData> = {
   'data-recovery-havering': {
     slug: 'data-recovery-havering',
     seo: {
-      title: 'Data Recovery Havering - From £30',
+      title: 'Data Recovery Havering - From £60',
       description: 'Data recovery in Havering. Recover files from failed hard drives, SSDs & USB drives. £20 diagnostic — waived with repair. Call 07971 331814.',
       keywords: 'data recovery havering, hard drive recovery romford, ssd data recovery havering, file recovery havering, data recovery near me, recover deleted files havering, hard drive repair romford, data recovery essex, lost files recovery, failed hard drive recovery',
       publishedTime: '2025-01-15',
@@ -599,7 +599,7 @@ export const servicePages: Record<string, ServicePageData> = {
     faqs: [
       {
         question: 'How much does data recovery cost in Havering?',
-        answer: 'Data recovery starts from £30, and the cost depends on the type of failure. The £20 diagnostic comes off the bill if the recovery goes ahead. After the diagnostic I phone you with a quote, and nothing is done until you agree.',
+        answer: 'Data recovery starts from £60, and the cost depends on the type of failure. The £20 diagnostic comes off the bill if the recovery goes ahead. After the diagnostic I phone you with a quote, and nothing is done until you agree.',
       },
       {
         question: "What's your success rate for data recovery?",
