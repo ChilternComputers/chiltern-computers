@@ -85,6 +85,15 @@
   font-display: swap;
 }
 
+/* Chakra Petch's ampersand reads as an 8, so headings borrow Manrope's for that one character */
+@font-face {
+  font-family: 'Chakra Petch';
+  src: url('/fonts/Manrope-Variable.woff2') format('woff2');
+  font-weight: 200 900;
+  font-display: swap;
+  unicode-range: U+0026;
+}
+
 /* Manrope is one variable file covering every weight from 200 to 800 */
 @font-face {
   font-family: 'Manrope';

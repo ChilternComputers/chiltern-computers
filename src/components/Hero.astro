@@ -193,7 +193,7 @@ const features = [
     /* Hero Section */
     .hero-section {
       position: relative;
-      min-height: 100vh;
+      min-height: calc(100vh - 132px);
       overflow: hidden;
       background: #0f172a;
       color: var(--text-primary);
@@ -304,7 +304,7 @@ const features = [
       align-items: center;
       justify-content: center;
       gap: clamp(1.5rem, 3vh, 2.5rem); /* Reduced gaps */
-      min-height: 100vh;
+      min-height: calc(100vh - 132px);
     }
 
     /* Header Styles */
@@ -623,6 +623,8 @@ const features = [
         display: none;
       }
     }
+    /* Keep the headline clear of the header (and the Christmas lights that hang over the hero) at every width */
+    .hero-section .hero-content { padding-top: 3.5rem; }
   </style>
 
   <script>
