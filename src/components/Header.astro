@@ -219,6 +219,17 @@ const currentPath = Astro.url.pathname;
       .hdr-contact-row { flex-wrap: nowrap; justify-content: center; gap: 8px; }
       .hdr-phone-card, .hdr-hours-card { padding: 8px 12px; font-size: 12px; }
     }
+    /* Phones: logo left and Menu right on one row, call and hours beneath, so content starts sooner */
+    @media (max-width: 768px) {
+      .hdr-container { padding: 10px 14px; }
+      .header-toolbar { display: grid; grid-template-columns: auto 1fr; grid-template-areas: 'logo menu' 'contact contact' 'nav nav'; align-items: center; gap: 10px; }
+      .hdr-logo-link { grid-area: logo; }
+      .hdr-logo-card { margin: 0; max-width: 124px; padding: 8px 12px; }
+      .hdr-logo-img { max-width: 100px; }
+      .mobile-menu-toggle { grid-area: menu; justify-self: end; margin: 0; }
+      .hdr-contact-row { grid-area: contact; }
+      .header-nav { grid-area: nav; margin-top: 0; }
+    }
     @media (prefers-reduced-motion: reduce) {
       .hdr-bg-orb { animation: none; }
     }

@@ -47,6 +47,7 @@ export const GET: APIRoute = async () => {
     { url: '/areas/dagenham/', priority: 0.7, changefreq: 'monthly', lastmod: lastUpdated },
 
     // Blog pages (16)
+    { url: '/blog/chiltern-cleaner-free-pc-cleaner/', priority: 0.8, changefreq: 'monthly', lastmod: lastUpdated },
     { url: '/blog/', priority: 0.8, changefreq: 'weekly', lastmod: '2026-06-11' },
     { url: '/blog/windows-10-extended-security-updates-ending-2026/', priority: 0.8, changefreq: 'monthly', lastmod: '2026-12-13' },
     { url: '/blog/rare-dual-gpu-sli-pc-romford/', priority: 0.8, changefreq: 'monthly', lastmod: '2026-05-22' },

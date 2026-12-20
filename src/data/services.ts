@@ -422,7 +422,7 @@ export const servicePages: Record<string, ServicePageData> = {
     slug: 'virus-removal-romford',
     seo: {
       title: 'Virus Removal Romford - £20 Diagnostic',
-      description: 'Virus removal in Romford. Malware & spyware cleanup. £20 diagnostic — waived with repair. Call 07971 331814.',
+      description: 'Virus removal in Romford and Harold Hill. Malware and spyware cleanup. £20 diagnostic — waived if you go ahead with the repair. Call 07971 331814.',
       keywords: 'virus removal romford, malware removal romford, spyware removal romford, ransomware removal romford, computer virus romford, virus removal near me, fast virus removal, computer virus repair romford, virus cleanup romford, malware scan romford',
       publishedTime: '2025-01-15',
       modifiedTime: '2026-03-08',
@@ -1362,7 +1362,7 @@ export const servicePages: Record<string, ServicePageData> = {
     slug: 'computer-repair-ilford',
     seo: {
       title: 'Computer Repair Ilford - PC & Laptop Repairs',
-      description: 'Computer repair for Ilford & IG postcodes. PC & laptop repairs, virus removal, upgrades. Drop off in Harold Hill. £20 diagnostic — waived with repair. Call 07971 331814.',
+      description: 'Computer repair for Ilford & IG postcodes. PC & laptop repairs, virus removal, upgrades. Drop off in Harold Hill. £20 diagnostic. Call 07971 331814.',
       keywords: 'computer repair ilford, pc repair ilford, laptop repair ilford, laptop screen repair ilford, computer repair gants hill, computer repair seven kings, computer repair goodmayes, computer repair barkingside, computer repair near me ilford, virus removal ilford',
       publishedTime: '2026-06-11',
       modifiedTime: '2026-06-11',

@@ -342,17 +342,11 @@ const pricing = [
         >
           <span
             class="galaxy-text wd-title-line1"
-            data-scramble="Bespoke Websites,"
-            data-scramble-delay="200"
-            data-scramble-duration="1900"
             aria-hidden="true"
           >Bespoke Websites,</span>
           <br />
           <span
             class="galaxy-text wd-title-line2"
-            data-scramble="Built by Hand"
-            data-scramble-delay="2000"
-            data-scramble-duration="2100"
             aria-hidden="true"
           >Built by Hand</span>
         </h1>
@@ -436,7 +430,6 @@ const pricing = [
               href={p.url}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`Visit ${p.name} (opens in new tab)`}
               class={`cosmic-card wd-stack-card${i % 2 === 1 ? ' wd-stack-reverse' : ''}`}
               style={`--accent: ${p.accent};`}
             >
@@ -445,7 +438,7 @@ const pricing = [
                   <span class="wd-live-badge">LIVE</span>
                   {p.industry.toUpperCase()}
                 </div>
-                <h3 class="space-font wd-stack-name">{p.name}</h3>
+                <h3 class="space-font wd-stack-name">{p.name}<span class="sr-only"> (opens in new tab)</span></h3>
                 <p class="alien-font wd-stack-desc">{p.description}</p>
                 <ul class="wd-stack-features">
                   {p.features.map((f) => (
@@ -504,7 +497,6 @@ const pricing = [
               href={p.url}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`Visit ${p.name} live demo (opens in new tab)`}
               class={`cosmic-card wd-stack-card${i % 2 === 1 ? ' wd-stack-reverse' : ''}`}
               style={`--accent: ${p.accent};`}
             >
@@ -512,7 +504,7 @@ const pricing = [
                 <div class="tech-font wd-stack-industry">
                   {p.industry.toUpperCase()}
                 </div>
-                <h3 class="space-font wd-stack-name">{p.name}</h3>
+                <h3 class="space-font wd-stack-name">{p.name}<span class="sr-only"> (opens in new tab)</span></h3>
                 <p class="alien-font wd-stack-desc">{p.description}</p>
                 <ul class="wd-stack-features">
                   {p.features.map((f) => (
@@ -571,7 +563,6 @@ const pricing = [
               href={p.url}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`Visit ${p.name} live demo (opens in new tab)`}
               class={`cosmic-card wd-stack-card${i % 2 === 1 ? ' wd-stack-reverse' : ''}`}
               style={`--accent: ${p.accent};`}
             >
@@ -579,7 +570,7 @@ const pricing = [
                 <div class="tech-font wd-stack-industry">
                   {p.industry.toUpperCase()}
                 </div>
-                <h3 class="space-font wd-stack-name">{p.name}</h3>
+                <h3 class="space-font wd-stack-name">{p.name}<span class="sr-only"> (opens in new tab)</span></h3>
                 <p class="alien-font wd-stack-desc">{p.description}</p>
                 <ul class="wd-stack-features">
                   {p.features.map((f) => (
@@ -834,9 +825,7 @@ const pricing = [
       display: inline-block;
       white-space: nowrap;
       font-variant-ligatures: none;
-      /* Lines stay hidden until scramble JS reveals them */
-      opacity: 0;
-      transition: opacity 0.25s ease-out;
+      opacity: 1;
     }
     .wd-title-line1.wd-scramble-active,
     .wd-title-line2.wd-scramble-active {

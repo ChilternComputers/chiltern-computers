@@ -26,7 +26,9 @@ const {
   breadcrumbs = [],
 } = Astro.props;
 
-const fullTitle = title ? `${title} | Chiltern Computers` : 'Computer Repair Harold Hill, Romford | Chiltern Computers';
+const brandSuffix = ' | Chiltern Computers';
+// Google cuts titles at about 60 characters, so a long page title goes out without the brand suffix
+const fullTitle = title ? (title.length + brandSuffix.length > 60 ? title : `${title}${brandSuffix}`) : 'Computer Repair Harold Hill, Romford | Chiltern Computers';
 
 const baseUrl = Astro.site?.toString().replace(/\/$/, '') || 'https://chilterncomputers.net';
 const canonicalUrl = `${baseUrl}${Astro.url.pathname}`;

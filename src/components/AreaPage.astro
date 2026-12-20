@@ -479,6 +479,11 @@ const areaServiceSchema = {
               Computer Repair {n.name}
             </a>
           ))}
+          {area.nearby.includes('Ilford') && (
+            <a href="/services/computer-repair-ilford/" class="nearby-tag alien-font">
+              Computer Repair Ilford
+            </a>
+          )}
           <a
             href="/areas/"
             class="nearby-tag alien-font"

@@ -490,11 +490,12 @@ const areas = allListed
         <div class="areas-grid">
           {
             areas.map((area) => {
-              const Card = area.full ? 'a' : 'div';
+              const pageUrl = area.full ? `/areas/${area.slug}/` : undefined;
+              const Card = pageUrl ? 'a' : 'div';
               return (
               <Card
                 id={area.slug}
-                href={area.full ? `/areas/${area.slug}/` : undefined}
+                href={pageUrl}
                 class={`cosmic-card ${area.primary ? 'primary' : ''}`}
                 style="padding: 28px; scroll-margin-top: 120px;"
               >
@@ -539,7 +540,7 @@ const areas = allListed
         <div style="max-width: 900px; margin: 40px auto 0; text-align: center;">
           <h2 class="space-font" style="color: var(--plasma-cyan); font-size: 20px; margin-bottom: 12px;">ALSO COVERED</h2>
           <p class="alien-font" style="color: var(--comet-silver); line-height: 1.8;">
-            I also repair computers for customers from {otherPlacesCovered.join(', ')}. Wherever you are coming from, call, email or WhatsApp me first, then drop off at my Harold Hill workshop.
+            I also repair computers for customers from {otherPlacesCovered.join(', ')}. Wherever you are coming from, call, email or WhatsApp me first, then drop off at my Harold Hill workshop. Coming from Ilford or an IG postcode? See <a href="/services/computer-repair-ilford/" style="color: var(--plasma-cyan);">computer repair for Ilford</a>.
           </p>
         </div>
       </div>
