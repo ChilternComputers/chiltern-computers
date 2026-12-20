@@ -65,30 +65,31 @@
 /* Verify these paths in your global.css match your font files */
 
 @font-face {
-  font-family: 'Orbitron';
-  src: url('/fonts/Orbitron-Regular.woff2') format('woff2');
+  font-family: 'Chakra Petch';
+  src: url('/fonts/ChakraPetch-Regular.woff2') format('woff2');
   font-weight: 400;
-  font-display: optional; /* non-critical weight — SemiBold is primary */
+  font-display: optional; /* non-critical weight */
 }
 
 @font-face {
-  font-family: 'Orbitron';
-  src: url('/fonts/Orbitron-SemiBold.woff2') format('woff2');
+  font-family: 'Chakra Petch';
+  src: url('/fonts/ChakraPetch-SemiBold.woff2') format('woff2');
   font-weight: 600;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Exo 2';
-  src: url('/fonts/Exo2-Regular.woff2') format('woff2');
-  font-weight: 400;
+  font-family: 'Chakra Petch';
+  src: url('/fonts/ChakraPetch-Bold.woff2') format('woff2');
+  font-weight: 700 900;
   font-display: swap;
 }
 
+/* Manrope is one variable file covering every weight from 200 to 800 */
 @font-face {
-  font-family: 'Exo 2';
-  src: url('/fonts/Exo2-SemiBold.woff2') format('woff2');
-  font-weight: 600;
+  font-family: 'Manrope';
+  src: url('/fonts/Manrope-Variable.woff2') format('woff2');
+  font-weight: 200 800;
   font-display: swap;
 }
 
@@ -108,11 +109,11 @@
 
 /* Font Classes */
 .space-font {
-  font-family: 'Orbitron', sans-serif;
+  font-family: 'Chakra Petch', sans-serif;
   font-weight: 600;
 }
 .alien-font {
-  font-family: 'Exo 2', sans-serif;
+  font-family: 'Manrope', sans-serif;
 }
 .tech-font {
   font-family: 'Space Mono', monospace;

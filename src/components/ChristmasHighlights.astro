@@ -132,13 +132,13 @@ const flakes = Array.from({ length: 28 }, (_, i) => ({
   }
   .xmas-bulb {
     width: 10px; height: 14px; margin-top: 10px; border-radius: 50% 50% 45% 45%;
-    animation: xmas-twinkle 1.6s ease-in-out infinite alternate;
+    animation: xmas-twinkle 1.6s steps(1, end) infinite;
   }
   .xmas-bulb-0 { background: #ef4444; box-shadow: 0 0 10px #ef4444; }
   .xmas-bulb-1 { background: #fbbf24; box-shadow: 0 0 10px #fbbf24; }
   .xmas-bulb-2 { background: #22c55e; box-shadow: 0 0 10px #22c55e; }
   .xmas-bulb-3 { background: #60a5fa; box-shadow: 0 0 10px #60a5fa; }
-  @keyframes xmas-twinkle { from { opacity: 0.35; } to { opacity: 1; } }
+  @keyframes xmas-twinkle { 0% { opacity: 1; } 50% { opacity: 0.25; box-shadow: none; } }
 
   .xmas-kicker { color: #fbbf24; font-size: 13px; letter-spacing: 0.2em; margin: 12px 0 10px; }
   .xmas-title {
