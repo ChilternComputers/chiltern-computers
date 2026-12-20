@@ -60,13 +60,13 @@ const currentYear = new Date().getFullYear();
     </div>
 
     <!-- Main Footer Grid -->
-    <div class="footer-grid">
+    <div class="footer-grid ftr-cols">
       <!-- Services -->
-      <div class="cosmic-card card-pad">
+      <div class="cosmic-card card-pad ftr-services-card">
         <h3 class="space-font cosmic-glow ftr-section-heading ftr-heading-green">
           <Icon name="rocket" size={18} />Services
         </h3>
-        <ul class="list-none">
+        <ul class="list-none ftr-services-list">
           <li class="mb-12"><a href="/services/repairs/" class="alien-font footer-link"><Icon name="wrench" size={14} class="ftr-icon" />Computer Repairs</a></li>
           <li class="mb-12"><a href="/services/laptop-repair-romford/" class="alien-font footer-link"><Icon name="laptop" size={14} class="ftr-icon" />Laptop Repair</a></li>
           <li class="mb-12"><a href="/services/pc-repair-romford/" class="alien-font footer-link"><Icon name="desktop" size={14} class="ftr-icon" />PC Repair</a></li>
@@ -116,12 +116,8 @@ const currentYear = new Date().getFullYear();
         <!-- Operating Hours -->
         <div class="ftr-hours-wrap ftr-z2">
           <div class="ftr-hours-box">
-            <div class="ftr-hours-header">
-              <Icon name="clock" size={14} />
-              <span class="tech-font ftr-hours-label">HOURS</span>
-            </div>
             <div class="ftr-hours-row">
-              <span class="alien-font ftr-hours-day">Mon - Sun</span>
+              <span class="alien-font ftr-hours-day"><Icon name="clock" size={14} /> Mon - Sun</span>
               <span class="alien-font ftr-hours-time">9AM - 9PM</span>
             </div>
             <div class="ftr-hours-status">
@@ -244,17 +240,31 @@ const currentYear = new Date().getFullYear();
     .ftr-icon-orange { color: var(--solar-orange); flex-shrink: 0; }
 
     /* Contact card */
-    .ftr-contact-card { padding: 24px; border: 2px solid var(--nebula-purple); box-shadow: 0 8px 25px rgba(124,58,237,0.4); position: relative; }
+    /* Three cards: Services is the long list, so on wide screens it gets a wider card and two columns of links,
+       which brings all three cards to about the same height (no tall empty cards). */
+    @media (min-width: 1024px) {
+      .ftr-cols { grid-template-columns: 1.4fr 1fr 1fr; }
+      .ftr-services-list { columns: 2; column-gap: 24px; }
+      .ftr-services-list li { break-inside: avoid; margin-bottom: 17px; }
+    }
+    /* Tablets: Services runs full width in two columns, Contact and Location sit side by side beneath it */
+    @media (min-width: 640px) and (max-width: 1023px) {
+      .ftr-cols { grid-template-columns: 1fr 1fr; }
+      .ftr-services-card { grid-column: 1 / -1; }
+      .ftr-services-list { columns: 2; column-gap: 24px; }
+      .ftr-services-list li { break-inside: avoid; margin-bottom: 17px; }
+    }
+    .ftr-contact-card { display: flex; flex-direction: column; padding: 24px; border: 2px solid var(--nebula-purple); box-shadow: 0 8px 25px rgba(124,58,237,0.4); position: relative; }
     .ftr-sublabel { font-size: 12px; color: var(--comet-silver); }
     .ftr-value { font-weight: 600; }
 
     /* Hours box */
-    .ftr-hours-wrap { display: flex; justify-content: center; margin-top: 20px; }
-    .ftr-hours-box { background: rgba(139,92,246,0.2); border: 2px solid var(--nebula-purple); border-radius: 12px; padding: 16px; max-width: 200px; width: 100%; box-shadow: 0 4px 15px rgba(139,92,246,0.3); }
+    .ftr-hours-wrap { margin-top: auto; padding-top: 20px; }
+    .ftr-hours-box { background: rgba(139,92,246,0.2); border: 2px solid var(--nebula-purple); border-radius: 12px; padding: 12px 16px; width: 100%; box-shadow: 0 4px 15px rgba(139,92,246,0.3); }
     .ftr-hours-header { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; justify-content: center; }
     .ftr-hours-label { color: var(--nebula-purple); font-size: 12px; font-weight: 600; }
     .ftr-hours-row { display: flex; justify-content: space-between; align-items: center; }
-    .ftr-hours-day { color: var(--starlight-white); font-size: 14px; font-weight: 500; }
+    .ftr-hours-day { display: inline-flex; align-items: center; gap: 8px; color: var(--starlight-white); font-size: 14px; font-weight: 500; }
     .ftr-hours-time { color: var(--aurora-green); font-size: 14px; font-weight: 600; }
     .ftr-hours-status { text-align: center; margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(139,92,246,0.3); }
     .ftr-status-text { color: var(--aurora-green); font-size: 12px; font-weight: 500; }
