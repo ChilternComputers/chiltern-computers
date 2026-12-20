@@ -604,11 +604,9 @@ const description =
     function updateStatus() {
       const now = new Date();
       const hour = Number(new Intl.DateTimeFormat('en-GB', { hour: 'numeric', hourCycle: 'h23', timeZone: 'Europe/London' }).format(now));
-      const ukDate = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(now);
-      const isHoliday = ['2026-12-24', '2026-12-25', '2026-12-26', '2026-12-27', '2026-12-28'].includes(ukDate);
       const statusElement = document.getElementById('status-display');
       if (statusElement) {
-        if (hour >= 9 && hour < 21 && !isHoliday) {
+        if (hour >= 9 && hour < 21) {
           statusElement.textContent = 'OPEN NOW - 9AM - 9PM';
           statusElement.style.color = 'var(--aurora-green)';
         } else {

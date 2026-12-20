@@ -8,8 +8,6 @@ import { siteConfig } from '../config';
 
 export function isBusinessOpen(): boolean {
   const now = new Date();
-  // Closed 24-28 December
-  if (now.getMonth() === 11 && now.getDate() >= 24 && now.getDate() <= 28) return false;
   const hour = now.getHours();
   return hour >= siteConfig.hours.open && hour < siteConfig.hours.close;
 }
@@ -34,8 +32,7 @@ export const businessHoursClientScript = `
 function updateAllBusinessStatus() {
   var now = new Date();
   var hour = now.getHours();
-  var xmasClosed = now.getMonth() === 11 && now.getDate() >= 24 && now.getDate() <= 28;
-  var isOpen = !xmasClosed && hour >= ${siteConfig.hours.open} && hour < ${siteConfig.hours.close};
+  var isOpen = hour >= ${siteConfig.hours.open} && hour < ${siteConfig.hours.close};
   var elements = document.querySelectorAll('[data-business-status]');
   elements.forEach(function(el) {
     var iconEl = el.querySelector('[data-business-status-icon]');

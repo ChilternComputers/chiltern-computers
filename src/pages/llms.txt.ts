@@ -17,7 +17,7 @@ address: 38 Hilldene Avenue, Harold Hill, Romford, Essex RM3 8YP, UK
 phone (mobile): +44 7971 331814
 phone (landline): +44 1708 347341
 email: david@chilterncomputers.net
-hours: Monday-Sunday 9AM-9PM (open 7 days a week; closed 24-28 December)
+hours: Monday-Sunday 9AM-9PM (open 7 days a week)
 established: 2007
 pricing: £20 diagnostic (waived if repair goes ahead), software repairs from £30, Windows installation from £40, no fix no fee policy, 3 months' warranty on labour, parts covered by the manufacturer's warranty, collection and return £30
 extras: Customers drop off at the Harold Hill workshop, or pay £30 for collection and return (38 Hilldene Avenue, RM3 8YP), 7 days a week 9AM-9PM; call or WhatsApp 07971 331814, or email, first
